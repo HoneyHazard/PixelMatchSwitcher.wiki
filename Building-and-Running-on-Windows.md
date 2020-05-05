@@ -1,0 +1,22 @@
+## Configure your system and obtain a build of OBS with atomic effects
+- Follow instructions at: https://github.com/HoneyHazard/obs-studio-atomic-effects/wiki/Building-and-Running-on-Windows
+- For reference, my OBS source directory is at: `C:\Users\admin\Documents\obs-studio-atomic-effects`
+- For reference, my OBS build directory is at: `C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug`
+
+## Additional system environment variable(s) needed
+- `Qt5Core_DIR`: mine is `C:\Qt\5.10.1\msvc2017_64\lib\cmake\Qt5Core`
+
+## Obtain source and begin configuring
+- `git clone git@github.com:HoneyHazard/PixelMatchSwitcher.git`
+- Use CMake or CMake-enabled IDE to generate a build structure
+
+## CMake variables need to be set
+- `LIBOBS_LIB`: mine is `C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug\libobs\obs.lib`
+- `LIBOBS_FRONTEND_API_LIB`: mine is `C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug\UI\obs-frontend-api\obs-frontend-api.lib`
+- `LIBOBS_FRONTEND_INCLUDE_DIR`: mine is `C:\Users\admin\Documents\obs-studio-atomic-effects\UI\obs-frontend-api`
+- `LIBOBS_UI_DIR`: mine is `C:\Users\admin\Documents\obs-studio-atomic-effects\UI`
+- `W32_PTHREADS_LIB`: mine is `C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug\deps\w32-pthreads\w32-pthreads.lib`
+
+## Finish configure, generate, build it!
+
+## [TODO] debug instructions
