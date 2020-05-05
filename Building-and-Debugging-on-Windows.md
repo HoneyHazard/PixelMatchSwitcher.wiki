@@ -19,4 +19,11 @@
 
 ## Finish configure, generate, build it!
 
-## [TODO] debug instructions
+## Configure OBS build directory for debugging Pixel Match Switcher
+This is for configuring things so you can debug your latest and actively developed versions of the OBS fork and Pixel Match Switcher. The alternative is to use installation scripts but that way you have to reinstall whenever anything in OBS or the plugin changes
+- make a symbolic link to Pixel Match Switcher dll. Start CMD with administrator rights and do:
+```
+cd C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug\rundir\Debug\obs-plugins\64bit
+mklink pixel-match-switcher.dll C:\Users\admin\Documents\builds\PixelMatchSwitcher-Desktop_x86_windows_msvc2017_pe_64bit-Debug\pixel-match-switcher.dll
+
+```
