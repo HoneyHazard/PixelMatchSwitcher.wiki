@@ -1,5 +1,5 @@
 ## Configure your system and obtain a build of OBS with atomic effects
-- Follow instructions at: https://github.com/HoneyHazard/obs-studio-atomic-effects/wiki/Building-and-Running-on-Windows
+- Follow instructions to obtain the needed OBS fork source and build it: https://github.com/HoneyHazard/obs-studio-atomic-effects/wiki/Building-and-Running-on-Windows
 - For reference, my OBS source directory is at: `C:\Users\admin\Documents\obs-studio-atomic-effects`
 - For reference, my OBS build directory is at: `C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug`
 
