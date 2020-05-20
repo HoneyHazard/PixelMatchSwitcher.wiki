@@ -19,6 +19,7 @@
 - `W32_PTHREADS_LIB`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug/deps/w32-pthreads/w32-pthreads.lib`
 
 ## Finish configure, generate, build it!
+- Make sure you specify "Visual Studio 16 2019" as the generator for the project
 
 ## Configure OBS build directory for debugging Pixel Match Switcher
 This is for configuring things so you can debug your latest and actively developed versions of the OBS fork and Pixel Match Switcher. The alternative is to use installation scripts but that way you have to reinstall whenever anything in OBS or the plugin changes
