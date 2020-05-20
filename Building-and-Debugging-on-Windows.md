@@ -26,7 +26,7 @@ This is for configuring things so you can debug your latest and actively develop
 ### Make a symbolic link to Pixel Match Switcher dll. I started Command Line Prompt with administrator rights and did:
 ```
 cd C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug\rundir\Debug\obs-plugins\64bit
-mklink pixel-match-switcher.dll C:\Users\admin\Documents\builds\PixelMatchSwitcher-Desktop_x86_windows_msvc2017_pe_64bit-Debug\pixel-match-switcher.dll
+mklink pixel-match-switcher.dll C:\Users\admin\Documents\builds\PixelMatchSwitcher-Desktop_x86_windows_msvc2017_pe_64bit-Debug\Debug\pixel-match-switcher.dll
 
 ```
 ### Make a symbolic link to Pixel Match Switcher data directory (contains our effect files). With Command Line Prompt and admin priviledges, I did:
