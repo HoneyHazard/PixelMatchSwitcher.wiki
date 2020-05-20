@@ -11,12 +11,12 @@
 - Use CMake or CMake-enabled IDE to generate a build structure
 
 ## CMake variables need to be set
-- `LIBOBS_LIB`: mine is `C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug\libobs\obs.lib`
+- `LIBOBS_LIB`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug/libobs/obs.lib`
 - `LIBOBS_INCLUDE_DIR`: mine is at `C:/Users/admin/Documents/obs-studio-atomic-effects/libobs`
-- `LIBOBS_FRONTEND_API_LIB`: mine is `C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug\UI\obs-frontend-api\obs-frontend-api.lib`
-- `LIBOBS_FRONTEND_INCLUDE_DIR`: mine is `C:\Users\admin\Documents\obs-studio-atomic-effects\UI\obs-frontend-api`
-- `LIBOBS_UI_DIR`: mine is `C:\Users\admin\Documents\obs-studio-atomic-effects\UI`
-- `W32_PTHREADS_LIB`: mine is `C:\Users\admin\Documents\builds\obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug\deps\w32-pthreads\w32-pthreads.lib`
+- `LIBOBS_FRONTEND_API_LIB`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug/UI/obs-frontend-api/obs-frontend-api.lib`
+- `LIBOBS_FRONTEND_INCLUDE_DIR`: mine is `C:/Users/admin/Documents/obs-studio-atomic-effects/UI/obs-frontend-api`
+- `LIBOBS_UI_DIR`: mine is `C:/Users/admin/Documents/obs-studio-atomic-effects/UI`
+- `W32_PTHREADS_LIB`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug/deps/w32-pthreads/w32-pthreads.lib`
 
 ## Finish configure, generate, build it!
 
