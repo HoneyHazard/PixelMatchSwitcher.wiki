@@ -9,9 +9,10 @@
 ## Obtain source and begin configuring
 - `git clone git@github.com:HoneyHazard/PixelMatchSwitcher.git`
 - Use CMake or CMake-enabled IDE to generate a build structure
+- For reference, my build directory will be `C:\Users\admin\Documents\builds\PixelMatchSwitcher`
 
 ## CMake variables need to be set
-- `LIBOBS_LIB`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects-Desktop_x86_windows_msvc2017_pe_64bit-Debug/libobs/Debug/obs.lib`
+- `LIBOBS_LIB`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects/libobs/Debug/obs.lib`
 - `LIBOBS_INCLUDE_DIR`: mine is at `C:/Users/admin/Documents/obs-studio-atomic-effects/libobs`
 - `LIBOBS_FRONTEND_API_LIB`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects/UI/obs-frontend-api/Debug/obs-frontend-api.lib`
 - `LIBOBS_FRONTEND_INCLUDE_DIR`: mine is `C:/Users/admin/Documents/obs-studio-atomic-effects/UI/obs-frontend-api`
