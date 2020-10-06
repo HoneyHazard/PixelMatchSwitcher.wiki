@@ -12,6 +12,7 @@
 - For reference, my build directory will be `C:\Users\admin\Documents\builds\PixelMatchSwitcher`
 
 ## CMake variables need to be set
+- `BUILD_OUT_OF_TREE` set to `true`
 - `LibObs_DIR`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects/libobs/`
 - `LIBOBS_LIB`: mine is `C:/Users/admin/Documents/builds/obs-studio-atomic-effects/libobs/Debug/obs.lib`
 - `LIBOBS_INCLUDE_DIR`: mine is at `C:/Users/admin/Documents/obs-studio-atomic-effects/libobs`

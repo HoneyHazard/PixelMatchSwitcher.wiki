@@ -9,6 +9,7 @@
 - Use cmake, cmake-gui, or any editor that works with CMakeLists.txt to configure
 - [*] If you have installed OBS in the previous section, the following variables may have been autodetected. If not, you could configure these manually to point to your clone and build of the OBS atomic effects fork
 ```
+BUILD_OUT_OF_TREE=true
 LIBOBS_INCLUDE_DIR=<obs clone location>/libobs
 LIBOBS_FRONTEND_INCLUDE_DIR=<obs clone location>/UI/obs-frontend-api/
 LIBOBS_UI_DIR=<obs clone location>/UI
@@ -17,7 +18,7 @@ LIBOBS_FRONTEND_API_LIB=<obs build location>/UI/obs-frontend-api/libobs-frontend
 ```
 - Finish configure, generate and generate*
 
-## Install Instructions 
+## Install Instructions
 ```
 cd build
 sudo make install
