@@ -90,4 +90,6 @@ In the followup *Configure Project* screen, under *Desktop* select which configu
 
 Click *Configure Project*.
 
+In *Projects* > *Build* > *Build Settings* change `CMAKE_INSTALL_PREFIX` to `/usr`
+
 You are ready to build! Activate the build by right clicking the *obs-studio* solution to select *Build* or from the Qt Creator's *Build* menu.
