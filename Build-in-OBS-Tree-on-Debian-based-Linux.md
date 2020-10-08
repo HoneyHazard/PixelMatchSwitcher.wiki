@@ -4,6 +4,8 @@ This will get you building the atomic effects fork of OBS with Pixel Match Switc
 
 # Get prerequisites (Debian-based)
 
+## Main prerequisites
+
 ```
 sudo apt-get install \
    build-essential \
@@ -48,9 +50,23 @@ sudo apt-get install \
    libxcb1-dev
 ```
 
+## FDK AAC
 If you want FDK AAC, add non-free sources using instructions in [this article](https://wiki.debian.org/SourcesList), and then do:
 
-`sudo apt install apt install libfdk-aac-dev`
+```
+sudo apt update
+sudo apt install apt install libfdk-aac-dev`
+```
+
+## checkinstall
+*checkinstall* will allow you to build a .deb installation package.
+
+To install *checkinstall*, follow this article to [add the backports repo](https://backports.debian.org/Instructions/) and then:
+
+```
+sudo apt update
+sudo apt install checkinstall
+```
 
 # Obtain source
 
