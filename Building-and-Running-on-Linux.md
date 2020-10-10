@@ -16,7 +16,7 @@ LIBOBS_UI_DIR=<obs clone location>/UI
 LIBOBS_LIB=<obs build location>/libobs/libobs.so
 LIBOBS_FRONTEND_API_LIB=<obs build location>/UI/obs-frontend-api/libobs-frontend-api.so
 ```
-- Finish configure, generate and generate*
+- Finish configure, generate and build*
 
 ## Install Instructions
 ```
