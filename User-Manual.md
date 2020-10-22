@@ -20,7 +20,7 @@ Automask
 
 UI Elements Overview
 ====================
-Preset Window
+Presets Widget
 -------------
 Active Match Entries
 --------------------
@@ -39,7 +39,7 @@ Help
 
 UI Details
 ==========
-Preset Window
+Presets Widget
 -------------
 Active Match Entries
 --------------------
