@@ -1,5 +1,9 @@
-# Basic concepts
-## Match Image
+Basic concepts
+==============
+
+Match Image
+-----------
+
 ## Match Entry
 ## Switching for Match and No-Match
 ## Presets
