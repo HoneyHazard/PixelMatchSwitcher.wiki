@@ -23,9 +23,9 @@ UI Elements Overview
 
 ![UI Elements](images/ui_sections.png)
 
-![1](images/one.png = 16x16) Presets Widget
+<img alt="1" src="images/one.png" width="16" /> Presets Widget
 
-![2](images/two.png = 16x16) Match List
+<img alt="2" src="images/two.png" width="16"/> Match List
 
 -------------
 Active Match Entries
