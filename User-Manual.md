@@ -20,6 +20,7 @@ Automask
 
 UI Elements Overview
 ====================
+
 ![UI Elements](images/ui_sections.png)
 
 ![1](images/one.png = 16x16) Presets Widget
