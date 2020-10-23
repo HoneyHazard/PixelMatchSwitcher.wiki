@@ -23,9 +23,9 @@ UI Elements Overview
 
 ![UI Elements](images/ui_sections.png)
 
-<img alt="1" src="images/one.png" width="16" /> Presets Widget
+<img alt="1" src="images/one.png" width="16" /> [Presets Widget](#Presets-Widget)
 
-<img alt="2" src="images/two.png" width="16"/> Match List
+<img alt="2" src="images/two.png" width="16"/> [Match List](#Match-List)
 
 -------------
 Active Match Entries
@@ -45,18 +45,25 @@ Help
 
 UI Details
 ==========
-Preset Window
+
+Preset Widget
 -------------
+
 Active Match Entries
 --------------------
+
 Match Config
 ------------
+
 Match Result
 ------------
+
 Toggle Plugin Activity
 ----------------------
+
 Preview Mode
 ------------
+
 Preview Area
 ------------
 
