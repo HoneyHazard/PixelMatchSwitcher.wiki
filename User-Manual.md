@@ -22,9 +22,11 @@ UI Elements Overview
 ====================
 ![UI Elements](images/ui_sections.png)
 
-<img src="images/one.png" width="32"/> Presets Widget
+![1](images/one.png = 16x16) Presets Widget
+![2](images/two.png = 16x16) Match List
 
-![2](images/two.png = 32x32) Match List
+
+
 -------------
 Active Match Entries
 --------------------
