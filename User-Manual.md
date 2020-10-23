@@ -22,7 +22,8 @@ UI Elements Overview
 ====================
 ![UI Elements](images/ui_sections.png)
 
-Preset Window
+[1](images/one.png) Presets Widget
+[2](images/two.pmg) Match List
 -------------
 Active Match Entries
 --------------------
