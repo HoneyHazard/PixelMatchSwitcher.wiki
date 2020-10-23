@@ -39,7 +39,7 @@ UI Details
 
 Presets Controls
 ----------------
-![Preset Controls](images/preset-controls.png)
+![Preset Controls](images/preset_controls.png)
 
 Match List
 ----------
