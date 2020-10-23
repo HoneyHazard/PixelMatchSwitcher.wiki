@@ -23,9 +23,10 @@ UI Elements Overview
 
 ![UI Elements](images/ui_sections.png)
 
-<img alt="1" src="images/one.png" width="16" /> [**Presets Controls**](#Presets-Controls) Save/load/manage persistent matching presets  
-
-<img alt="2" src="images/two.png" width="16"/> [**Match List**](#Match-List) Label, prioritize, select match entries and control switching behavior
+| Item
+| ------------------------------------------------ | --------------------------------------------------------------------------------------- |
+| <img alt="1" src="images/one.png" width="16" />  | [**Presets Controls**](#Presets-Controls) Save/load/manage persistent matching presets  |
+| <img alt="2" src="images/two.png" width="16"/>   | [**Match List**](#Match-List) Label, prioritize, select match entries and control switching behavior |
 
 <img alt="3" src="images/three.png" width="16"/> [**Match Entry Configuration**](#Match-Entry-Configuration) Configure match image and settings for the selected match entry
 
