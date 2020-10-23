@@ -20,7 +20,9 @@ Automask
 
 UI Elements Overview
 ====================
-Presets Widget
+![UI Elements](images/ui_sections.png)
+
+Preset Window
 -------------
 Active Match Entries
 --------------------
@@ -39,7 +41,7 @@ Help
 
 UI Details
 ==========
-Presets Widget
+Preset Window
 -------------
 Active Match Entries
 --------------------
