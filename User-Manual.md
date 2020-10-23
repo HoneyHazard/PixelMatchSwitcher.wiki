@@ -23,6 +23,7 @@ UI Elements Overview
 ![UI Elements](images/ui_sections.png)
 
 ![1](images/one.png =32x32) Presets Widget
+
 ![2](images/two.png =32x32) Match List
 -------------
 Active Match Entries
