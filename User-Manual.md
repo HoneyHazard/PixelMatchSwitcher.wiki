@@ -35,24 +35,33 @@ UI Elements Overview
 
 UI Details
 ==========
+
 Presets Widget
--------------
+--------------
+
 Match List
---------------------
-Match Config
-------------
-Match Result
-------------
-Toggle Plugin Activity
-----------------------
+----------
+
+Match Entry Configuration
+-------------------------
+
+Match Entry Result
+------------------
+
+Plugin Activity Toggles
+-----------------------
+
 Preview Mode
 ------------
-Preview Area
+
+Help
 ------------
 
 Advanced Masking
 ================
+
 Manual Capture, Edit and Refresh
 --------------------------------
+
 Load from Existing Images
 -------------------------
