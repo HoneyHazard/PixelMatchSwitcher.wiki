@@ -23,8 +23,10 @@ UI Elements Overview
 
 ![UI Elements](images/ui_sections.png)
 
-<img alt="1" src="images/one.png" width="16" /> [Presets Widget](#Presets-Widget): Load and edit plugin presets
-<img alt="2" src="images/two.png" width="16"/> [Match List](#Match-List): Label match entries and control switching behavior
+<img alt="1" src="images/one.png" width="16" /> [**Presets Widget**](#Presets-Widget): Load and edit plugin presets
+
+<img alt="2" src="images/two.png" width="16"/> [**Match List**](#Match-List): Label match entries and control switching behavior
+
 <img alt="3" src="images/three.png" width="16"/> [Match Entry Configuration](#Match-Entry-Configuration)
 <img alt="4" src="images/four.png" width="16"/> [Match Entry Result](#Match-Entry-Result)
 <img alt="5" src="images/five.png" width="16"/> [Plugin Activity Toggles](#Plugin-Activity-Toggles)
