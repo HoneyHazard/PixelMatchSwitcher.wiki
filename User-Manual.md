@@ -23,9 +23,8 @@ UI Elements Overview
 ![UI Elements](images/ui_sections.png)
 
 ![1](images/one.png = 16x16) Presets Widget
+
 ![2](images/two.png = 16x16) Match List
-
-
 
 -------------
 Active Match Entries
