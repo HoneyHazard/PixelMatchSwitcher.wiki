@@ -1,3 +1,8 @@
+{% assign hello = "<b>hello world</b>" %}
+
+{{ hello }}
+{{ hello }}
+
 Basic concepts
 ==============
 Match Image
