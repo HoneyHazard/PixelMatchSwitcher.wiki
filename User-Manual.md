@@ -1,9 +1,16 @@
 Basic concepts
 ==============
+
+Match Entry
+  : todo
+
 Match Image
   : todo
 
-Match Entry Configuration:
+Match Parameters
+  : mask mode, location, allowed pixel error, match threshold
+
+Target Scene
   : todo
 
 Match Result
@@ -15,10 +22,7 @@ Match List
 Preset
   : todo
 
-Match Target and Transition:
-  : todo
-
-No-match Scene and Transition:
+No-match Target:
   : todo
 
 Basic Workflow
@@ -67,6 +71,54 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 
 Match List
 ----------
+
+Use the **Match List** to label, prioritize, select match entries and control switching behavior
+
+![Match List](images/match_list.png)
+
+Top of the Match List widget lets you add, remove, and reorder [match entries](#Match-Entry):
+
+![Match List Top](images/match_list_top.png)
+
+| Button | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> **Insert** | Insert a new match entry at the currently selected location |
+| <img alt="2" src="images/two.png" width="16" /> **Up** | Move the currently selected entry up |
+| <img alt="3" src="images/three.png" width="16" /> **Down** | Move the currently selected entry down |
+| <img alt="4" src="images/four.png" width="16" /> **Remove** | Removes the currently selected entry |
+
+Match List table:
+- lets you label and toggle [match entries](#Match-Entry)
+- shows you live [result](#Match-Entry-Result) for each entry
+- lets you configure [target scene](#Target-Scene) for each entry
+
+![Match List Table](images/match_list_middle.png)
+
+| Item | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> |  |
+| <img alt="2" src="images/two.png" width="16" /> |  |
+| <img alt="3" src="images/three.png" width="16" /> |  |
+| <img alt="4" src="images/four.png" width="16" /> |  |
+| <img alt="5" src="images/five.png" width="16" /> |  |
+| <img alt="6" src="images/six.png" width="16" /> |  |
+| <img alt="7" src="images/seven.png" width="16" /> |  |
+| <img alt="8" src="images/eight.png" width="16" /> |  |
+
+Bottom of the Match List widget lets you configure optional [fallback target](#No-match Target)
+
+![No-match Target](images/match_list_bottom.png)
+
+| Item | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> |  |
+| <img alt="2" src="images/two.png" width="16" /> |  |
+| <img alt="3" src="images/three.png" width="16" /> |  |
+| <img alt="4" src="images/four.png" width="16" /> |  |
+| <img alt="5" src="images/five.png" width="16" /> |  |
+| <img alt="6" src="images/six.png" width="16" /> |  |
+| <img alt="7" src="images/seven.png" width="16" /> |  |
+| <img alt="8" src="images/eight.png" width="16" /> |  |
 
 Match Entry Configuration
 -------------------------
