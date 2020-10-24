@@ -3,7 +3,7 @@ Basic concepts
 Match Image
   : todo
 
-Match Entry and Configuration:
+Match Entry Configuration:
   : todo
 
 Match Result
@@ -12,7 +12,7 @@ Match Result
 Match List
   : todo
 
-Preset:
+Preset
   : todo
 
 Match Target and Transition:
@@ -57,14 +57,14 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 
 | Item | Description |
 | - | - |
-| <img alt="1" src="images/one.png" width="16" /> |  |
-| <img alt="2" src="images/two.png" width="16" /> |  |
-| <img alt="3" src="images/three.png" width="16" /> |  |
-| <img alt="4" src="images/four.png" width="16" /> |  |
-| <img alt="5" src="images/five.png" width="16" /> |  |
-| <img alt="6" src="images/six.png" width="16" /> |  |
-| <img alt="7" src="images/seven.png" width="16" /> |  |
-| <img alt="8" src="images/eight.png" width="16" /> |  |
+| <img alt="1" src="images/one.png" width="16" /> **Unsaved Changes Indicator** | Shows an asterisk when unsaved changes were made matching and switching configuration |
+| <img alt="2" src="images/two.png" width="16" /> **Preset Selector** | Use the dropdown to select a saved preset |
+| <img alt="3" src="images/three.png" width="16" /> **Save** | Save preset |
+| <img alt="4" src="images/four.png" width="16" /> **Save As** | Alows saving preset under a different name |
+| <img alt="5" src="images/five.png" width="16" /> **Revert Changes** | Discards unsaved changes made to a preset |
+| <img alt="6" src="images/six.png" width="16" /> **New Configuration** | Switch to a new, blank configuration |
+| <img alt="7" src="images/seven.png" width="16" /> **Remove Preset** | Deletes a preset |
+
 Match List
 ----------
 
