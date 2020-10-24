@@ -1,13 +1,25 @@
 Basic concepts
 ==============
 Match Image
------------
-Match Entry
------------
-Switching for Match and No-Match
---------------------------------
-Presets
--------
+  : todo
+
+Match Entry and Configuration:
+  : todo
+
+Match Result
+  : todo
+
+Match List
+  : todo
+
+Preset:
+  : todo
+
+Match Target and Transition:
+  : todo
+
+No-match Scene and Transition:
+  : todo
 
 Basic Workflow
 ==============
@@ -39,10 +51,20 @@ UI Details
 
 Presets Controls
 ----------------
-Use **Preset Controls** widget to save/load/manage persistent [presets](#Presets).
+Use **Preset Controls** widget to save/load/manage persistent match rule [presets](#Presets).
 
 ![Preset Controls](images/preset_controls.png)
 
+| Item | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> |  |
+| <img alt="2" src="images/two.png" width="16" /> |  |
+| <img alt="3" src="images/three.png" width="16" /> |  |
+| <img alt="4" src="images/four.png" width="16" /> |  |
+| <img alt="5" src="images/five.png" width="16" /> |  |
+| <img alt="6" src="images/six.png" width="16" /> |  |
+| <img alt="7" src="images/seven.png" width="16" /> |  |
+| <img alt="8" src="images/eight.png" width="16" /> |  |
 Match List
 ----------
 
