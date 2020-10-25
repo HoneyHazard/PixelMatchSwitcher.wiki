@@ -98,6 +98,8 @@ Match List table:
 
 Entries are shown in the order of priority, with the highest priority entry being at index 1.
 
+Only one entry can be selected at a time, and its row appears highlighted in the table. Selected entry becomes target for insert, remove, move up or move down actions.
+
 ![Match List Table](images/match_list_middle.png)
 
 | Column | Description |
