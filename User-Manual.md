@@ -113,20 +113,14 @@ Only one entry can be selected at a time, and its row appears highlighted in the
 
 -----
 
-Bottom of the Match List widget lets you configure optional [fallback target](#No-match-Target)
+Bottom of the Match List widget lets you configure an optional [fallback target](#No-match-Target)
 
 ![No-match Target](images/match_list_bottom.png)
 
 | Item | Description |
 | - | - |
-| <img alt="1" src="images/one.png" width="16" /> |  |
-| <img alt="2" src="images/two.png" width="16" /> |  |
-| <img alt="3" src="images/three.png" width="16" /> |  |
-| <img alt="4" src="images/four.png" width="16" /> |  |
-| <img alt="5" src="images/five.png" width="16" /> |  |
-| <img alt="6" src="images/six.png" width="16" /> |  |
-| <img alt="7" src="images/seven.png" width="16" /> |  |
-| <img alt="8" src="images/eight.png" width="16" /> |  |
+| <img alt="1" src="images/one.png" width="16" /> **No-match Scene** | Use the dropdown to select [which scene](#No-match-Target), if any, is activated when none of the entries in the match list have matched |
+| <img alt="2" src="images/two.png" width="16" /> **No-match Transition** | Use the dropdown to specify which transition (Cut, Fade, or other) will be used when switching to the [No-match Scene](#No-match-Target) |
 
 Match Entry Configuration
 -------------------------
