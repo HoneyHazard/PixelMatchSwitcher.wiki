@@ -85,8 +85,8 @@ Top of the Match List widget lets you add, remove, and reorder [match entries](#
 | Button | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> **Insert** | Insert a new match entry at the currently selected location |
-| <img alt="2" src="images/two.png" width="16" /> **Up** | Move the currently selected entry up |
-| <img alt="3" src="images/three.png" width="16" /> **Down** | Move the currently selected entry down |
+| <img alt="2" src="images/two.png" width="16" /> **Up** | Move the currently selected entry up, making it higher priority |
+| <img alt="3" src="images/three.png" width="16" /> **Down** | Move the currently selected entry down, making it lower priority |
 | <img alt="4" src="images/four.png" width="16" /> **Remove** | Removes the currently selected entry |
 
 -----
@@ -96,22 +96,22 @@ Match List table:
 - shows you live [result](#Match-Entry-Result) for each entry
 - lets you configure [target scene](#Target-Scene) for each entry
 
+Entries are shown in the order of priority, with the highest priority entry being at index 1.
+
 ![Match List Table](images/match_list_middle.png)
 
-| Item | Description |
+| Column | Description |
 | - | - |
-| <img alt="1" src="images/one.png" width="16" /> |  |
-| <img alt="2" src="images/two.png" width="16" /> |  |
-| <img alt="3" src="images/three.png" width="16" /> |  |
-| <img alt="4" src="images/four.png" width="16" /> |  |
-| <img alt="5" src="images/five.png" width="16" /> |  |
-| <img alt="6" src="images/six.png" width="16" /> |  |
-| <img alt="7" src="images/seven.png" width="16" /> |  |
-| <img alt="8" src="images/eight.png" width="16" /> |  |
+| <img alt="1" src="images/one.png" width="16" /> **Enable** | Toggle the checkbox to enable or disable an entry |
+| <img alt="2" src="images/two.png" width="16" /> **Label** | Displays entries' labels. Double click to assign a label |
+| <img alt="3" src="images/three.png" width="16" /> **Target Scene** | Use the dropdown to select which scene is activated when an entry is matched
+| <img alt="4" src="images/four.png" width="16" /> **Transition** | Use the dropdown to select which transition is activated when an entry is matched (Cut, Fade, or other) |
+| <img alt="5" src="images/five.png" width="16" /> **Linger ms** | When an entry goes from "matched" to "not matched", specify how many milliseconds the "matched" state will linger.
+| <img alt="6" src="images/six.png" width="16" /> **Result** | Shows what percentage of pixels have been matched in the [match result](#Match-Result) |
 
 -----
 
-Bottom of the Match List widget lets you configure optional [fallback target](#No-match Target)
+Bottom of the Match List widget lets you configure optional [fallback target](#No-match-Target)
 
 ![No-match Target](images/match_list_bottom.png)
 
