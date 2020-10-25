@@ -102,8 +102,8 @@ Only one entry can be selected at a time, and its row appears highlighted in the
 
 ![Match List Table](images/match_list_middle.png)
 
-| Column | Description |
-| - | - |
+| | Column | Description |
+| - | - | - |
 | <img alt="1" src="images/one.png" width="16" /> | **Enable** | Toggle the checkbox to enable or disable an entry |
 | <img alt="2" src="images/two.png" width="16" /> | **Label** | Displays entries' labels. Double-click a cell to assign a descriptive label |
 | <img alt="3" src="images/three.png" width="16" /> | **Target Scene** | Use the dropdown to select which scene is activated when an entry is matched
