@@ -120,7 +120,7 @@ Bottom of the Match List widget lets you configure an optional [fallback target]
 | Item | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> **No-match Scene** | Use the dropdown to select [which scene](#No-match-Target), if any, is activated when none of the entries in the match list have matched |
-| <img alt="2" src="images/two.png" width="16" /> **No-match Transition** | Use the dropdown to specify which transition (Cut, Fade, or other) will be used when switching to the [No-match Scene](#No-match-Target) |
+| <img alt="2" src="images/two.png" width="16" /> **No-match Transition** | Use the dropdown to specify which transition (Cut, Fade, or other) will be used when switching to the [no-match scene](#No-match-Target) |
 
 Match Entry Configuration
 -------------------------
