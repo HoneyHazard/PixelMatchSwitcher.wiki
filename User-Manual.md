@@ -25,12 +25,18 @@ Preset
 No-match Target:
   : todo
 
+Automask:
+  : todo
+
 Basic Workflow
 ==============
+
 Open Plugin
 -----------
+
 Add Match Entry
 ---------------
+
 Automask
 --------
 
@@ -124,6 +130,18 @@ Bottom of the Match List widget lets you configure an optional [fallback target]
 
 Match Entry Configuration
 -------------------------
+This widget configures all of the [match parameters](#Match-Parameters) for [match entries](#Match-Entry).
+
+![Match Configuration Widget](images/match_config.png)
+
+Capture Image Controls
+----------------------
+Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, these controls are shown to extract a match image from the video feed.
+
+![Capture Image Controls](images/match_config_capture.png)
+
+Match Image Preview
+-------------------
 
 Match Entry Result
 ------------------
