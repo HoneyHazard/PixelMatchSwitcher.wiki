@@ -130,7 +130,7 @@ Bottom of the Match List widget lets you configure an optional [fallback target]
 
 Match Entry Configuration
 -------------------------
-This widget configures all of the [match parameters](#Match-Parameters) for [match entries](#Match-Entry).
+This widget configures all of the [match parameters](#Match-Parameters) for the selected [match entry](#Match-Entry).
 
 ![Match Configuration Widget](images/match_config.png)
 
