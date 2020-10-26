@@ -142,6 +142,9 @@ Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configur
 
 Match Image Preview
 -------------------
+Once user has clicked the **Accept** button of [Capture Image Controls](#Capture-Image-Controls), this dialog is shown to preview the match image and verify it's good.
+
+![Match Image Preview](images/match_image_preview.png)
 
 Match Entry Result
 ------------------
