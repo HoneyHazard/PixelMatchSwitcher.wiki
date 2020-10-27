@@ -153,7 +153,7 @@ This widget provides controls for configuring all of the [match parameters](#Mat
 | <img alt="5" src="images/five.png" width="16" /> **Refresh** | For an existing match image, allows reloading that image into plugin after it has changed on disk |
 | <img alt="6" src="images/six.png" width="16" /> **Image File Path** | Displays the file path for an existing match image. Will indicate error if the file is missing or have failed be open. |
 | <img alt="7" src="images/seven.png" width="16" /> **Mask Mode** | Select a [mask mode](#Mask-Mode) from a dropdown |
-| <img alt="8" src="images/eight.png" width="16" /> | Location in the video where the [match image](#Match-Image) will be placed for matching. Normally, does not need to be manually assigned when using the [Capture Controls](#Capture-Image-Controls)  |
+| <img alt="8" src="images/eight.png" width="16" /> **Location X and Y**| Location in the video, in pixels, where the top left of the [match image](#Match-Image) will be placed for matching. Normally, does not need to be manually assigned when using the [Capture Controls](#Capture-Image-Controls).  |
 | <img alt="9" src="images/nine.png" width="16" /> **Allowed Pixel Error** | Set percentage for [allowed pixel error](#Allowed-Pixel-Error) |
 | <img alt="10" src="images/ten.png" width="16" /> **Match Threshold** | Set percentage for [match threshold](#Match-Threshold) |
 
