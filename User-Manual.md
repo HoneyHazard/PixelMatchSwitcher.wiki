@@ -8,7 +8,7 @@ Match Image
   : todo
 
 Match Image Capture:
-  : todo
+  : extracting match image from the video feed.
 
 Match Parameters
   : mask mode, location, allowed pixel error, match threshold
@@ -17,9 +17,6 @@ Allowed Pixel Error:
   : todo
 
 Mask Mode
-  : todo
-
-Automask:
   : todo
 
 Target Scene
@@ -38,16 +35,17 @@ No-match Target:
   : todo
 
 
-Basic Workflow
-==============
-
-Open Plugin
------------
-
-Add Match Entry
----------------
 
 Automask
+==============
+Describe what it is
+
+Walkthrough
+-----------
+
+- Open Plugin
+- Add Match Entry
+- Automask
 --------
 
 UI Elements Overview
@@ -159,12 +157,15 @@ This widget provides controls for configuring all of the [match parameters](#Mat
 
 Capture Image Controls
 ----------------------
-Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, the #
-
-
- these controls are shown to extract a match image from the video feed.
+Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, the [Preview Area](#Preview-Area) goes into selection mode, and the **Capture Image Controls** are shown to perform the [Match Image capture](#Match-Image-Capture).
 
 ![Capture Image Controls](images/match_config_capture.png)
+
+| Button | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> **Accept Capture** | After a region is selected in the [Preview Area](#Preview-Area), will signal going forward with using that region as the source for match image, and [Match Image Preview](#Match-Image-Preview) will be shown. Can be used to trigger instant, maskless captures, or to complete the [Automask](#Automask) process. |
+| <img alt="2" src="images/two.png" width="16" /> | After a region is selected in the [Preview Area](#Preview-Area), will initiate the [Automask](#Automask) process |
+| <img alt="3" src="images/three.png" width="16" /> **Cancel Capture** | Will hide the **Capture Image Controls** so the [Match Entry Configuration](#Match-Entry-Configuration) widget goes back to its normal, non-capture state |
 
 Match Image Preview
 -------------------
