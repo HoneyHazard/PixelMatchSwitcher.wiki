@@ -157,14 +157,14 @@ This widget provides controls for configuring all of the [match parameters](#Mat
 
 Capture Image Controls
 ----------------------
-Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, the [Preview Area](#Preview-Area) goes into selection mode, and the **Capture Image Controls** are shown to perform the [Match Image capture](#Match-Image-Capture).
+Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, the [Preview Area](#Preview-Area) goes into selection mode, and the **Capture Image Controls** are shown to perform the [Match Image Capture](#Match-Image-Capture).
 
 ![Capture Image Controls](images/match_config_capture.png)
 
 | Button | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> **Accept Capture** | After a region is selected in the [Preview Area](#Preview-Area), will signal going forward with using that region as the source for match image, and [Match Image Preview](#Match-Image-Preview) will be shown. Can be used to trigger instant, maskless captures, or to complete the [Automask](#Automask) process. |
-| <img alt="2" src="images/two.png" width="16" /> | After a region is selected in the [Preview Area](#Preview-Area), will initiate the [Automask](#Automask) process |
+| <img alt="2" src="images/two.png" width="16" /> After a region is selected in the [Preview Area](#Preview-Area), will initiate the [Automask](#Automask) process |
 | <img alt="3" src="images/three.png" width="16" /> **Cancel Capture** | Will hide the **Capture Image Controls** so the [Match Entry Configuration](#Match-Entry-Configuration) widget goes back to its normal, non-capture state |
 
 Match Image Preview
@@ -172,6 +172,12 @@ Match Image Preview
 Once user has clicked the **Accept** button of [Capture Image Controls](#Capture-Image-Controls), this dialog is shown to preview the match image and verify it's good.
 
 ![Match Image Preview](images/match_image_preview.png)
+
+| Item | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> **Image Preview** | Displays the captured match image to user. In the event [Automask](#Automask) process was used, the masked-out regions will be filled with either a background color or with a checkboard pattern indicating alpha transparency (depending on the [Mask Mode](#Mask-Mode)). |
+| <img alt="2" src="images/two.png" width="16" /> **Save** | If the image is good, press **Save** to activate a file save dialog. Upon successful save, [Match Image Configuration](#Match-Image-Configuration) for the selected entry will be updated with the saved file location, as well as X and Y coordinates for placing the image in the video |
+| <img alt="3" src="images/three.png" width="16" /> **Cancel** | Press **Cancel** to go back and select a different region in the video, restart the [Automask](#Automask) process, or cancel the capture request alltogether |
 
 Match Entry Result
 ------------------
