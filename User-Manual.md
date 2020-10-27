@@ -7,8 +7,20 @@ Match Entry
 Match Image
   : todo
 
+Match Image Capture:
+  : todo
+
 Match Parameters
   : mask mode, location, allowed pixel error, match threshold
+
+Allowed Pixel Error:
+  : todo
+
+Mask Mode
+  : todo
+
+Automask:
+  : todo
 
 Target Scene
   : todo
@@ -25,8 +37,6 @@ Preset
 No-match Target:
   : todo
 
-Automask:
-  : todo
 
 Basic Workflow
 ==============
@@ -54,7 +64,7 @@ UI Elements Overview
 | <img alt="5" src="images/five.png" width="16"/> [**Plugin Activity Toggles**](#Plugin-Activity-Toggles) | Top-level on/off switches of plugin's main activities |
 | <img alt="6" src="images/six.png" width="16"/> [**Preview Mode Selector**](#Preview-Mode-Selector) | Control what is being previewed in the [Preview Area](#Preview-Area) |
 | <img alt="7" src="images/seven.png" width="16"/> [**Help Area**](#Help-Area) | Show information about the plugin, activate debugging tools and (eventually) show user help |
-| <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | Preview matching visualization or the match image of the currently selected match entry |
+| <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | The area used to show match image or state of the matching in the video, and allows selection of a region for [capturing a match image](#Match-Image-Capture) |
 
 UI Details
 ==========
@@ -130,13 +140,29 @@ Bottom of the Match List widget lets you configure an optional [fallback target]
 
 Match Entry Configuration
 -------------------------
-This widget configures all of the [match parameters](#Match-Parameters) for the selected [match entry](#Match-Entry).
+This widget provides controls for configuring all of the [match parameters](#Match-Parameters) for the selected [match entry](#Match-Entry).
 
 ![Match Configuration Widget](images/match_config.png)
 
+| Item | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> **Capture** | Press to show the [Capture Image Controls](#Capture-Image-Controls) for extracting a [match image](#Match-Image) from video |
+| <img alt="2" src="images/two.png" width="16" /> **Open File** | Press to obtain a [match image](#Match-Image) from a file on disk |
+| <img alt="3" src="images/three.png" width="16" /> **Edit** | Not implemented; reserved for possibly activating a basic image editor in the future |
+| <img alt="4" src="images/four.png" width="16" /> **Open Folder** | For an existing match image show the file's folder so it can be opened in an external editor |
+| <img alt="5" src="images/five.png" width="16" /> **Refresh** | For an existing match image, allows reloading that image into plugin after it has changed on disk |
+| <img alt="6" src="images/six.png" width="16" /> **Image File Path** | Displays the file path for an existing match image. Will indicate error if the file is missing or have failed be open. |
+| <img alt="7" src="images/seven.png" width="16" /> **Mask Mode** | Select a [mask mode](#Mask-Mode) from a dropdown |
+| <img alt="8" src="images/eight.png" width="16" /> | Location in the video where the [match image](#Match-Image) will be placed for matching. Normally, does not need to be manually assigned when using the [Capture Controls](#Capture-Image-Controls)  |
+| <img alt="9" src="images/nine.png" width="16" /> **Allowed Pixel Error** | Set percentage for [allowed pixel error](#Allowed-Pixel-Error) |
+| <img alt="10" src="images/ten.png" width="16" /> **Match Threshold** | Set percentage for [match threshold](#Match-Threshold) |
+
 Capture Image Controls
 ----------------------
-Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, these controls are shown to extract a match image from the video feed.
+Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, the #
+
+
+ these controls are shown to extract a match image from the video feed.
 
 ![Capture Image Controls](images/match_config_capture.png)
 
@@ -179,3 +205,5 @@ WIP
 | <img alt="6" src="images/six.png" width="16" /> |  |
 | <img alt="7" src="images/seven.png" width="16" /> |  |
 | <img alt="8" src="images/eight.png" width="16" /> |  |
+| <img alt="9" src="images/nine.png" width="16" /> |  |
+| <img alt="10" src="images/ten.png" width="16" /> |  |
