@@ -181,6 +181,14 @@ Once user has clicked the **Accept** button of [Capture Image Controls](#Capture
 
 Match Entry Result
 ------------------
+This widget displays detailed [match result](#Match-Result) status for the selected match entry.
+
+![Match Result](images/match_result.png)
+
+The details shown are:
+- How many pixels were match-compared (not masked out)
+- How many of the compared pixels have matched, as dictated by the **allowed pixel error** of the entry's [match parameters](#Match-Parameters)
+- "Match" or "no match" status, based on whether the percentage of matched pixels to compared pixels has exceeded the **match threshold** of the [match parameters](#Match-Parameters)
 
 Plugin Activity Toggles
 -----------------------
