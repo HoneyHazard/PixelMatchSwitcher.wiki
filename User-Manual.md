@@ -221,8 +221,13 @@ The selector controls what is being shown in the **Preview Area**. Jump to [Prev
 | <img alt="2" src="images/two.png" width="16" /> **Region** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show a live matching visualization in the video that is centered on the match region |
 | <img alt="3" src="images/three.png" width="16" /> **Match Image** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show the entry's [match image](#Match-Image). If **Alpha** [mask mode](#Mask-Mode) is active, the masked-out areas of the image will be indicated by a checkerboard pattern. |
 
+The **Region** and **Match Image** preview modes are only available when a [match entry](#Match-Entry) is selected that has an assigned and valid [match image](#Match-Image).
+
 Preview Area
 ------------
+- Video Mode
+- Selection Mode
+- Region Mode
 
 Advanced Masking
 ================
