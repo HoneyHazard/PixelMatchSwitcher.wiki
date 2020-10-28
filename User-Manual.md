@@ -1,38 +1,3 @@
-# Table of Contents
-- [Pixel Match Filter](#pixel-match-filter)
-- [UI Elements Overview](#ui-elements-overview)
-- [Basic concepts](#basic-concepts)
-  * [Match Entry](#match-entry)
-  * [Match Image](#match-image)
-  * [Match Parameters](#match-parameters)
-  * [Mask Mode](#mask-mode)
-  * [Match Image Capture](#match-image-capture)
-  * [Target Scene](#target-scene)
-  * [Match Result](#match-result)
-  * [Match List](#match-list)
-  * [Preset](#preset)
-  * [No-match Target](#no-match-target)
-- [Automask](#automask)
-- [Walkthrough](#walkthrough)
-- [UI Details](#ui-details)
-  * [Presets Controls](#presets-controls)
-  * [Match List](#match-list-1)
-  * [Match Entry Configuration](#match-entry-configuration)
-  * [Capture Image Controls](#capture-image-controls)
-  * [Match Image Preview](#match-image-preview)
-  * [Match Entry Result](#match-entry-result)
-  * [Plugin Activity Toggles](#plugin-activity-toggles)
-  * [Preview Mode Selector](#preview-mode-selector)
-  * [Preview Area](#preview-area)
-    + [Selection Mode](#preview-area-selection-mode)
-    + [Video Mode](#preview-area-video-mode)
-    + [Region Mode](#preview-area-region-mode)
-    + [Match Image Mode](#preview-area-match-image-mode)
-- [Advanced Masking](#advanced-masking)
-  * [Manual Capture, Edit and Refresh](#manual-capture-edit-and-refresh)
-  * [Load from Existing Images](#load-from-existing-images)
-- [WIP](#wip)
-
 # Pixel Match Filter
 
 # UI Elements Overview
@@ -52,15 +17,15 @@
 
 # Basic concepts
 
-## Match Entry
+### Match Entry
 Match entry is the simplest
 
-## Match Image
+### Match Image
 
-## Match Parameters
+### Match Parameters
 mask mode, location, allowed pixel error, match threshold
 
-## Mask Mode
+### Mask Mode
 TODO
 
 ## Match Image Capture
@@ -81,8 +46,7 @@ TODO
 ## No-match Target
 TODO
 
-
-# Automask
+# Automask Walkthrough
 
 Describe what it is
 
