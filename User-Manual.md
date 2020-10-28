@@ -220,7 +220,9 @@ The **Region** and **Match Image** preview modes are only available when a [matc
 
 ## Preview Area
 
-The **Preview Area** is used to show match image or state of the matching in the video, and allows selection of a region for capturing a match image
+The **Preview Area** is used to show match image or state of the matching in the video, and allows selection of a region for capturing a match image.
+
+The [Video](#Preview-Area-Video-Mode), [Region](#Preview-Area-Region-Mode), and [Match Image](#Preview-Area-Match-Image-Mode) modes can be switched between using the [Preview Mode Selector](#Preview-Mode-Selector). The [Selection Mode](#Preview-Area-Selection-Mode) is activated when the **Capture** button of [Match Entry Configuration] (#Match-Entry-Configuration) is clicked, and the [Capture Image Controls](#Capture-Image-Controls) are shown.
 
 ### Preview Area: Video Mode
 
@@ -234,15 +236,19 @@ Given a [match entry](#Match-Entry) has been selected in the [Match List](#Match
 
 ### Preview Area: Region Mode
 
-The **Region Mode** is only available when a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) and has an assigned and valid [match image](#Match-Image). The mode will show a live matching visualization in the video that is centered on the match region. Color visualization is the same, with compared and matching pixels being **green**, and compared but unmatched appearing **red**:
+The **Region Mode** will show a live matching visualization in the video that is centered on the match region. Color visualization is the same, with compared and matching pixels being **green**, and compared but unmatched appearing **red**:
 
 ![Preview Area: Video and Visualization](images/preview_area_region.png)
 
+The **Region Mode** is only available when a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) and has an assigned and valid [match image](#Match-Image).
+
 ### Preview Area: Match Image Mode
 
-The **Region Mode** is only available when a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) and has an assigned and valid [match image](#Match-Image). The mode simply shows the match image. If **Alpha** [mask mode](#Mask_mode) is active, the masked-out areas of the image will be indicated by a checkerboard pattern:
+The **Match Image Mode** simply shows the match image. If **Alpha** [mask mode](#Mask_mode) is active, the masked-out areas of the image will be indicated by a checkerboard pattern:
 
 ![Preview Area: Match Image](images/preview_area_match_image.png)
+
+The **Match Image Mode** is only available when a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) and has an assigned and valid [match image](#Match-Image).
 
 ### Preview Area: Selection Mode
 
