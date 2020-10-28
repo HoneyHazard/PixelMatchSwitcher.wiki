@@ -218,8 +218,8 @@ The selector controls what is being shown in the **Preview Area**. Jump to [Prev
 | Preview Mode | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> **Video** | The **Preview Area** shows video as it goes through the plugin, as well as live visualization of matching for a selected [match entry](#Match-Entry). |
-| <img alt="2" src="images/two.png" width="16" /> **Region** | Given a selected [match entry](#Match-Entry), shows live matching visualization in the video that is centered on the match region |
-| <img alt="3" src="images/three.png" width="16" /> **Match Image** | Given a selected [match entry](#Match-Entry), shows the entry's [match image](#Match-Image). When **Alpha** [mask mode](#Mask-Mode) is active, the masked-out areas of the image will be indicated by a checkerboard pattern. |
+| <img alt="2" src="images/two.png" width="16" /> **Region** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show a live matching visualization in the video that is centered on the match region |
+| <img alt="3" src="images/three.png" width="16" /> **Match Image** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show the entry's [match image](#Match-Image). If **Alpha** [mask mode](#Mask-Mode) is active, the masked-out areas of the image will be indicated by a checkerboard pattern. |
 
 Preview Area
 ------------
