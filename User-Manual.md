@@ -213,7 +213,7 @@ The selector controls what is being shown in the **Preview Area**. Jump to [Prev
 | Preview Mode | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> **Video** | The **Preview Area** shows video as it goes through the plugin, as well as live visualization of matching for a selected [match entry](#Match-Entry). |
-| <img alt="2" src="images/two.png" width="16" /> **Region** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show a live matching visualization in the video that is centered on the match region |
+| <img alt="2" src="images/two.png" width="16" /> **Region** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show a live visualization of matching in the video that is centered on the match region |
 | <img alt="3" src="images/three.png" width="16" /> **Match Image** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show the entry's [match image](#Match-Image). If **Alpha** [mask mode](#Mask-Mode) is active, the masked-out areas of the image will be indicated by a checkerboard pattern. |
 
 The **Region** and **Match Image** preview modes are only available when a [match entry](#Match-Entry) is selected that has an assigned and valid [match image](#Match-Image).
@@ -228,15 +228,23 @@ In **Video Mode** the **Preview Area** shows video as it goes through the plugin
 
 ![Preview Area: Video](images/preview_area_video.png)
 
-Given a selected [match entry](#Match-Entry) with an assigned and valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for a selected match entry:
+Given a selected [match entry](#Match-Entry) with an assigned and valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for a selected match entry. When pixels that are to be compared have "matched", as defined by the **allowed pixel error** [parameter](#Match-Parameters), are shown in **green**. Otherwise, the compared and "unmatched" pixels will be shown in **red**.
 
 ![Preview Area: Video and Visualization](images/preview_area_video_visualize.png)
 
-### Preview Area: Selection Mode
-
 ### Preview Area: Region Mode
 
+The **Region Mode** is only available when a [match entry](#Match-Entry) is selected and has an assigned and valid [match image](#Match-Image). The mode will show a live matching visualization in the video that is centered on the match region:
+
+![Preview Area: Video and Visualization](images/preview_area_video_visualize.png)
+
 ### Preview Area: Match Image Mode
+
+The **Match Image Mode** is only available when a [match entry](#Match-Entry) is selected and has an assigned and valid [match image](#Match-Image). The mode simply shows the match image. If **Alpha** [mask mode](#Mask_mode) is active, the masked-out areas of the image will be indicated by a checkerboard pattern:
+
+![Preview Area: Match Image](images/preview_area_match_image.png)
+
+### Preview Area: Selection Mode
 
 # Advanced Masking
 
