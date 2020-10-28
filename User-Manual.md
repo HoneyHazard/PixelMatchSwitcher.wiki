@@ -31,17 +31,14 @@ The match parameters describe how the [match image](#match-image) is being used 
 #### Mask Mode
 Describes how the background areas of the [match image](#match-image) are indicated.
 
-| Mask Mode | Alpha | Green | Magenta | Black | Custom |
+| **Mask Mode** | Alpha | Green | Magenta | Black | Custom |
 | - | - | - | - | - | - |
-| Color Value | alpha = 1 | 0x00FF00 | 0xFF00FF | 0x000000 | Custom |
-| Example | | | | |
+| **Mask Color Value** | alpha = 1 | 0x00FF00 | 0xFF00FF | 0x000000 | Custom |
+| **Example** | ![Alpha Example](images/alpha_mask.png) | ![Green Example](images/green_mask.png) | ![Magenta Example](images/magenta_mask.png) | ![Black Example](images/black_mask.png) | ![Custom Example](images/custom_mask.png) |
 
 #### X and Y location
 #### allowed pixel error
 #### match threshold
-
-#### Mask Mode
-TODO
 
 ### Match Image Capture
 extracting match image from the video feed.
