@@ -258,7 +258,7 @@ You use this mode to select a rectangular region of the video where a [match ima
 
 Any part of the video outside of the selection rectangle will be dimmed, so that the region being selected stands out:
 
-![Preview Area: Selection](images/preview_area_match_selection.png)
+![Preview Area: Selection](images/preview_area_selection.png)
 
 # Advanced Masking
 
