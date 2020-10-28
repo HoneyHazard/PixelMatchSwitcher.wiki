@@ -197,12 +197,12 @@ Plugin Activity Toggles
 -----------------------
 The widget provides top-level on/off switches of plugin's main activities. The behavior for each switch is described below.
 
-| Enable Matching |
+| Enable Matching | Behavior |
 | - | - |
 | **ON** | Plugin connects to the [Pixel Match Filter](#Pixel-Match-Filter), the match images are loaded into memory, and matching is active |
 | **OFF** | Plugin detaches from the [Pixel Match Filter](#Pixel-Match-Filter), the match images are unloaded, and NO matching is active |
 
-| Enable Switching |
+| Enable Switching | Behavior |
 | - | - |
 | **ON** | Switching is active. The highest priority [entry](#Match-Entry) that [matched](#Match-Result) will cause a switch to the [target scene](#Target-Scene). [No-match target](#No-Match-Target), if specified, will also be causing scene transitions in the absence of matched entries. |
 | **OFF** | No scene switching occurs |
