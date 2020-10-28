@@ -17,33 +17,37 @@
 
 # Basic concepts
 
-### Match Entry
-Match entry is the simplest
+### **Match Entry**
+Describes how individual elements in video are being identified and reacted to. Each match entry consists of a [match image](#match-image) and [match parameters](#match-parameters). Each match entry, when enabled, will produce a [match result](#match-result).
 
 ### Match Image
 
 ### Match Parameters
-mask mode, location, allowed pixel error, match threshold
+
+#### mask mode
+#### X and Y location
+#### allowed pixel error
+#### match threshold
 
 ### Mask Mode
 TODO
 
-## Match Image Capture
+### Match Image Capture
 extracting match image from the video feed.
 
-## Target Scene
+### Target Scene
 TODO
 
-## Match Result
+### Match Result
 TODO
 
-## Match List
+### Match List
 TODO
 
-## Preset
+### Preset
 TODO
 
-## No-match Target
+### No-match Target
 TODO
 
 # Automask Walkthrough
