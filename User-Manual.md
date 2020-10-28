@@ -37,7 +37,7 @@ Describes how the [background/mask](#match-image-mask) areas of the [match image
 
 | **Mask Mode** | Alpha | Green | Magenta | Black | Custom |
 | - | - | - | - | - | - |
-| **Mask Color Value** | alpha = 1 | 0x00FF00 | 0xFF00FF | 0x000000 | Custom |
+| **Mask Color Value** | alpha = 0 | 0x00FF00 | 0xFF00FF | 0x000000 | Custom |
 | **Example** | ![Alpha Example](images/alpha_mask.png) | ![Green Example](images/green_mask.png) | ![Magenta Example](images/magenta_mask.png) | ![Black Example](images/black_mask.png) | ![Custom Example](images/custom_mask.png) |
 
 #### X and Y location
