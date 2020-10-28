@@ -197,6 +197,8 @@ Plugin Activity Toggles
 -----------------------
 The widget provides top-level on/off switches of plugin's main activities. The behavior for each switch is described below.
 
+![Activity Toggles](images/activity_toggles.png)
+
 | Enable Matching | Behavior |
 | - | - |
 | **ON** | Plugin connects to the [Pixel Match Filter](#Pixel-Match-Filter), the match images are loaded into memory, and matching is active |
