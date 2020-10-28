@@ -17,19 +17,23 @@
 
 # Basic concepts
 
-### **Match Entry**
+### Match Entry
 Describes how individual elements in video are being identified and reacted to. Each match entry consists of a [match image](#match-image) and [match parameters](#match-parameters). Each match entry, when enabled, will produce a [match result](#match-result).
 
 ### Match Image
+A match image is like a template for matching a region of video. The pixels of the match image are being matched against the pixels of the video.
+
+A match image will typically have a background region that is indicated by a designated color, or by having [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values being set to 0 to indicate transparency. See [mask mode](#mask-mode).
 
 ### Match Parameters
+Together with the [match image](#match-image) the match parameters describe how each
 
 #### mask mode
 #### X and Y location
 #### allowed pixel error
 #### match threshold
 
-### Mask Mode
+#### Mask Mode
 TODO
 
 ### Match Image Capture
