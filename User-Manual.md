@@ -222,7 +222,7 @@ The **Region** and **Match Image** preview modes are only available when a [matc
 
 The **Preview Area** is used to show match image or state of the matching in the video, and allows selection of a region for capturing a match image.
 
-The [Video](#Preview-Area-Video-Mode), [Region](#Preview-Area-Region-Mode), and [Match Image](#Preview-Area-Match-Image-Mode) modes can be switched between using the [Preview Mode Selector](#Preview-Mode-Selector). The [Selection Mode](#Preview-Area-Selection-Mode) is activated when the **Capture** button of [Match Entry Configuration] (#Match-Entry-Configuration) is clicked, and the [Capture Image Controls](#Capture-Image-Controls) are shown.
+The [Video](#Preview-Area-Video-Mode), [Region](#Preview-Area-Region-Mode), and [Match Image](#Preview-Area-Match-Image-Mode) modes can be switched between using the [Preview Mode Selector](#Preview-Mode-Selector). The [Selection Mode](#Preview-Area-Selection-Mode) is activated when the **Capture** button of [Match Entry Configuration](#Match-Entry-Configuration) is clicked, and the [Capture Image Controls](#Capture-Image-Controls) are shown.
 
 ### Preview Area: Video Mode
 
@@ -251,6 +251,14 @@ The **Match Image Mode** simply shows the match image. If **Alpha** [mask mode](
 The **Match Image Mode** is only available when a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) and has an assigned and valid [match image](#Match-Image).
 
 ### Preview Area: Selection Mode
+
+The **Selection Mode** is activated when the **Capture** button of [Match Entry Configuration](#Match-Entry-Configuration) is clicked, and the [Capture Image Controls](#Capture-Image-Controls) are shown.
+
+You use this mode to select a rectangular region of the video where a [match image](#Match-Image) will be [captured](#Match-Image-Capture). Simply select a region like you would with a typical rectangular selection tool of an image editor.
+
+Any part of the video outside of the selection rectangle will be dimmed, so that the region being selected stands out:
+
+![Preview Area: Selection](images/preview_area_match_selection.png)
 
 # Advanced Masking
 
