@@ -33,11 +33,11 @@ The match parameters describe how the [match image](#match-image) is being used 
 The parameters are configured by the [Match Parameters Controls](#Match-Parameters-Controls) of [Match Entry Configuration UI](#Match-Entry-Configuration). The visualization options provided by the [Preview Area](#Preview-Area), and the [Match Entry Result](#Match-Entry-Result) viewer are useful to finding optimal parameters.
 
 #### Mask Mode
-Describes how the [background/mask](#match-image-mask) areas of the [match image](#match-image) are indicated.
+Describes how the [background/mask](#match-image-mask) areas of the [match image](#match-image) are indicated. Mask value/condition has to match exactly for pixel to be considered masked out.
 
 | **Mask Mode** | Alpha | Green | Magenta | Black | Custom |
 | - | - | - | - | - | - |
-| **Mask Color Value** | alpha = 0 | 0x00FF00 | 0xFF00FF | 0x000000 | Custom |
+| **Mask-Out Value** | alpha = 0 | 0x00FF00 | 0xFF00FF | 0x000000 | Custom |
 | **Example** | ![Alpha Example](images/alpha_mask.png) | ![Green Example](images/green_mask.png) | ![Magenta Example](images/magenta_mask.png) | ![Black Example](images/black_mask.png) | ![Custom Example](images/custom_mask.png) |
 
 #### X and Y location
@@ -50,8 +50,9 @@ This is a percentage rating of how close an individual pixel of a [match image](
 - Setting **allowed pixel error** to **5-20%** can provide adequate levels of pixel error tolerance in many scenarios.
 
 | **Allowed Pixel Error** | 1.0% | 3.0% | 5.0% | 10.0% |
+| - | - | - | - | - |
 | [**Region Preview**](#Preview-Area-Region-Mode) | [Region Preview 1%](images/allowed_pixel_error_1.png) | [Region Preview 3%](images/allowed_pixel_error_3.png) | [Region Preview 5%](images/allowed_pixel_error_5.png) | [Region Preview 10%](images/allowed_pixel_error_10.png)
-| **% Pixels Matched** | 7.6% | 49.9% | 80.5% | 98.0% |
+| **% Comparisons Matched** | 7.6% | 49.9% | 80.5% | 98.0% |
 
 #### Match Threshold
 This is a percentage rating of how many of the compared [match image](#match-image) pixels (that are not part of the [match image mask](#match-image-mask)), have to match, so that the [match entry](#match-entry) is considered ["matched"](#match-entry-result).
