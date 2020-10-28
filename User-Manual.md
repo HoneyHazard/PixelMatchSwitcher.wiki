@@ -222,9 +222,21 @@ The **Region** and **Match Image** preview modes are only available when a [matc
 
 The **Preview Area** is used to show match image or state of the matching in the video, and allows selection of a region for capturing a match image
 
-- Video Mode
-- Selection Mode
-- Region Mode
+### Preview Area: Video Mode
+
+In **Video Mode** the **Preview Area** shows video as it goes through the plugin:
+
+![Preview Area: Video](images/preview_area_video.png)
+
+Given a selected [match entry](#Match-Entry) with an assigned and valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for a selected match entry:
+
+![Preview Area: Video and Visualization](images/preview_area_video_visualize.png)
+
+### Preview Area: Selection Mode
+
+### Preview Area: Region Mode
+
+### Preview Area: Match Image Mode
 
 # Advanced Masking
 
