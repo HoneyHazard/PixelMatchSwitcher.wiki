@@ -63,8 +63,8 @@ UI Elements Overview
 | <img alt="3" src="images/three.png" width="16"/> [**Match Entry Config**](#Match-Entry-Configuration) | Configure match image and settings for the selected match entry |
 | <img alt="4" src="images/four.png" width="16"/> [**Match Entry Result**](#Match-Entry-Result) | Displays detailed match result status for the selected match entry |
 | <img alt="5" src="images/five.png" width="16"/> [**Plugin Activity Toggles**](#Plugin-Activity-Toggles) | Top-level on/off switches of plugin's main activities |
-| <img alt="6" src="images/six.png" width="16"/> [**Preview Mode Selector**](#Preview-Mode-Selector) | Control what is being previewed in the [Preview Area](#Preview-Area) |
-| <img alt="7" src="images/seven.png" width="16"/> [**Help Area**](#Help-Area) | Show information about the plugin, activate debugging tools and (eventually) show user help |
+| <img alt="6" src="images/six.png" width="16"/> [**Preview Mode Selector**](#Preview-Mode-Selector) | Control what is being shown in the [Preview Area](#Preview-Area) |
+| <img alt="7" src="images/seven.png" width="16"/> **Help Area** | Show information about the plugin, activate debugging tools and (eventually) show user help |
 | <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | The area used to show match image or state of the matching in the video, and allows selection of a region for [capturing a match image](#Match-Image-Capture) |
 
 UI Details
@@ -211,9 +211,18 @@ The widget provides top-level on/off switches of plugin's main activities. The b
 
 Preview Mode Selector
 ---------------------
+The selector controls what is being shown in the **Preview Area**. Jump to [Preview Area](#Preview-Area) for more details of each mode.
 
-Help-Area
----------
+![Preview Mode](images/preview_mode.png)
+
+| Preview Mode | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> **Video** | The **Preview Area** shows video as it goes through the plugin, as well as live visualization of matching for a selected [match entry](#Match-Entry). |
+| <img alt="2" src="images/two.png" width="16" /> **Region** | Given a selected [match entry](#Match-Entry), shows live matching visualization in the video that is centered on the match region |
+| <img alt="3" src="images/three.png" width="16" /> **Match Image** | Given a selected [match entry](#Match-Entry), shows the entry's [match image](#Match-Image). When **Alpha** [mask mode](#Mask-Mode) is active, the masked-out areas of the image will be indicated by a checkerboard pattern. |
+
+Preview Area
+------------
 
 Advanced Masking
 ================
