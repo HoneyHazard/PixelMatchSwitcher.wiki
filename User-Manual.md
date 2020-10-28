@@ -44,10 +44,10 @@ Describes how the [background/mask](#match-image-mask) areas of the [match image
 This is the X and Y location, in pixels, where the top left of the [match image](#match-image) will be placed in video, for matching.
 
 #### Allowed Pixel Error
-This is a percentage rating of how close an individual pixel of a [match image](#match-image) has to be to a pixel of video - in order to be considered matched.
-- Setting **allowed pixel error** to **0%** means pixel color value has to match exactly for the pixel to be considered "matched". Any difference in pixel value, no matter how small, will result in "no match".
-- Setting **allowed pixel error** to **100%** would mean any difference is tolerated, which will be useful only in limited cases.
-- Setting **allowed pixel error** to **5-20%** can provide adequate levels of pixel error tolerance in many scenarios.
+This is a percentage rating of how close an individual pixel value of a [match image](#match-image) has to be to a pixel of video - in order to be considered matched.
+- **0%** would mean pixel color value has to match exactly for the pixel to be considered "matched". Any difference in pixel value, no matter how small, will result in "no match".
+- **100%** would mean any difference is tolerated, which will be useful only in limited cases.
+- **5-20%** can provide adequate levels of pixel error tolerance in many scenarios.
 
 | **Allowed Pixel Error** | 1.0% | 3.0% | 5.0% | 10.0% |
 | - | - | - | - | - |
@@ -56,10 +56,10 @@ This is a percentage rating of how close an individual pixel of a [match image](
 
 #### Match Threshold
 This is a percentage rating of how many of the compared [match image](#match-image) pixels (that are not part of the [match image mask](#match-image-mask)), have to match, so that the [match entry](#match-entry) is considered ["matched"](#match-entry-result).
-- Setting **match threshold** to **0%** would mean any comparison of pixels, no matter how few, will always make the entry "match", which will not be useful at all.
-- Setting **match threshold** to **100%** means every compared pixel **has to** match for the entry to be "matched", which will be useful only in limited cases.
-- Setting **match threshold** to **70-95%** can be a good place to start in many cases.
-- The right value for **match threshold** works best in conjunction with a good [match image](#match-image), [match image mask](#match-image-mask), and an appropriate [allowed pixel error](#allowed-pixel-error).
+- **0%** would mean any comparison of pixels, no matter how few, will always make the entry "match", which will not be useful at all.
+- **100%** would mean every pixel comparison **has to match** for the entry to be "matched", which will be useful only in limited cases.
+- **70-95%** can be a good place to start in many cases.
+- The right value for works best in conjunction with a good [match image](#match-image), [match image mask](#match-image-mask), and an appropriate [allowed pixel error](#allowed-pixel-error).
 
 ### Match Image Capture
 extracting match image from the video feed.
