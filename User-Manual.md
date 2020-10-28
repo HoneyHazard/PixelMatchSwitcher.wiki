@@ -21,15 +21,19 @@
 Describes how individual elements in video are being identified and reacted to. Each match entry consists of a [match image](#match-image) and [match parameters](#match-parameters). Each match entry, when enabled, will produce a [match result](#match-result).
 
 ### Match Image
-A match image is like a template for matching a region of video. The pixels of the match image are being matched against the pixels of the video.
+A **match image** is like a template for scanning a specific region in video for a pattern of interest. The pixels of the match image are being compared to the pixels of the video to determine a match.
 
-A match image will typically have a background region that is indicated by a designated color, or by having the [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values of the image being set to 0 to indicate transparency. See [mask mode](#mask-mode).
+<a name="Match Image Mask" /> A match image will typically have a **background/mask** region. The pixels in the background area are not participating in matching comparisons. This mask can be defined by a designated color, or by having the [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values of the image being set to 0 to indicate transparency. See [mask mode](#mask-mode).
+
+Operations on match images are activated by the [Image Operation Buttons](#Image-Operation-Buttons) of [Match Configuration UI](#Match-Entry-Configration). Images can be loaded from any file available to user. More conveniently, match image can be extracted from video by the process of [Match Image Capture](#Match Image Capture).
 
 ### Match Parameters
 The match parameters describe how the [match image](#match-image) is being used to perform matching.
 
+The parameters are configured by the [Match Parameters Controls](#Match-Parameters-Controls) of [Match Entry Configuration UI](#Match-Entry-Configuration). The visualization options provided by the [Preview Area](#Preview-Area), and the [Match Entry Result](#Match-Entry-Result) viewer are useful to finding optimal parameters.
+
 #### Mask Mode
-Describes how the background areas of the [match image](#match-image) are indicated.
+Describes how the [background/mask](#match-image-mask) areas of the [match image](#match-image) are indicated.
 
 | **Mask Mode** | Alpha | Green | Magenta | Black | Custom |
 | - | - | - | - | - | - |
@@ -37,8 +41,24 @@ Describes how the background areas of the [match image](#match-image) are indica
 | **Example** | ![Alpha Example](images/alpha_mask.png) | ![Green Example](images/green_mask.png) | ![Magenta Example](images/magenta_mask.png) | ![Black Example](images/black_mask.png) | ![Custom Example](images/custom_mask.png) |
 
 #### X and Y location
-#### allowed pixel error
-#### match threshold
+This is the X and Y location, in pixels, where the top left of the [match image](#match-image) will be placed in video, for matching.
+
+#### Allowed Pixel Error
+This is a percentage rating of how close an individual pixel of a [match image](#match-image) has to be to a pixel of video - in order to be considered matched.
+- Setting **allowed pixel error** to **0%** means pixel color value has to match exactly for the pixel to be considered "matched". Any difference in pixel value, no matter how small, will result in "no match".
+- Setting **allowed pixel error** to **100%** would mean any difference is tolerated, which will be useful only in limited cases.
+- Setting **allowed pixel error** to **5-20%** can provide adequate levels of pixel error tolerance in many scenarios.
+
+| **Allowed Pixel Error** | 1.0% | 3.0% | 5.0% | 10.0% |
+| [**Region Preview**](#Preview-Area-Region-Mode) | [Region Preview 1%](images/allowed_pixel_error_1.png) | [Region Preview 3%](images/allowed_pixel_error_3.png) | [Region Preview 5%](images/allowed_pixel_error_5.png) | [Region Preview 10%](images/allowed_pixel_error_10.png)
+| **% Pixels Matched** | 7.6% | 49.9% | 80.5% | 98.0% |
+
+#### Match Threshold
+This is a percentage rating of how many of the compared [match image](#match-image) pixels (that are not part of the [match image mask](#match-image-mask)), have to match, so that the [match entry](#match-entry) is considered ["matched"](#match-entry-result).
+- Setting **match threshold** to **0%** would mean any comparison of pixels, no matter how few, will always make the entry "match", which will not be useful at all.
+- Setting **match threshold** to **100%** means every compared pixel **has to** match for the entry to be "matched", which will be useful only in limited cases.
+- Setting **match threshold** to **70-95%** can be a good place to start in many cases.
+- The right value for **match threshold** works best in conjunction with a good [match image](#match-image), [match image mask](#match-image-mask), and an appropriate [allowed pixel error](#allowed-pixel-error).
 
 ### Match Image Capture
 extracting match image from the video feed.
@@ -143,6 +163,8 @@ This widget provides controls for configuring all of the [match parameters](#Mat
 
 ![Match Configuration Widget](images/match_config.png)
 
+### Image Operation Buttons
+
 | Item | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> **Capture** | Press to show the [Capture Image Controls](#Capture-Image-Controls) for extracting a [match image](#Match-Image) from video |
@@ -151,6 +173,11 @@ This widget provides controls for configuring all of the [match parameters](#Mat
 | <img alt="4" src="images/four.png" width="16" /> **Open Folder** | For an existing match image show the file's folder so it can be opened in an external editor |
 | <img alt="5" src="images/five.png" width="16" /> **Refresh** | For an existing match image, allows reloading that image into plugin after it has changed on disk |
 | <img alt="6" src="images/six.png" width="16" /> **Image File Path** | Displays the file path for an existing match image. Will indicate error if the file is missing or have failed be open. |
+
+### Match Parameters Controls
+
+| Item | Description |
+| - | - |
 | <img alt="7" src="images/seven.png" width="16" /> **Mask Mode** | Select a [mask mode](#Mask-Mode) from a dropdown |
 | <img alt="8" src="images/eight.png" width="16" /> **Location X and Y**| Location in the video, in pixels, where the top left of the [match image](#Match-Image) will be placed for matching. Normally, does not need to be manually assigned when using the [Capture Controls](#Capture-Image-Controls).  |
 | <img alt="9" src="images/nine.png" width="16" /> **Allowed Pixel Error** | Set percentage for [allowed pixel error](#Allowed-Pixel-Error) |
@@ -187,9 +214,9 @@ This widget displays detailed [match result](#Match-Result) status for the selec
 ![Match Result](images/match_result.png)
 
 The details shown are:
-- How many pixels were match-compared (not masked out)
-- How many of the compared pixels have matched, as dictated by the **allowed pixel error** of the entry's [match parameters](#Match-Parameters)
-- "Match" or "no match" status, based on whether the percentage of matched pixels to compared pixels has exceeded the **match threshold** of the [match parameters](#Match-Parameters)
+- How many pixels of the [match image](#match-image) were compared with video (not [masked](#match-image-mask) out)
+- How many individual pixel comparisons have matched, as dictated by the [allowed pixel error](#allowed-pixel-error).
+- <span style="color:green">**MATCH**</span> or <span style="color:red">**NO MATCH**</span> status, based on whether the percentage of matched pixels to compared pixels has exceeded the [match threshold](#match-threshold).
 
 ## Plugin Activity Toggles
 
@@ -225,11 +252,11 @@ The **Region** and **Match Image** preview modes are only available when a [matc
 
 The **Preview Area** is used to show match image or state of the matching in the video, and allows selection of a region for capturing a match image.
 
-The [Video](#Preview-Area-Video-Mode), [Region](#Preview-Area-Region-Mode), and [Match Image](#Preview-Area-Match-Image-Mode) modes can be switched between using the [Preview Mode Selector](#Preview-Mode-Selector). The [Selection Mode](#Preview-Area-Selection-Mode) is activated when the **Capture** button of [Match Entry Configuration](#Match-Entry-Configuration) is clicked.
+The [Video](#Preview-Area-Video-Mode), [Region](#Preview-Area-Region-Mode), and [Match Image](#Preview-Area-Match-Image-Mode) modes can be switched between using the [Preview Mode Selector](#Preview-Mode-Selector). The [Selection Mode](#Preview-Area-Selection-Mode) is activated when the **Capture** button of [Match Parameters Controls](#Match-Parameters-Controls) is clicked.
 
 ### Preview Area: Selection Mode
 
-The **Selection Mode** is activated when the **Capture** button of [Match Entry Configuration](#Match-Entry-Configuration) is clicked, and the [Capture Image Controls](#Capture-Image-Controls) are shown.
+The **Selection Mode** is activated when the **Capture** button of the [Match Parameters Controls](#Match-Parameters-Controls) is clicked, and the [Capture Image Controls](#Capture-Image-Controls) are shown.
 
 You use this mode to select a rectangular region of the video where a [match image](#Match-Image) will be [captured](#Match-Image-Capture). Use the mouse to select a region like you would with a typical rectangular selection tool of an image editor.
 
@@ -243,13 +270,13 @@ In **Video Mode** the **Preview Area** shows video as it goes through the plugin
 
 ![Preview Area: Video](images/preview_area_video.png)
 
-Given a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) that has a valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for the selected match entry. When pixels, that are to be compared, have "matched" (as defined by the **allowed pixel error** [parameter](#Match-Parameters)), they are shown in **green**. Otherwise, the compared and "unmatched" pixels will be shown in **red**:
+Given a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) that has a valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for the selected match entry. When pixels, that are to be compared, have "matched" (as defined by the **allowed pixel error** [parameter](#Match-Parameters)), they are highlighted <span style="color:green">**green**</span>. Otherwise, the compared and "unmatched" pixels will be highlighted <span style="color:red">**red**</span>:
 
 ![Preview Area: Video and Visualization](images/preview_area_video_visualize.png)
 
 ### Preview Area: Region Mode
 
-The **Region Mode** will show a live matching visualization in the video that is centered on the match region. Color visualization is the same, with compared and matching pixels being **green**, and compared but unmatched appearing **red**:
+The **Region Mode** will show a live matching visualization in the video that is centered on the match region. Color visualization is the same as in [Video Mode](#Preview-Area-Video-Mode), with compared and matching pixels highlighted <span style="color:green">**green**</span>, and compared but unmatched highlighted <span style="color:red">**red**</span>:
 
 ![Preview Area: Video and Visualization](images/preview_area_region.png)
 
