@@ -230,13 +230,13 @@ In **Video Mode** the **Preview Area** shows video as it goes through the plugin
 
 Given a selected [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) that has a valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for a selected match entry. When pixels that are to be compared have "matched", as defined by the **allowed pixel error** [parameter](#Match-Parameters), are shown in **green**. Otherwise, the compared and "unmatched" pixels will be shown in **red**.
 
-![Preview Area: Video and Visualization](images/preview_area_video.png)
+![Preview Area: Video and Visualization](images/preview_area_video_visualize.png)
 
 ### Preview Area: Region Mode
 
 The **Region Mode** is only available when a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) and has an assigned and valid [match image](#Match-Image). The mode will show a live matching visualization in the video that is centered on the match region:
 
-![Preview Area: Video and Visualization](images/preview_area_video_visualize.png)
+![Preview Area: Video and Visualization](images/preview_area_region.png)
 
 ### Preview Area: Match Image Mode
 
