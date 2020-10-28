@@ -51,7 +51,7 @@ This is a percentage rating of how close an individual pixel of a [match image](
 
 | **Allowed Pixel Error** | 1.0% | 3.0% | 5.0% | 10.0% |
 | - | - | - | - | - |
-| [**Region Preview**](#Preview-Area-Region-Mode) | [Region Preview 1%](images/allowed_pixel_error_1.png) | [Region Preview 3%](images/allowed_pixel_error_3.png) | [Region Preview 5%](images/allowed_pixel_error_5.png) | [Region Preview 10%](images/allowed_pixel_error_10.png)
+| [**Region Preview**](#Preview-Area-Region-Mode) | [Region Preview 1%](images/allowed_pixel_error_1.png) | [Region Preview 3%](images/allowed_pixel_error_3.png) | [Region Preview 5%](images/allowed_pixel_error_5.png) | [Region Preview 10%](images/allowed_pixel_error_10.png) |
 | **% Comparisons Matched** | 7.6% | 49.9% | 80.5% | 98.0% |
 
 #### Match Threshold
@@ -271,7 +271,7 @@ In **Video Mode** the **Preview Area** shows video as it goes through the plugin
 
 ![Preview Area: Video](images/preview_area_video.png)
 
-Given a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) that has a valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for the selected match entry. When pixels, that are to be compared, have "matched" (as defined by the **allowed pixel error** [parameter](#Match-Parameters)), they are highlighted <span style="color:green">**green**</span>. Otherwise, the compared and "unmatched" pixels will be highlighted <span style="color:red">**red**</span>:
+Given a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) that has a valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for the selected match entry. When pixels, that are to be compared, have "matched" (as defined by the **allowed pixel error** [parameter](#Match-Parameters)), they are highlighted <font color="green">**green**</font>. Otherwise, the compared and "unmatched" pixels will be highlighted <font color="red">**red**</font>:
 
 ![Preview Area: Video and Visualization](images/preview_area_video_visualize.png)
 
