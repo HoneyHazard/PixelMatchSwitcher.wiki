@@ -23,12 +23,19 @@ Describes how individual elements in video are being identified and reacted to. 
 ### Match Image
 A match image is like a template for matching a region of video. The pixels of the match image are being matched against the pixels of the video.
 
-A match image will typically have a background region that is indicated by a designated color, or by having [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values being set to 0 to indicate transparency. See [mask mode](#mask-mode).
+A match image will typically have a background region that is indicated by a designated color, or by having the [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values of the image being set to 0 to indicate transparency. See [mask mode](#mask-mode).
 
 ### Match Parameters
-Together with the [match image](#match-image) the match parameters describe how each
+The match parameters describe how the [match image](#match-image) is being used to perform matching.
 
-#### mask mode
+#### Mask Mode
+Describes how the background areas of the [match image](#match-image) are indicated.
+
+| Mask Mode | Alpha | Green | Magenta | Black | Custom |
+| - | - | - | - | - | - |
+| Color Value | alpha = 1 | 0x00FF00 | 0xFF00FF | 0x000000 | Custom |
+| Example | | | | |
+
 #### X and Y location
 #### allowed pixel error
 #### match threshold
