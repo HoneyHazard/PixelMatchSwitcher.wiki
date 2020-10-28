@@ -1,24 +1,70 @@
+# Table of Contents
+- [Pixel Match Filter](#pixel-match-filter)
+- [UI Elements Overview](#ui-elements-overview)
+- [Basic concepts](#basic-concepts)
+  * [Match Entry](#match-entry)
+  * [Match Image](#match-image)
+  * [Match Parameters](#match-parameters)
+  * [Mask Mode](#mask-mode)
+  * [Match Image Capture](#match-image-capture)
+  * [Target Scene](#target-scene)
+  * [Match Result](#match-result)
+  * [Match List](#match-list)
+  * [Preset](#preset)
+  * [No-match Target](#no-match-target)
+- [Automask](#automask)
+- [Walkthrough](#walkthrough)
+- [UI Details](#ui-details)
+  * [Presets Controls](#presets-controls)
+  * [Match List](#match-list-1)
+  * [Match Entry Configuration](#match-entry-configuration)
+  * [Capture Image Controls](#capture-image-controls)
+  * [Match Image Preview](#match-image-preview)
+  * [Match Entry Result](#match-entry-result)
+  * [Plugin Activity Toggles](#plugin-activity-toggles)
+  * [Preview Mode Selector](#preview-mode-selector)
+  * [Preview Area](#preview-area)
+    + [Selection Mode](#preview-area--selection-mode)
+    + [Video Mode](#preview-area--video-mode)
+    + [Region Mode](#preview-area--region-mode)
+    + [Match Image Mode](#preview-area--match-image-mode)
+- [Advanced Masking](#advanced-masking)
+  * [Manual Capture, Edit and Refresh](#manual-capture--edit-and-refresh)
+  * [Load from Existing Images](#load-from-existing-images)
+- [WIP](#wip)
+
 # Pixel Match Filter
 
-# Walkthrough
-- Open Plugin
-- Add Match Entry
-- Automask
+# UI Elements Overview
+
+![UI Elements](images/ui_sections.png)
+
+| Item | Description |
+| - | - |
+| <img alt="1" src="images/one.png" width="16" /> [**Presets Controls**](#Presets-Controls) | Save/load/manage persistent matching presets  |
+| <img alt="2" src="images/two.png" width="16"/> [**Match List**](#Match-List)  |  Label, prioritize, select match entries and control switching behavior |
+| <img alt="3" src="images/three.png" width="16"/> [**Match Entry Config**](#Match-Entry-Configuration) | Configure match image and settings for the selected match entry |
+| <img alt="4" src="images/four.png" width="16"/> [**Match Entry Result**](#Match-Entry-Result) | Displays detailed match result status for the selected match entry |
+| <img alt="5" src="images/five.png" width="16"/> [**Plugin Activity Toggles**](#Plugin-Activity-Toggles) | Top-level on/off switches of plugin's main activities |
+| <img alt="6" src="images/six.png" width="16"/> [**Preview Mode Selector**](#Preview-Mode-Selector) | Control what is being shown in the [Preview Area](#Preview-Area) |
+| <img alt="7" src="images/seven.png" width="16"/> **Help Area** | Show information about the plugin, activate debugging tools and (eventually) show user help |
+| <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | The area used to show match image or state of the matching in the video, and allows selection of a region for [capturing a match image](#Match-Image-Capture) |
 
 # Basic concepts
 
 ## Match Entry
+Match entry is the simplest
 
 ## Match Image
-
-## Match Image Capture
-extracting match image from the video feed.
 
 ## Match Parameters
 mask mode, location, allowed pixel error, match threshold
 
 ## Mask Mode
 TODO
+
+## Match Image Capture
+extracting match image from the video feed.
 
 ## Target Scene
 TODO
@@ -40,21 +86,10 @@ TODO
 
 Describe what it is
 
-
-# UI Elements Overview
-
-![UI Elements](images/ui_sections.png)
-
-| Item | Description |
-| - | - |
-| <img alt="1" src="images/one.png" width="16" /> [**Presets Controls**](#Presets-Controls) | Save/load/manage persistent matching presets  |
-| <img alt="2" src="images/two.png" width="16"/> [**Match List**](#Match-List)  |  Label, prioritize, select match entries and control switching behavior |
-| <img alt="3" src="images/three.png" width="16"/> [**Match Entry Config**](#Match-Entry-Configuration) | Configure match image and settings for the selected match entry |
-| <img alt="4" src="images/four.png" width="16"/> [**Match Entry Result**](#Match-Entry-Result) | Displays detailed match result status for the selected match entry |
-| <img alt="5" src="images/five.png" width="16"/> [**Plugin Activity Toggles**](#Plugin-Activity-Toggles) | Top-level on/off switches of plugin's main activities |
-| <img alt="6" src="images/six.png" width="16"/> [**Preview Mode Selector**](#Preview-Mode-Selector) | Control what is being shown in the [Preview Area](#Preview-Area) |
-| <img alt="7" src="images/seven.png" width="16"/> **Help Area** | Show information about the plugin, activate debugging tools and (eventually) show user help |
-| <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | The area used to show match image or state of the matching in the video, and allows selection of a region for [capturing a match image](#Match-Image-Capture) |
+# Walkthrough
+- Open Plugin
+- Add Match Entry
+- Automask
 
 # UI Details
 
