@@ -51,7 +51,7 @@ This is a percentage rating of how close an individual pixel of a [match image](
 
 | **Allowed Pixel Error** | 1.0% | 3.0% | 5.0% | 10.0% |
 | - | - | - | - | - |
-| [**Region Preview**](#Preview-Area-Region-Mode) | [Region Preview 1%](images/allowed_pixel_error_1.png) | [Region Preview 3%](images/allowed_pixel_error_3.png) | [Region Preview 5%](images/allowed_pixel_error_5.png) | [Region Preview 10%](images/allowed_pixel_error_10.png) |
+| [**Region Preview**](#Preview-Area-Region-Mode) | ![Region Preview 1%](images/allowed_pixel_error_1.png) | ![Region Preview 3%](images/allowed_pixel_error_3.png) | ![Region Preview 5%](images/allowed_pixel_error_5.png) | ![Region Preview 10%](images/allowed_pixel_error_10.png) |
 | **% Comparisons Matched** | 7.6% | 49.9% | 80.5% | 98.0% |
 
 #### Match Threshold
