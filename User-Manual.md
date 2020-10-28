@@ -228,7 +228,7 @@ In **Video Mode** the **Preview Area** shows video as it goes through the plugin
 
 ![Preview Area: Video](images/preview_area_video.png)
 
-Given a selected [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) that has a valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for a selected match entry. When pixels that are to be compared have "matched", as defined by the **allowed pixel error** [parameter](#Match-Parameters), are shown in **green**. Otherwise, the compared and "unmatched" pixels will be shown in **red**.
+Given a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) that has a valid [match image](#Match-Image), the **Preview Area** will also show a live visualization of matching for the selected match entry. When pixels that are to be compared have "matched", as defined by the **allowed pixel error** [parameter](#Match-Parameters), are shown in **green**. Otherwise, the compared and "unmatched" pixels will be shown in **red**.
 
 ![Preview Area: Video and Visualization](images/preview_area_video_visualize.png)
 
