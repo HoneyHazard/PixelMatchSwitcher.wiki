@@ -254,7 +254,7 @@ The **Match Image Mode** is only available when a [match entry](#Match-Entry) ha
 
 The **Selection Mode** is activated when the **Capture** button of [Match Entry Configuration](#Match-Entry-Configuration) is clicked, and the [Capture Image Controls](#Capture-Image-Controls) are shown.
 
-You use this mode to select a rectangular region of the video where a [match image](#Match-Image) will be [captured](#Match-Image-Capture). Simply select a region like you would with a typical rectangular selection tool of an image editor.
+You use this mode to select a rectangular region of the video where a [match image](#Match-Image) will be [captured](#Match-Image-Capture). Use the mouse to select a region like you would with a typical rectangular selection tool of an image editor.
 
 Any part of the video outside of the selection rectangle will be dimmed, so that the region being selected stands out:
 
