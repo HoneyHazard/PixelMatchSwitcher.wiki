@@ -1,5 +1,4 @@
-Basic concepts
-==============
+# Basic concepts
 
 Pixel Match Filter
   : todo
@@ -38,9 +37,8 @@ No-match Target:
   : todo
 
 
+# Automask
 
-Automask
-==============
 Describe what it is
 
 Walkthrough
@@ -51,8 +49,7 @@ Walkthrough
 - Automask
 --------
 
-UI Elements Overview
-====================
+# UI Elements Overview
 
 ![UI Elements](images/ui_sections.png)
 
@@ -67,11 +64,10 @@ UI Elements Overview
 | <img alt="7" src="images/seven.png" width="16"/> **Help Area** | Show information about the plugin, activate debugging tools and (eventually) show user help |
 | <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | The area used to show match image or state of the matching in the video, and allows selection of a region for [capturing a match image](#Match-Image-Capture) |
 
-UI Details
-==========
+# UI Details
 
-Presets Controls
-----------------
+## Presets Controls
+
 Use **Preset Controls** widget to save/load/manage persistent match rule [presets](#Presets).
 
 ![Preset Controls](images/preset_controls.png)
@@ -86,8 +82,7 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 | <img alt="6" src="images/six.png" width="16" /> **New Configuration** | Switch to a new, blank configuration |
 | <img alt="7" src="images/seven.png" width="16" /> **Remove Preset** | Deletes a configuration preset |
 
-Match List
-----------
+## Match List
 
 Use the **Match List** to label, prioritize, select match entries and control switching behavior
 
@@ -139,8 +134,8 @@ Bottom of the Match List widget lets you configure an optional [fallback target]
 | <img alt="1" src="images/one.png" width="16" /> **No-match Scene** | Use the dropdown to select [which scene](#No-match-Target), if any, is activated when none of the entries in the match list have matched |
 | <img alt="2" src="images/two.png" width="16" /> **No-match Transition** | Use the dropdown to specify which transition (Cut, Fade, or other) will be used when switching to the [no-match scene](#No-match-Target) |
 
-Match Entry Configuration
--------------------------
+## Match Entry Configuration
+
 This widget provides controls for configuring all of the [match parameters](#Match-Parameters) for the selected [match entry](#Match-Entry).
 
 ![Match Configuration Widget](images/match_config.png)
@@ -158,8 +153,8 @@ This widget provides controls for configuring all of the [match parameters](#Mat
 | <img alt="9" src="images/nine.png" width="16" /> **Allowed Pixel Error** | Set percentage for [allowed pixel error](#Allowed-Pixel-Error) |
 | <img alt="10" src="images/ten.png" width="16" /> **Match Threshold** | Set percentage for [match threshold](#Match-Threshold) |
 
-Capture Image Controls
-----------------------
+## Capture Image Controls
+
 Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, the [Preview Area](#Preview-Area) goes into selection mode, and the **Capture Image Controls** are shown to perform the [Match Image Capture](#Match-Image-Capture).
 
 ![Capture Image Controls](images/match_config_capture.png)
@@ -170,8 +165,8 @@ Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configur
 | <img alt="2" src="images/two.png" width="16" /> **Begin Auto-mask** | After a region is selected in the [Preview Area](#Preview-Area), will initiate the [Automask](#Automask) process. During the process, the button will appear pressed and be labeled "Auto-mask: Active" |
 | <img alt="3" src="images/three.png" width="16" /> **Cancel Capture** | Will hide the **Capture Image Controls**, so the capture request is cancelled and the [Match Entry Configuration](#Match-Entry-Configuration) widget goes back to its normal, non-capture state |
 
-Match Image Preview
--------------------
+## Match Image Preview
+
 Once user has clicked the **Accept** button of [Capture Image Controls](#Capture-Image-Controls), this dialog is shown to preview the match image and verify it's good.
 
 ![Match Image Preview](images/match_image_preview.png)
@@ -182,8 +177,8 @@ Once user has clicked the **Accept** button of [Capture Image Controls](#Capture
 | <img alt="2" src="images/two.png" width="16" /> **Save** | If the image is good, press **Save** to activate a file save dialog. Upon successful save, [Match Image Configuration](#Match-Image-Configuration) for the selected entry will be updated with the saved file location, as well as X and Y coordinates for placing the image in the video |
 | <img alt="3" src="images/three.png" width="16" /> **Cancel** | Press **Cancel** to go back and select a different region in the video, restart the [Automask](#Automask) process, or cancel the capture request altogether |
 
-Match Entry Result
-------------------
+## Match Entry Result
+
 This widget displays detailed [match result](#Match-Result) status for the selected match entry.
 
 ![Match Result](images/match_result.png)
@@ -193,8 +188,8 @@ The details shown are:
 - How many of the compared pixels have matched, as dictated by the **allowed pixel error** of the entry's [match parameters](#Match-Parameters)
 - "Match" or "no match" status, based on whether the percentage of matched pixels to compared pixels has exceeded the **match threshold** of the [match parameters](#Match-Parameters)
 
-Plugin Activity Toggles
------------------------
+## Plugin Activity Toggles
+
 The widget provides top-level on/off switches of plugin's main activities. The behavior for each switch is described below.
 
 ![Activity Toggles](images/activity_toggles.png)
@@ -209,8 +204,8 @@ The widget provides top-level on/off switches of plugin's main activities. The b
 | **ON** | Switching is active. The highest priority [entry](#Match-Entry) that [matched](#Match-Result) will cause a switch to the [target scene](#Target-Scene). [No-match target](#No-Match-Target), if specified, will also be causing scene transitions in the absence of matched entries. |
 | **OFF** | No scene switching occurs |
 
-Preview Mode Selector
----------------------
+## Preview Mode Selector
+
 The selector controls what is being shown in the **Preview Area**. Jump to [Preview Area](#Preview-Area) for more details of each mode.
 
 ![Preview Mode](images/preview_mode.png)
@@ -223,23 +218,23 @@ The selector controls what is being shown in the **Preview Area**. Jump to [Prev
 
 The **Region** and **Match Image** preview modes are only available when a [match entry](#Match-Entry) is selected that has an assigned and valid [match image](#Match-Image).
 
-Preview Area
-------------
+## Preview Area
+
+The **Preview Area** is used to show match image or state of the matching in the video, and allows selection of a region for capturing a match image
+
 - Video Mode
 - Selection Mode
 - Region Mode
 
-Advanced Masking
-================
+# Advanced Masking
 
-Manual Capture, Edit and Refresh
---------------------------------
+## Manual Capture, Edit and Refresh
 
-Load from Existing Images
+## Load from Existing Images
 -------------------------
 
-WIP
-===
+# WIP
+
 | Item | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> |  |
