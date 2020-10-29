@@ -59,7 +59,7 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 - **0%** would mean any comparison of pixels, no matter how few, will always make the entry "match", which will not be useful at all.
 - **100%** would mean every pixel comparison **has to match** for the entry to be "matched", which will be useful only in limited cases.
 - **70-95%** can be a good place to start in many cases.
-- The right value for works best in conjunction with a good [match image](#match-image), [match image mask](#match-image-mask), and an appropriate [allowed pixel error](#allowed-pixel-error).
+- The right value for match threshold should work together with a good [match image](#match-image), [match image mask](#match-image-mask), and an appropriate [allowed pixel error](#allowed-pixel-error).
 
 ### Match Image Capture
 extracting match image from the video feed.
