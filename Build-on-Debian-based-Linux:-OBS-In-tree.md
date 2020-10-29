@@ -59,7 +59,7 @@ sudo apt install apt install libfdk-aac-dev`
 ```
 
 ## checkinstall
-*checkinstall* will allow you to build a .deb installation package.
+*checkinstall* will provide a method for building a .deb installation package.
 
 To install *checkinstall*, follow this article to [add the backports repo](https://backports.debian.org/Instructions/) and then:
 
