@@ -285,7 +285,7 @@ The **Region Mode** is only available when a [match entry](#Match-Entry) has bee
 
 ### Preview Area: Match Image Mode
 
-The **Match Image Mode** simply shows the [match image](#Match-Image). If the [mask mode](#Mask_mode) is **Alpha**, the masked-out areas of the image will be indicated by a checkerboard pattern:
+The **Match Image Mode** simply shows the [match image](#Match-Image). If the [mask mode](#Mask-Mode) is **Alpha**, the masked-out areas of the image will be indicated by a checkerboard pattern:
 
 ![Preview Area: Match Image](images/preview_area_match_image.png)
 
