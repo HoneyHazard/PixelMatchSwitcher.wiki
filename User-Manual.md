@@ -38,7 +38,7 @@ Describes how the [background/mask](#match-image-mask) areas of the [match image
 | **Mask Mode** | Alpha | Green | Magenta | Black | Custom |
 | - | - | - | - | - | - |
 | **Mask-Out Value** | alpha = 0 | 0x00FF00 | 0xFF00FF | 0x000000 | Custom |
-| **Example** | ![Alpha Example](images/alpha_mask.png) | ![Green Example](images/green_mask.png) | ![Magenta Example](images/magenta_mask.png) | ![Black Example](images/black_mask.png) | ![Custom Example](images/custom_mask.png) |
+| **Match Image Example** | ![Alpha Example](images/alpha_mask.png) | ![Green Example](images/green_mask.png) | ![Magenta Example](images/magenta_mask.png) | ![Black Example](images/black_mask.png) | ![Custom Example](images/custom_mask.png) |
 
 #### X and Y location
 This is the X and Y location, in pixels, where the top left of the [match image](#match-image) will be placed in video, for matching.
