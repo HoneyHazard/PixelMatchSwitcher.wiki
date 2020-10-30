@@ -100,7 +100,7 @@ Match list is shown and managed by the [Match List Table](#Match-List-Table), wh
 
 ![Match List](images/match_list.png)
 
-In summary, the **ordered match list of entries** allows users to have multiple, distinct regions of video frames be identified by individual [match entries](#match-entry); each entry measuring its own region of video with its own [match image](#match-image), its own [match parameters](#match-parameters) for using that image and determining the entry's [match result](#match-result), and with its own [target scene](#target-scene) should a match occur. The higher priority match entries are expected in the beginning of the list. So users could, for example, make sure that the most sensitive element in their stream gets the highest priority to be instantly covered by a scene that will obscure it.
+In summary, the **ordered match list of entries** allows users to have multiple, distinct regions of video frames be identified by multiple [match entries](#match-entry). Each individual entry measures its own region of video with its own [match image](#match-image), its own [match parameters](#match-parameters) for comparing that image with a video region and determining the entry's [match result](#match-result). And each entry has its own [target scene](#target-scene) should a match occur. The higher priority match entries are expected in the beginning of the list. So, users could, for example, make sure that the most sensitive element in their stream gets the highest priority to trigger a scene that will obscure it immediately.
 
 ### No-match Target
 
