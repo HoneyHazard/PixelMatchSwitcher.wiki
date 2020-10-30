@@ -76,7 +76,7 @@ This refers to the process of extracting [match image](#match-image) data from a
 The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting [overlay/HUD](https://en.wikipedia.org/wiki/Heads-up_display_(video_games)) elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
 
 ### Match Result
-For each active [match entry](#Match-Entry) the user is presented with the *percentage of the compared pixels that have matched*. If this percentage is greater than (or equal to) the [match threshold](#match-threshold) - the result is considered *MATCHED*. Otherwise the result is *NOT MATCHED*.
+For each active [match entry](#Match-Entry) the user is presented with the **percentage of the compared pixels that have matched**. If this percentage is greater than (or equal to) the [match threshold](#match-threshold) - the result is considered **MATCHED**. Otherwise the result is **NOT MATCHED**.
 
 To elaborate, when the plugin is [active](#Plugin-Activity-Toggles), every enabled [match entry](Match-Entry) with a valid [match image](#match-image) will perform matching of the image at its assigned [XY location](#X-and-Y-Location) in the video, at every frame of plugin operation. Some number of pixels will be *compared* (as determined by [image mask](#match-image-mask), or absence thereof). Some pixels will match and some will not match, as per [allowed pixel error](#allowed-pixel-error) criteria. Ratio of *matched pixels* to *total compared pixels* gives you the percentage from which *MATCH* vs *NO MATCH* is determined.
 
