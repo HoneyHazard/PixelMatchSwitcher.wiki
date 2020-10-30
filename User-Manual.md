@@ -36,7 +36,7 @@ The match parameters describe how the [match image](#match-image) is being used 
 The parameters are configured by the [Match Parameters Controls](#Match-Parameters-Controls) of [Match Entry Configuration UI](#Match-Entry-Configuration). The visualization options provided by the [Preview Area](#Preview-Area), and the [Match Entry Result](#Match-Entry-Result) viewer are useful to finding optimal parameters.
 
 #### Mask Mode
-Describes how the [background/mask](#match-image-mask) areas of the [match image](#match-image) are indicated. Mask value/condition has to match exactly for pixel to be considered masked out.
+Describes how the [background/masked-out](#match-image-mask) areas of the [match image](#match-image) are indicated. Mask value/condition has to match exactly for pixel to be considered *masked out*.
 
 | **Mask Mode** | Alpha | Green | Magenta | Black | Custom |
 | - | - | - | - | - | - |
@@ -255,7 +255,7 @@ The selector controls what is being shown in the *Preview Area*. Jump to [Previe
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> [**Video**](#Preview-Area-Video-Mode) | The *Preview Area* shows video as it goes through the plugin, as well as live visualization of matching for a selected [match entry](#Match-Entry). |
 | <img alt="2" src="images/two.png" width="16" /> [**Region**](#Preview-Area-Region-Mode) | Given a selected [match entry](#Match-Entry), the *Preview Area* will show a live visualization of matching in the video that is centered on the match region |
-| <img alt="3" src="images/three.png" width="16" /> [**Match Image**](#Preview-Area-Match-Image-Mode) | Given a selected [match entry](#Match-Entry), the *Preview Area* will show the entry's [match image](#Match-Image). If the [mask mode](#Mask-Mode) is **Alpha**, the masked-out areas of the image will be indicated by a checkerboard pattern. |
+| <img alt="3" src="images/three.png" width="16" /> [**Match Image**](#Preview-Area-Match-Image-Mode) | Given a selected [match entry](#Match-Entry), the *Preview Area* will show the entry's [match image](#Match-Image). If the [mask mode](#Mask-Mode) is *Alpha*, the masked-out areas of the image will be indicated by a checkerboard pattern. |
 
 The [*Region*](#Preview-Area-Region-Mode) and [*Match Image*](#Preview-Area-Match-Image-Mode) preview modes are only available when a [match entry](#Match-Entry) is selected that has an assigned and valid [match image](#Match-Image).
 
