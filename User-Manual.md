@@ -92,13 +92,15 @@ It is possible to specify which *transition* (*Cut*, *Fade*, or other) will be u
 [Match List Table](#Entries-List) lets you configure *target scenes* and *transitions*.
 
 ### Match List
-*Match list* is an ordered collection of [match entries](#match-entry) (each targeting its own region of video with its own [match image](#match-image), with its own [target scene](#target-scene)) The higher priority entries are in the beginning of the list, and the lower priority entries in the back of the list.
+*Match list* is an *ordered collection of [match entries](#match-entry)*. The higher priority entries are in the beginning of the list, and the lower priority entries in the back of the list.
 
 This **switching priority** just means that, at every frame of operation, any entry that matched *earlier* in the list is *higher priority*, and will take precedence over any entry that matched *later* in the list, which would have *lower priority*. Thus, *the first entry in the list that [matches](#match-result)* will decide which scene will be made (or kept) current.
 
-Match list is shown and edited by [Match List Table](#Match-List-Table):
+Match list is shown and managed by the [Match List Table](#Match-List-Table), where the higher priority entries appear on top. The entries can be labeled so they are easier to identify.
 
 ![Match List](images/match_list.png)
+
+In summary, the **ordered match list of entries** allows users to have multiple, distinct regions of video frames be identified by individual [match entries](#match-entry); each entry measuring its own region of video with its own [match image](#match-image), its own [match parameters](#match-parameters) for using that image and determining the entry's [match result](#match-result), and with its own [target scene](#target-scene) should a match occur. The higher priority match entries are expected in the beginning of the list. So users could, for example, make sure that the most sensitive element in their stream gets the highest priority to be instantly covered by a scene that will obscure it.
 
 ### No-match Target
 
