@@ -20,12 +20,15 @@
 ### Match Entry
 Describes how individual elements in video are being identified and reacted to. Each match entry consists of a [match image](#match-image) and [match parameters](#match-parameters). Each match entry, when enabled, will produce a [match result](#match-result).
 
+A match entry can be **selected** by user for editing of its parameters, changing its match image, visualizing its matching activity, checking result, and more. Only one is selected at a time.
+
 ### Match Image
 A **match image** is like a template for scanning a specific region in video for a pattern of interest. The pixels of the match image are being compared to the pixels of the video to determine a match.
 
-<a name="Match Image Mask" id="Match Image Mask"></a> A match image will typically have a **background/masked-out** region. The pixels in the background area are not participating in matching comparisons. This masked-out region can be defined by a designated color, or by having the [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values of the image being set to 0 to indicate transparency. See [mask mode](#mask-mode).
-
 Operations on match images are activated by the [Image Operation Buttons](#Image-Operation-Buttons) of [Match Entry Configuration UI](#Match-Entry-Configration). Images can be loaded from any file available to user. More conveniently, match image can be extracted from video by the process of [Match Image Capture](#Match Image Capture).
+
+### Match Image Mask
+A match image will typically have a **background/masked-out** region. The pixels in the background area are not participating in matching comparisons. This masked-out region can be defined by a designated color, or by having the [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values of the image being set to 0 to indicate transparency. See [mask mode](#mask-mode).
 
 ### Match Parameters
 The match parameters describe how the [match image](#match-image) is being used to perform matching.
@@ -62,12 +65,16 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 - The right value for match threshold should work together with a good [match image](#match-image), [match image mask](#match-image-mask), and an appropriate [allowed pixel error](#allowed-pixel-error).
 
 ### Match Image Capture
-This refers to the process of extracting [match image](#match-image) data from a live video that goes through the [Pixel Match Filter](#Pixel-Match-Filter).
+This refers to the process of extracting [match image](#match-image) data from a user-defined region in the video frame. Upon completion of capture the extracted image is saved to a file. The filename, and the [XY location](#X-and-Y-location) of where the image aligns become assigned to the currently selected [match entry](#Match-Entry).
 
-A **snapshot capture** instantly obtains a
+**Snapshot capture** instantaneously grabs pixels from a region. The resulting image has **NO** [mask](#match-image-mask).
+
+**Automask capture** is a dynamic process where a user-defined region is monitored for a duration of time. When finished, elements of the region where graphics have been changing become [masked out](#match-image-mask) areas of the match image.
+
+The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persistent overlay elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
 
 ### Target Scene
-TODO
+
 
 ### Match Result
 TODO
