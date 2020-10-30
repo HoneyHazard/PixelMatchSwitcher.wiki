@@ -7,7 +7,7 @@
 | Item | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> [**Presets Controls**](#Presets-Controls) | Save/load/manage persistent matching [presets](#Preset) |
-| <img alt="2" src="images/two.png" width="16"/> [**Match List**](#Match-List) | Add, remove, label, prioritize, select [match entries](#match-entry) and control switching behavior |
+| <img alt="2" src="images/two.png" width="16"/> [**Match List**](#Match-List-Table) | Add, remove, label, prioritize, select [match entries](#match-entry) and control switching behavior |
 | <img alt="3" src="images/three.png" width="16"/> [**Match Entry Config**](#Match-Entry-Configuration) | Configure [match image](#match-image) and [match parameters]() for the selected [match entry](#match-entry) |
 | <img alt="4" src="images/four.png" width="16"/> [**Match Entry Result**](#Match-Entry-Result) | Displays detailed match [result](#match-result) status for the selected [match entry](#match-entry) |
 | <img alt="5" src="images/five.png" width="16"/> [**Plugin Activity Toggles**](#Plugin-Activity-Toggles) | Top-level on/off switches of plugin's main activities |
@@ -73,7 +73,9 @@ This refers to the process of extracting [match image](#match-image) data from a
 #### Automask Image Capture
 *Automask capture* is a dynamic process where a user-defined region is monitored for a duration of time. When finished, elements of the region where graphics have been changing become [masked out](#match-image-mask) areas of captured match image.
 
-The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting [overlay/HUD](https://en.wikipedia.org/wiki/Heads-up_display_(video_games)) elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
+The image capture functionality is crucial to making the plugin user friendly. *Automask*, specifically, is to be extremely useful in isolating persisting [overlay/HUD](https://en.wikipedia.org/wiki/Heads-up_display_(video_games)) elements in game graphics.
+
+Both modes of image capture are triggered by the [Capture Image Controls](#Capture-Images-Controls). We describe all steps of image capture in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
 
 ### Match Result
 For each active [match entry](#Match-Entry) the software presents **percentage of pixels that have matched**. If this percentage is greater than (or equal to) the [match threshold](#match-threshold) - the result is considered **MATCHED**. Otherwise, the result is **NOT MATCHED**.
@@ -83,12 +85,16 @@ To elaborate, when the plugin is [active](#Plugin-Activity-Toggles), every enabl
 Together with [Match Result Display](#Match-Entry-Result), the [Video](#Preview-Area-Video-Mode) and [Region](#Preview-Area-Region-Mode) modes of the [Preview Area](#Preview-Area) reveal *details* of how the result is computed for the *selected* match entry. Additionally, the [Match List Table](#Match-List-Table) shows the match result in brief for *all* match entries.
 
 ### Target Scene
-The scene that a [match entry](#match-entry) wants to activate when it is [matched](#match-result)
+The scene that a [match entry](#match-entry) wants to make current (and keep current) while it is [matched](#match-result).
 
-### Linger Delay
+It is possible to specify which transition (*Cut*, *Fade*, or other) will be used in the event the [target scene](#target-scene) of the [match entry](#match-entry) is being activated.
+
+[Match List Table](#Entries-List) lets you configure *target scenes* and *transitions*.
 
 ### Match List
-TODO
+*Match List* is a list
+
+### Linger Delay
 
 ### Preset
 TODO
@@ -122,7 +128,7 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 | <img alt="7" src="images/seven.png" width="16" /> **Remove Preset** | Deletes a configuration preset |
 
 ## Match List Table
-Use the **Match List Table** to label, prioritize, select match entries and control switching behavior
+Use the **Match List Table** to add remove, label, prioritize, select match entries and control switching behavior
 
 ![Match List](images/match_list.png)
 
