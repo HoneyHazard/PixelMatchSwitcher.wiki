@@ -70,10 +70,10 @@ This refers to the process of extracting [match image](#match-image) data from a
 The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting overlay elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
 
 #### Snapshot Image Capture
-**Snapshot capture** instantaneously grabs pixels from a region. The resulting image has **NO** [mask](#match-image-mask).
+*Snapshot capture* instantaneously grabs pixels from a region. The resulting image has **NO** [mask](#match-image-mask).
 
 #### Automask Image Capture
-**Automask capture** is a dynamic process where a user-defined region is monitored for a duration of time. When finished, elements of the region where graphics have been changing become [masked out](#match-image-mask) areas of the match image.
+*Automask capture* is a dynamic process where a user-defined region is monitored for a duration of time. When finished, elements of the region where graphics have been changing become [masked out](#match-image-mask) areas of the match image.
 
 ### Target Scene
 
