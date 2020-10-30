@@ -62,7 +62,7 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 - **0%** would mean any comparison of pixels, no matter how few, will always make the entry "match", which will not be useful at all.
 - **100%** would mean every pixel comparison **has to match** for the entry to be "matched", which will be useful only in limited cases.
 - **70-95%** can be a good place to start in many cases.
-- The right value for match threshold should work together with a good [match image](#match-image), [match image mask](#match-image-mask), and an appropriate [allowed pixel error](#allowed-pixel-error).
+- The right value for *match threshold* is affected by specifics of the [match image](#match-image), [match image mask](#match-image-mask), and user's choice for [allowed pixel error](#allowed-pixel-error).
 
 ### Match Image Capture
 This refers to the process of extracting [match image](#match-image) data from a user-defined region in the video frame. Upon completion of capture the extracted image is saved to a file. The filename, and the [XY location](#X-and-Y-location) of where the image aligns become assigned to the currently selected [match entry](#Match-Entry).
@@ -107,7 +107,6 @@ Describe what it is
 # UI Details
 
 ## Presets Controls
-
 Use **Preset Controls** widget to save/load/manage persistent match rule [presets](#Presets).
 
 ![Preset Controls](images/preset_controls.png)
@@ -127,8 +126,8 @@ Use the **Match List Table** to label, prioritize, select match entries and cont
 
 ![Match List](images/match_list.png)
 
-### List Controls
-Lets you add, remove, and reorder [match entries](#Match-Entry):
+### List Actions
+Let you add, remove, and reorder the [entries](#Match-Entry) of the [match list](#Match-List):
 
 ![Match List Top](images/match_list_top.png)
 
@@ -140,13 +139,11 @@ Lets you add, remove, and reorder [match entries](#Match-Entry):
 | <img alt="4" src="images/four.png" width="16" /> **Remove** | Removes the currently selected entry |
 
 ### Entries List
-- lets you label and toggle [match entries](#Match-Entry)
-- shows you live [result](#Match-Entry-Result) for each entry
+- shows the [match list](#match-entries), with the higher priority [entries](#match-entry) shown on top
+- lets you *select* an entry for editing and match visualization
+- lets you *label* and *toggle* the entries
 - lets you configure [target scene](#Target-Scene) for each entry
-
-Entries are shown in the order of priority, with the highest priority entry being at index 1.
-
-Only one entry can be selected at a time, and its row appears highlighted in the table. Selected entry becomes target for insert, remove, move up or move down actions.
+- shows you live [result](#Match-Entry-Result) for each entry, in brief
 
 ![Match List Table](images/match_list_middle.png)
 
@@ -158,6 +155,8 @@ Only one entry can be selected at a time, and its row appears highlighted in the
 | <img alt="4" src="images/four.png" width="16" /> **Transition** | Use the dropdown to select which transition is activated when an entry is matched (Cut, Fade, or other) |
 | <img alt="5" src="images/five.png" width="16" /> **Linger ms** | When an entry goes from "matched" to "not matched", specify how many milliseconds the "matched" state will linger. Useful when you don't want sensitive information be uncovered during transitions. Click to type in a value or use arrows to increase/decrase values. |
 | <img alt="6" src="images/six.png" width="16" /> **Result** | Shows what percentage of the compared pixels have matched in the [match result](#Match-Result), and whether this percentage is sufficient to indicate a "match" (in green) vs "no match" (red) |
+
+Only one entry can be *selected* at a time, and its row appears highlighted in the table. Selected entry becomes target for insert, remove, move up or move down [actions](#List-Controls), and the focus of [Match Result Display](#Match-Entry-Result) and [*Region*](#Preview-Area-Region-Mode) and [*Match Image*](#Preview-Area-Match-Image-Mode) previews.
 
 ### No-Match Selector
 Lets you configure an optional [fallback target](#No-match-Target).
@@ -254,11 +253,11 @@ The selector controls what is being shown in the **Preview Area**. Jump to [Prev
 
 | Preview Mode | Description |
 | - | - |
-| <img alt="1" src="images/one.png" width="16" /> **Video** | The **Preview Area** shows video as it goes through the plugin, as well as live visualization of matching for a selected [match entry](#Match-Entry). |
-| <img alt="2" src="images/two.png" width="16" /> **Region** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show a live visualization of matching in the video that is centered on the match region |
-| <img alt="3" src="images/three.png" width="16" /> **Match Image** | Given a selected [match entry](#Match-Entry), the **Preview Area** will show the entry's [match image](#Match-Image). If the [mask mode](#Mask-Mode) is **Alpha**, the masked-out areas of the image will be indicated by a checkerboard pattern. |
+| <img alt="1" src="images/one.png" width="16" /> [**Video**](#Preview-Area-Video-Mode) | The *Preview Area* shows video as it goes through the plugin, as well as live visualization of matching for a selected [match entry](#Match-Entry). |
+| <img alt="2" src="images/two.png" width="16" /> [**Region**](#Preview-Area-Region-Mode) | Given a selected [match entry](#Match-Entry), the *Preview Area* will show a live visualization of matching in the video that is centered on the match region |
+| <img alt="3" src="images/three.png" width="16" /> [**Match Image**](#Preview-Area-Match-Image-Mode) | Given a selected [match entry](#Match-Entry), the **Preview Area** will show the entry's [match image](#Match-Image). If the [mask mode](#Mask-Mode) is **Alpha**, the masked-out areas of the image will be indicated by a checkerboard pattern. |
 
-The **Region** and **Match Image** preview modes are only available when a [match entry](#Match-Entry) is selected that has an assigned and valid [match image](#Match-Image).
+The [*Region*](#Preview-Area-Region-Mode) and [*Match Image*](#Preview-Area-Match-Image-Mode) preview modes are only available when a [match entry](#Match-Entry) is selected that has an assigned and valid [match image](#Match-Image).
 
 ## Preview Area
 
