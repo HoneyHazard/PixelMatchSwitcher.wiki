@@ -94,7 +94,7 @@ It is possible to specify which *transition* (*Cut*, *Fade*, or other) will be u
 ### Match List
 *Match list* is an ordered collection of [match entries](#match-entry) (each targeting its own region of video with its own [match image](#match-image), with its own [target scene](#target-scene)) The higher priority entries are in the beginning of the list, and the lower priority entries in the back of the list.
 
-This **switching priority** just means that, at every frame of operation, any entry that matched *earlier* in the list is *higher priority*, and will take precedence over any *later* entry in the list, which would have *lower priority*. Thus, *the first entry in the list that [matches](#match-result)* will decide which scene will be made (or kept) current.
+This **switching priority** just means that, at every frame of operation, any entry that matched *earlier* in the list is *higher priority*, and will take precedence over any entry that matched *later* in the list, which would have *lower priority*. Thus, *the first entry in the list that [matches](#match-result)* will decide which scene will be made (or kept) current.
 
 Match list is shown and edited by [Match List Table](#Match-List-Table):
 
