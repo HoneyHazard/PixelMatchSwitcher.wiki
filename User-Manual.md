@@ -25,7 +25,7 @@ A match entry can be **selected** by user for editing of its parameters, changin
 ### Match Image
 A **match image** is like a template for scanning a specific region in video for a pattern of interest. The pixels of the match image are being compared to the pixels of the video to determine a match.
 
-Operations on match images are activated by the [Image Operation Buttons](#Image-Operation-Buttons) of [Match Entry Configuration UI](#Match-Entry-Configration). Images can be loaded from any file available to user. More conveniently, match image can be extracted from video by the process of [Match Image Capture](#Match Image Capture).
+Operations on match images are activated by the [Image Operation Buttons](#Image-Operation-Buttons) of [Match Entry Configuration UI](#Match-Entry-Configration). Images can be loaded from any file available to user. More conveniently, match image can be extracted from video by the process of [Match Image Capture](#Match-Image-Capture).
 
 ### Match Image Mask
 A match image will typically have a **background/masked-out** region. The pixels in the background area are not participating in matching comparisons. This masked-out region can be defined by a designated color, or by having the [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values of the image being set to 0 to indicate transparency. See [mask mode](#mask-mode).
@@ -73,13 +73,17 @@ This refers to the process of extracting [match image](#match-image) data from a
 #### Automask Image Capture
 *Automask capture* is a dynamic process where a user-defined region is monitored for a duration of time. When finished, elements of the region where graphics have been changing become [masked out](#match-image-mask) areas of captured match image.
 
-The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting overlay elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
-
-### Target Scene
-
+The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting [overlay/HUD](https://en.wikipedia.org/wiki/Heads-up_display_(video_games)) elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
 
 ### Match Result
-TODO
+For each active [match entry](#Match-Entry) the user is presented with the *percentage of the compared pixels that have matched*. If this percentage is greater than (or equal to) the [match threshold](#match-threshold) - the result is considered *MATCHED*. Otherwise the result is *NOT MATCHED*.
+
+To elaborate, when the plugin is [active](#Plugin-Activity-Toggles), every enabled [match entry](Match-Entry) with a valid [match image](#match-image) will perform matching of the image at its assigned [XY location](#X-and-Y-Location) in the video, at every frame of plugin operation. Some number of pixels will be *compared* (as determined by [image mask](#match-image-mask), or absence thereof). Some pixels will match and some will not match, as per [allowed pixel error](#allowed-pixel-error) criteria. Ratio of *matched pixels* to *total compared pixels* gives you the percentage from which *MATCH* vs *NO MATCH* is determined.
+
+Together with [Match Result Display](#Match-Entry-Result), the [Video](#Preview-Area-Video-Mode) and [Region](#Preview-Area-Region-Mode) modes of the [Preview Area](#Preview-Area) reveal *details* of how the result is computed for the *selected* match entry. Additionally, the [Match List Table](#Match-List-Table) shows the match result in brief for *all* match entries.
+
+### Target Scene
+*Target scene* is the scene that a ma
 
 ### Match List
 TODO
@@ -116,9 +120,9 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 | <img alt="6" src="images/six.png" width="16" /> **New Configuration** | Switch to a new, blank configuration |
 | <img alt="7" src="images/seven.png" width="16" /> **Remove Preset** | Deletes a configuration preset |
 
-## Match List
+## Match List Table
 
-Use the **Match List** to label, prioritize, select match entries and control switching behavior
+Use the **Match List Table** to label, prioritize, select match entries and control switching behavior
 
 ![Match List](images/match_list.png)
 
