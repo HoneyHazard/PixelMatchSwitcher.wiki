@@ -76,14 +76,16 @@ This refers to the process of extracting [match image](#match-image) data from a
 The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting [overlay/HUD](https://en.wikipedia.org/wiki/Heads-up_display_(video_games)) elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
 
 ### Match Result
-For each active [match entry](#Match-Entry) the user is presented with the **percentage of the compared pixels that have matched**. If this percentage is greater than (or equal to) the [match threshold](#match-threshold) - the result is considered **MATCHED**. Otherwise the result is **NOT MATCHED**.
+For each active [match entry](#Match-Entry) the software presents **percentage of pixels that have matched**. If this percentage is greater than (or equal to) the [match threshold](#match-threshold) - the result is considered **MATCHED**. Otherwise, the result is **NOT MATCHED**.
 
-To elaborate, when the plugin is [active](#Plugin-Activity-Toggles), every enabled [match entry](Match-Entry) with a valid [match image](#match-image) will perform matching of the image at its assigned [XY location](#X-and-Y-Location) in the video, at every frame of plugin operation. Some number of pixels will be *compared* (as determined by [image mask](#match-image-mask), or absence thereof). Some pixels will match and some will not match, as per [allowed pixel error](#allowed-pixel-error) criteria. Ratio of *matched pixels* to *total compared pixels* gives you the percentage from which *MATCH* vs *NO MATCH* is determined.
+To elaborate, when the plugin is [active](#Plugin-Activity-Toggles), every enabled [match entry](Match-Entry) with a valid [match image](#match-image) will perform matching of the image at its assigned [XY location](#X-and-Y-Location) in the video, at every frame of plugin operation. Some number of pixels will be *compared* (as determined by [image mask](#match-image-mask), or absence thereof). Some pixels will match and some will fail the comparison with pixels in the video's region, as per [allowed pixel error](#allowed-pixel-error) criteria. Ratio of *matched pixels* to *total compared pixels* gives you the percentage from which *MATCH* vs *NO MATCH* is determined.
 
 Together with [Match Result Display](#Match-Entry-Result), the [Video](#Preview-Area-Video-Mode) and [Region](#Preview-Area-Region-Mode) modes of the [Preview Area](#Preview-Area) reveal *details* of how the result is computed for the *selected* match entry. Additionally, the [Match List Table](#Match-List-Table) shows the match result in brief for *all* match entries.
 
 ### Target Scene
-*Target scene* is the scene that a ma
+The scene that a [match entry](#match-entry) wants to activate when it is [matched](#match-result)
+
+### Linger Delay
 
 ### Match List
 TODO
@@ -121,14 +123,12 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 | <img alt="7" src="images/seven.png" width="16" /> **Remove Preset** | Deletes a configuration preset |
 
 ## Match List Table
-
 Use the **Match List Table** to label, prioritize, select match entries and control switching behavior
 
 ![Match List](images/match_list.png)
 
------
-
-Top of the Match List widget lets you add, remove, and reorder [match entries](#Match-Entry):
+### List Controls
+Lets you add, remove, and reorder [match entries](#Match-Entry):
 
 ![Match List Top](images/match_list_top.png)
 
@@ -139,9 +139,7 @@ Top of the Match List widget lets you add, remove, and reorder [match entries](#
 | <img alt="3" src="images/three.png" width="16" /> **Down** | Move the currently selected entry down, making it lower priority |
 | <img alt="4" src="images/four.png" width="16" /> **Remove** | Removes the currently selected entry |
 
------
-
-Match List table:
+### Entries List
 - lets you label and toggle [match entries](#Match-Entry)
 - shows you live [result](#Match-Entry-Result) for each entry
 - lets you configure [target scene](#Target-Scene) for each entry
@@ -161,9 +159,8 @@ Only one entry can be selected at a time, and its row appears highlighted in the
 | <img alt="5" src="images/five.png" width="16" /> **Linger ms** | When an entry goes from "matched" to "not matched", specify how many milliseconds the "matched" state will linger. Useful when you don't want sensitive information be uncovered during transitions. Click to type in a value or use arrows to increase/decrase values. |
 | <img alt="6" src="images/six.png" width="16" /> **Result** | Shows what percentage of the compared pixels have matched in the [match result](#Match-Result), and whether this percentage is sufficient to indicate a "match" (in green) vs "no match" (red) |
 
------
-
-Bottom of the Match List widget lets you configure an optional [fallback target](#No-match-Target)
+### No-Match Selector
+Lets you configure an optional [fallback target](#No-match-Target).
 
 ![No-match Target](images/match_list_bottom.png)
 
