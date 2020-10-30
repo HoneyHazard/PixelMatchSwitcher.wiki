@@ -71,7 +71,7 @@ This refers to the process of extracting [match image](#match-image) data from a
 *Snapshot capture* instantaneously grabs pixels from a region. The resulting image has **NO** [mask](#match-image-mask).
 
 #### Automask Image Capture
-*Automask capture* is a dynamic process where a user-defined region is monitored for a duration of time. When finished, elements of the region where graphics have been changing become [masked out](#match-image-mask) areas of the match image.
+*Automask capture* is a dynamic process where a user-defined region is monitored for a duration of time. When finished, elements of the region where graphics have been changing become [masked out](#match-image-mask) areas of captured match image.
 
 The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting overlay elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
 
@@ -152,7 +152,7 @@ Only one entry can be selected at a time, and its row appears highlighted in the
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> **Enable** | Toggle the checkbox to enable or disable an entry |
 | <img alt="2" src="images/two.png" width="16" /> **Label** | Displays entries' labels. Double-click a cell to assign a descriptive label |
-| <img alt="3" src="images/three.png" width="16" /> **Target Scene** | Use the dropdown to select which scene is activated when an entry is matched
+| <img alt="3" src="images/three.png" width="16" /> **Target Scene** | Use the dropdown to select is activated when an entry is matched
 | <img alt="4" src="images/four.png" width="16" /> **Transition** | Use the dropdown to select which transition is activated when an entry is matched (Cut, Fade, or other) |
 | <img alt="5" src="images/five.png" width="16" /> **Linger ms** | When an entry goes from "matched" to "not matched", specify how many milliseconds the "matched" state will linger. Useful when you don't want sensitive information be uncovered during transitions. Click to type in a value or use arrows to increase/decrase values. |
 | <img alt="6" src="images/six.png" width="16" /> **Result** | Shows what percentage of the compared pixels have matched in the [match result](#Match-Result), and whether this percentage is sufficient to indicate a "match" (in green) vs "no match" (red) |
