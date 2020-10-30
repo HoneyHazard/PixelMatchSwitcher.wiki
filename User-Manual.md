@@ -75,7 +75,7 @@ This refers to the process of extracting [match image](#match-image) data from a
 
 The image capture functionality is crucial to making the plugin user friendly. *Automask*, specifically, is to be extremely useful in isolating persisting [overlay/HUD](https://en.wikipedia.org/wiki/Heads-up_display_(video_games)) elements in game graphics.
 
-Both modes of image capture are triggered by the [Capture Image Controls](#Capture-Images-Controls). We describe all steps of image capture in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
+Both modes of image capture are triggered by the [Capture Image Controls](#Capture-Images-Controls). We describe image capture in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough), where all steps for example captures are described.
 
 ### Match Result
 For each active [match entry](#Match-Entry) the software presents **percentage of pixels that have matched**. If this percentage is greater than (or equal to) the [match threshold](#match-threshold) - the result is considered **MATCHED**. Otherwise, the result is **NOT MATCHED**.
