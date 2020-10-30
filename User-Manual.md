@@ -87,20 +87,29 @@ Together with [Match Result Display](#Match-Entry-Result), the [Video](#Preview-
 ### Target Scene
 The scene that a [match entry](#match-entry) wants to make current (and keep current) while it is [matched](#match-result).
 
-It is possible to specify which transition (*Cut*, *Fade*, or other) will be used in the event the [target scene](#target-scene) of the [match entry](#match-entry) is being activated.
+It is possible to specify which *transition* (*Cut*, *Fade*, or other) will be used in the event the [target scene](#target-scene) of the [match entry](#match-entry) is being activated.
 
-[Match List Table](#Entries-List) lets you configure *target scenes* and *transitions*.
+[Match List Table](#Entries-List) lets you configure *target scenes* and *transitions*:
+![Match List](images/match_list.png)
 
 ### Match List
-*Match List* is a list
+*Match list* is an ordered collection of [match entries](#match-entry) (each targeting its own region of video with its own [match image](#match-image), with its own [target scene](#target-scene)) The higher priority entries are in the beginning of the list, and the lower priority entries in the back of the list.
+
+This **switching priority** just means that, at every frame of operation, any entry that matched *earlier* in the list is *higher priority*, and will take precedence over any *later* entry in the list, which would have *lower priority*. Thus, *the first entry in the list that [matches](#match-result)* will decide which scene will be made (or kept) current.
+
+Match list is shown and edited by [Match List Table](#Match-List-Table).
+
+### No-match Target
+
 
 ### Linger Delay
+
+
 
 ### Preset
 TODO
 
-### No-match Target
-TODO
+
 
 # Automask Walkthrough
 
@@ -145,7 +154,7 @@ Let you add, remove, and reorder the [entries](#Match-Entry) of the [match list]
 | <img alt="4" src="images/four.png" width="16" /> **Remove** | Removes the currently selected entry |
 
 ### Entries List
-- shows the [match list](#match-entries), with the higher priority [entries](#match-entry) shown on top
+- shows the [match list](#match-list), with the higher priority [entries](#match-entry) shown on top
 - lets you *select* an entry for editing and match visualization
 - lets you *label* and *toggle* the entries
 - lets you configure [target scene](#Target-Scene) for each entry
