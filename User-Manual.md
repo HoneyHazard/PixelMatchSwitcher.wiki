@@ -67,13 +67,13 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 ### Match Image Capture
 This refers to the process of extracting [match image](#match-image) data from a user-defined region in the video frame. Upon completion of capture the extracted image is saved to a file. The filename, and the [XY location](#X-and-Y-location) of where the image aligns become assigned to the currently selected [match entry](#Match-Entry).
 
-The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting overlay elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
-
 #### Snapshot Image Capture
 *Snapshot capture* instantaneously grabs pixels from a region. The resulting image has **NO** [mask](#match-image-mask).
 
 #### Automask Image Capture
 *Automask capture* is a dynamic process where a user-defined region is monitored for a duration of time. When finished, elements of the region where graphics have been changing become [masked out](#match-image-mask) areas of the match image.
+
+The image capture functionality is crucial to making the plugin user friendly. Automask, specifically, is to be extremely useful in isolating persisting overlay elements in game graphics. Both modes of image capture are described in further detail in [Image Capture Walkthrough](#Image-Capture-Walkthrough).
 
 ### Target Scene
 
