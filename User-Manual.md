@@ -8,7 +8,7 @@
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> [**Presets Controls**](#Presets-Controls) | Save/load/manage persistent matching [presets](#Preset) |
 | <img alt="2" src="images/two.png" width="16"/> [**Match List**](#Match-List) | Add, remove, label, prioritize, select [match entries](#match-entry) and control switching behavior |
-| <img alt="3" src="images/three.png" width="16"/> [**Match Entry Config**](#Match-Entry-Configuration) | Configure [match image](#match-image) and [match parameters]() for the selected match [entry](#match-entry) |
+| <img alt="3" src="images/three.png" width="16"/> [**Match Entry Config**](#Match-Entry-Configuration) | Configure [match image](#match-image) and [match parameters]() for the selected [match entry](#match-entry) |
 | <img alt="4" src="images/four.png" width="16"/> [**Match Entry Result**](#Match-Entry-Result) | Displays detailed match [result](#match-result) status for the selected [match entry](#match-entry) |
 | <img alt="5" src="images/five.png" width="16"/> [**Plugin Activity Toggles**](#Plugin-Activity-Toggles) | Top-level on/off switches of plugin's main activities |
 | <img alt="6" src="images/six.png" width="16"/> [**Preview Mode Selector**](#Preview-Mode-Selector) | Control what is being shown in the [Preview Area](#Preview-Area) |
@@ -247,7 +247,7 @@ The widget provides top-level on/off switches of plugin's main activities. The b
 
 ## Preview Mode Selector
 
-The selector controls what is being shown in the **Preview Area**. Jump to [Preview Area](#Preview-Area) for more details of each mode.
+The selector controls what is being shown in the *Preview Area*. Jump to [Preview Area](#Preview-Area) for more details of each mode.
 
 ![Preview Mode](images/preview_mode.png)
 
@@ -255,7 +255,7 @@ The selector controls what is being shown in the **Preview Area**. Jump to [Prev
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> [**Video**](#Preview-Area-Video-Mode) | The *Preview Area* shows video as it goes through the plugin, as well as live visualization of matching for a selected [match entry](#Match-Entry). |
 | <img alt="2" src="images/two.png" width="16" /> [**Region**](#Preview-Area-Region-Mode) | Given a selected [match entry](#Match-Entry), the *Preview Area* will show a live visualization of matching in the video that is centered on the match region |
-| <img alt="3" src="images/three.png" width="16" /> [**Match Image**](#Preview-Area-Match-Image-Mode) | Given a selected [match entry](#Match-Entry), the **Preview Area** will show the entry's [match image](#Match-Image). If the [mask mode](#Mask-Mode) is **Alpha**, the masked-out areas of the image will be indicated by a checkerboard pattern. |
+| <img alt="3" src="images/three.png" width="16" /> [**Match Image**](#Preview-Area-Match-Image-Mode) | Given a selected [match entry](#Match-Entry), the *Preview Area* will show the entry's [match image](#Match-Image). If the [mask mode](#Mask-Mode) is **Alpha**, the masked-out areas of the image will be indicated by a checkerboard pattern. |
 
 The [*Region*](#Preview-Area-Region-Mode) and [*Match Image*](#Preview-Area-Match-Image-Mode) preview modes are only available when a [match entry](#Match-Entry) is selected that has an assigned and valid [match image](#Match-Image).
 
