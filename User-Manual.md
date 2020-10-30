@@ -23,7 +23,7 @@ Describes how individual elements in video are being identified and reacted to. 
 ### Match Image
 A **match image** is like a template for scanning a specific region in video for a pattern of interest. The pixels of the match image are being compared to the pixels of the video to determine a match.
 
-<a name="Match Image Mask" ></a> A match image will typically have a **background/masked-out** region. The pixels in the background area are not participating in matching comparisons. This masked-out region can be defined by a designated color, or by having the [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values of the image being set to 0 to indicate transparency. See [mask mode](#mask-mode).
+<a name="Match Image Mask" id="Match Image Mask"></a> A match image will typically have a **background/masked-out** region. The pixels in the background area are not participating in matching comparisons. This masked-out region can be defined by a designated color, or by having the [alpha channel](#https://en.wikipedia.org/wiki/Alpha_compositing#Description) values of the image being set to 0 to indicate transparency. See [mask mode](#mask-mode).
 
 Operations on match images are activated by the [Image Operation Buttons](#Image-Operation-Buttons) of [Match Entry Configuration UI](#Match-Entry-Configration). Images can be loaded from any file available to user. More conveniently, match image can be extracted from video by the process of [Match Image Capture](#Match Image Capture).
 
