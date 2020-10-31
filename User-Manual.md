@@ -1,21 +1,46 @@
 # Getting Started
-When you try the plugin for the very first you will see a notification like this:
+*Pixel Match Switcher* dialog is how you interact with the plugin. You can bring it up by going to the *Tools* menu of OBS and selecting *Pixel Match Switcher*:
 
---enable the plugin notification--
+![Enter Plugin](images/enter_plugin.png)
+
+When you try the plugin for the very first time, you will see a notification like this:
+
+![Enable Matching Notification](images/enable_matching_notification.png)
 
 You turn on the **Enable Checkbox** of [Global Plugin Controls](#Plugin-Activity-Toggles):
 
---enable plugin checkbox--
+![Enable Matching Checkbox](images/enable_matching_checkbox.png)
 
 And you will probably see a notification like this:
 
---no filter notification--
+![No Filter Notification](images/no_filter_notification.png)
 
-This is because Pixel Match Switcher requires Pixel Match Filter to be installed on one, or more, of your video sources.
+This is because Pixel Match Switcher requires Pixel Match Filter to be installed on at least one of your video sources.
 
 # Pixel Match Filter
-Unlike other video filters available in OBS, the *Pixel Match Filter* does not (directly) make any alterations to the video that goes through it. Rather, the *Pixel Match Filter* serves as a point for interception of video content, so the matching of content pixels can occur, and will allow switching of scenes to conceal or enhance what is being streamed or recorded.
+Unlike typical video filters available in OBS, the *Pixel Match Filter* does not (directly) alter the video that goes through it. Instead, the *Pixel Match Filter* serves as a point for interception of video content, so the video pixels become accessible to the plugin for match tests.
 
+You install *Pixel Match Filter* like you would install any other video filter in OBS.
+
+Begin by location your video source in the *Sources* list. *Right click* your source name and select *Filters* to enters the Filters view.
+
+![Enter Filters Menu](images/enter_filters_menu.png)
+
+In the *Filters* dialog that shows, click on the *Plus* icon in the *Effect Filters* area (bottom left). In the menu that shows, select *Pixel Match Filter* to finish adding the filter.
+
+![Add Pixel Match Filter](images/add_pixel_match_filter.png)
+
+This is pretty much it! The *Pixel Match Filter* should now be shown in the *Effect Filters* area. If you are to open the *Pixel Match Switcher* dialog now, you should see the same video that enters the filter you just installed:
+
+![Pixel Match Filter Added](images/pixel_match_filter_added.png)
+
+As long as the same video source is reused, you should only need to install *Pixel Match Filter* once.
+
+In the event you need to have other, regular effect filters attached to the same video source, it is recommended to have *Pixel Match Filter* **be the first** in the order of effect filters. This way, the pixel content to be matched will be more consistent. Remember, *Pixel Match Filter* does not alter the video, so consecutive effect filters will be oblivious the activity of *Pixel Match Filter*.
+
+![Filter Order Bad](images/filter_order_bad.png)    ![Filter Order Good](images/filter_order_good.png)
+
+You should now be good to start playing with the plugin. If you want to skip ahead and try to learn by example, jump to [Image Capture Walkthrough](#Image-Capture-Walkthrough), which will walk through a typical use case of the plugin.
 
 # UI Elements Overview
 
@@ -139,12 +164,11 @@ This unburdens you from rewriting your carefully constructed matching and switch
 [Preset Controls](#Preset-Controls) let you save, load, switch between presets, and more. Additional functionality is being [planned](https://github.com/HoneyHazard/PixelMatchSwitcher#planned-expansion-features) to expedite sharing and retrieval of presets.
 
 # Image Capture Walkthrough
-
+- TODO
 - Basics: add plugin
 - Add Match Entry
 - Capture Image
 - Tweak parameters
--
 
 # UI Details
 
