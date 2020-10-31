@@ -115,7 +115,7 @@ This is useful because fades and other transient in-game effects can disrupt mat
 [Match List Table](#Entries-List) can be used to configure milliseconds of linger delay.
 
 ### Preset
-A *preset* is basically the [Match List](#Match-List), together with [no-match configuration](#No-match-Target)), that is persistent and saved under a preset name.
+A *preset* is basically a [Match List](#Match-List), together with [no-match configuration](#No-match-Target)), that is persistent and saved under a preset name.
 
 This unburdens you from rewriting your carefully constructed matching and switching recipes every time OBS is restarted, and you can quickly switch between several presets that target different games or different presentations of content.
 
