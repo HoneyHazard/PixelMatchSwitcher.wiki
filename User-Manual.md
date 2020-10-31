@@ -1,5 +1,5 @@
 # Getting Started
-[Pixel Match Switcher Dialog](#UI-Overview) is how you interact with the plugin. You can bring it up by going to the "Tools" menu of OBS and selecting *Pixel Match Switcher*:
+[Pixel Match Switcher Dialog](#UI-Elements-Overview) is how you interact with the plugin. You can bring it up by going to the "Tools" menu of OBS and selecting *Pixel Match Switcher*:
 
 ![Enter Plugin](images/enter_plugin.png)
 
