@@ -87,7 +87,7 @@ Together with [Match Result Display](#Match-Entry-Result), the [Video](#Preview-
 ### Target Scene
 The scene that a [match entry](#match-entry) wants to make current (and keep current) while it is [matched](#match-result).
 
-It is possible to specify which *transition* (*Cut*, *Fade*, or other) will be used in the event the [target scene](#target-scene) of the [match entry](#match-entry) is being activated.
+It is possible to specify which *target transition* (*Cut*, *Fade*, or other) will be used in the event the [target scene](#target-scene) of the [match entry](#match-entry) is being activated.
 
 [Match List Table](#Entries-List) lets you configure *target scenes* and *transitions*.
 
@@ -103,24 +103,31 @@ Match list is shown and managed by the [Match List Table](#Match-List-Table), wh
 In summary, the **ordered match list of entries** allows users to have multiple, distinct regions of video frames be identified by multiple [match entries](#match-entry). Each individual entry measures its own region of video with its own [match image](#match-image), its own [match parameters](#match-parameters) for comparing that image with a video region and determining the entry's [match result](#match-result). And each entry has its own [target scene](#target-scene) should a match occur. The higher priority match entries are expected in the beginning of the list. So, users could, for example, make sure that the most sensitive element in their stream gets the highest priority to trigger a scene that will obscure it immediately.
 
 ### No-match Target
+When configured, a *no-match target scene* is made current, and kept current, for as long as *none of the [match entries](#match-entry) in the [match list](#match-list) have [matched](#match-result)*.
 
+No-match target and transition can be configured by the [No-Match Selector](#No-Match-Selector) of the [Match List Table](#Match-List-Table).
 
 ### Linger Delay
+When a matching entry [goes from matched to unmatched](#match-result), a specified *linger delay* causes an entry's [target scene](#target-scene) to remain current for some time after the entry is no longer matched.
 
+This is useful because fades and other transient in-game effects can disrupt matching and, consequently, hiding of sensitive in-game content by target scenes. For example, a lobby screen of a game contains sensitive in-game content that is being concealed by Pixel Match Switcher. As players exits the lobby and enters the game world, the fading of pixels disrupts matching of the sensitive content. The concealing target scene is deactivated, and the content is made visible briefly until fade completes. This can be long enough to be observed by stream viewers and put the streaming player at a disadvantage. Linger delay combats this problem by making the concealment scene stick around; long enough to not be defeated by the fade.
 
+[Match List Table](#Entries-List) can be used to configure milliseconds of linger delay.
 
 ### Preset
-TODO
+A *preset* is basically the [Match List](#Match-List), together with [no-match configuration](#No-match-Target)), that is persistent and saved under a preset name.
 
+This unburdens you from rewriting your carefully constructed matching and switching recipes every time OBS is restarted, and you can quickly switch between several presets that target different games or different presentations of content.
 
+[Preset Controls](#Preset-Controls) let you save, load, switch between presets, and more. Additional functionality is being [planned](https://github.com/HoneyHazard/PixelMatchSwitcher#planned-expansion-features) to expedite sharing and retrieval of presets.
 
-# Automask Walkthrough
+# Image Capture Walkthrough
 
-Describe what it is
-
-# Walkthrough
-- Open Plugin
+- Basics: add plugin
 - Add Match Entry
+- Capture Image
+- Tweak parameters
+-
 
 # UI Details
 
