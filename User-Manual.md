@@ -147,7 +147,7 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 | <img alt="7" src="images/seven.png" width="16" /> **Remove Preset** | Deletes a configuration preset |
 
 ## Match List Table
-Use the **Match List Table** to add remove, label, prioritize, select match entries and control switching behavior
+Use the **Match List Table** to add remove, label, select [match entries](#match-entries), reorder the entries in the [match list](#match-list), and control the switching behavior for each entry.
 
 ![Match List](images/match_list.png)
 
@@ -165,9 +165,9 @@ Let you add, remove, and reorder the [entries](#Match-Entry) of the [match list]
 
 ### Entries List
 - shows the [match list](#match-list), with the higher priority [entries](#match-entry) shown on top
-- lets you *select* an entry for editing and match visualization
+- lets you *select* an entry for editing, match image preview and match visualization
 - lets you *label* and *toggle* the entries
-- lets you configure [target scene](#Target-Scene) for each entry
+- lets you configure the [target scene](#target-Scene) for each entry, with a corresponding transition and optional [linger delay](#linger-delay)
 - shows you live [result](#Match-Entry-Result) for each entry, in brief
 
 ![Match List Table](images/match_list_middle.png)
