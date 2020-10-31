@@ -1,5 +1,5 @@
 # Getting Started
-*Pixel Match Switcher Dialog* is how you interact with the plugin. You can bring it up by going to the "Tools" menu of OBS and selecting "Pixel Match Switcher":
+*Pixel Match Switcher Dialog* is how you interact with the plugin. You can bring it up by going to the "Tools" menu of OBS and selecting *Pixel Match Switcher*:
 
 ![Enter Plugin](images/enter_plugin.png)
 
@@ -18,7 +18,7 @@ And you will probably see a notification like this:
 This is because Pixel Match Switcher requires Pixel Match Filter to be installed on at least one of your video sources.
 
 # Pixel Match Filter
-Unlike typical video filters available in OBS, the *Pixel Match Filter* does not (directly) alter the video that goes through it. Instead, the *Pixel Match Filter* serves as a point for interception of video content, so the video pixels become accessible to the plugin for match tests.
+Unlike typical video filters available in OBS, the *Pixel Match Filter* does not (directly) alter the video that goes through it. Instead, the *Pixel Match Filter* serves as a point for interception of video content, so the video pixels become accessible to the plugin for image matching.
 
 You install *Pixel Match Filter* like you would install any other video filter in OBS.
 
