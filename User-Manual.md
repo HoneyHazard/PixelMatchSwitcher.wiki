@@ -1,4 +1,21 @@
+# Getting Started
+When you try the plugin for the very first you will see a notification like this:
+
+--enable the plugin notification--
+
+You turn on the **Enable Checkbox** of [Global Plugin Controls](#Plugin-Activity-Toggles):
+
+--enable plugin checkbox--
+
+And you will probably see a notification like this:
+
+--no filter notification--
+
+This is because Pixel Match Switcher requires Pixel Match Filter to be installed on one, or more, of your video sources.
+
 # Pixel Match Filter
+Unlike other video filters available in OBS, the *Pixel Match Filter* does not (directly) make any alterations to the video that goes through it. Rather, the *Pixel Match Filter* serves as a point for interception of video content, so the matching of content pixels can occur, and will allow switching of scenes to conceal or enhance what is being streamed or recorded.
+
 
 # UI Elements Overview
 
