@@ -15,12 +15,12 @@ And you will probably see a notification like this:
 
 ![No Filter Notification](images/no_filter_notification.png)
 
-This is because Pixel Match Switcher requires Pixel Match Filter to be installed on at least one of your video sources.
+This is because Pixel Match Switcher requires *Pixel Match Filter* to be installed on at least one of your video sources.
 
 # Pixel Match Filter
 Unlike typical video filters available in OBS, the *Pixel Match Filter* does not (directly) alter the video that goes through it. Instead, the *Pixel Match Filter* serves as a point for interception of video content, so the video pixels become accessible to the plugin for image matching.
 
-You install *Pixel Match Filter* like you would install any other video filter in OBS.
+You install *Pixel Match Filter* like you would install any other video filter in OBS:
 
 Begin by locating your video source in the *Sources* list. *Right click* your source name and select *Filters* to enters the Filters view.
 
