@@ -22,7 +22,7 @@ Unlike typical video filters available in OBS, the *Pixel Match Filter* does not
 
 You install *Pixel Match Filter* like you would install any other video filter in OBS.
 
-Begin by location your video source in the *Sources* list. *Right click* your source name and select *Filters* to enters the Filters view.
+Begin by locating your video source in the *Sources* list. *Right click* your source name and select *Filters* to enters the Filters view.
 
 ![Enter Filters Menu](images/enter_filters_menu.png)
 
@@ -40,7 +40,7 @@ In the event you need to have other, regular effect filters attached to the same
 
 ![Filter Order Bad](images/filter_order_bad.png)    ![Filter Order Good](images/filter_order_good.png)
 
-You should now be good to start playing with the plugin. If you want to skip ahead and try to learn by example, jump to [Image Capture Walkthrough](#Image-Capture-Walkthrough), which will walk through a typical use case of the plugin.
+You should now be good to go to start playing with the plugin. If you want to skip ahead and try to learn by example, jump to [Image Capture Walkthrough](#Image-Capture-Walkthrough), which will walk through a typical use case of the plugin.
 
 # UI Elements Overview
 
