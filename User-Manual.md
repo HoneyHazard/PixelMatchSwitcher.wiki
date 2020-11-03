@@ -202,7 +202,7 @@ Here we have a single scene with a single video source, which receives video fro
 
 The goal of the demo tutorial will be to automatically conceal the map in the bottom right of the game UI.
 
-## Add a Concealment Scene
+## Add and Configure a Concealment Scene
 
 Create a scene that will include the original source plus an image source at the location of the map, on top of the video:
 1. Duplicate the original scene. I named my new scene "Albion: Conceal Map".
