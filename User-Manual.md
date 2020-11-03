@@ -223,12 +223,19 @@ My resulting concealment scene looks like this:
 
 ## Add a New Match Entry to an Empty Match List
 1. Open the plugin's [dialog](#UI-Elements-Overview)
+
 ![Enter Plugin](images/enter_plugin.png)
+
 2. Click the *Add* ("Plus") button of the [List Actions](#List-Actions):
+
 ![Capture Walkthrough Add Entry](images/capture_walkthrough_add_entry.png)
+
 3. Double click the new entry's  cell in the *Label* column to begin editing the label:
+
 ![Capture Walkthrough Relabel](images/capture_walkthrough_relabel.png)
+
 4. Assign a descriptive name. Mine will be called "Map":
+
 ![Capture Walkthrough Relabel](images/capture_walkthrough_new_entry_added.png)
 
 ## Initiate Image Capture
