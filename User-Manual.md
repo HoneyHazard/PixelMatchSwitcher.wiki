@@ -36,10 +36,21 @@ The newly added filter should not be in the list of *Effect Filters*:
 
 This is pretty much it! Exit the *Effect Filters* dialog. Make sure you have selected the scene with the source we just modified, and when you open the *Pixel Match Switcher* dialog now - you should see the same video that enters the filter that we installed.
 
-> **Note:** In the event you need to have other, regular effect filters attached to the same video source, it is recommended to have *Pixel Match Filter* **be the first** in the order of effect filters. This way, the pixel content to be matched will be more consistent. Remember, *Pixel Match Filter* does not alter the video, so consecutive effect filters will be oblivious the activity of *Pixel Match Filter*. <br /><br />
-![Filter Order Bad](images/filter_order_bad.png)    ![Filter Order Good](images/filter_order_good.png)
+### Recommendation for Use with Multiple Effects
+In the event you need to have other, regular effect filters attached to the same video source, it is recommended to have *Pixel Match Filter* **be the first** in the order of effect filters. This way, the pixel content to be matched will be more consistent. Remember, *Pixel Match Filter* does not alter the video, so consecutive effect filters will be oblivious the activity of *Pixel Match Filter*.
 
-> **Note:** As long as **the same** video source is being reused in all scenes, you need to install *Pixel Match Filter* only once. An easy way to reuse a source in multiple scenes is to choose the "Add Existing" option in *Create/Select Source* dialog. <br /> <br /> ![Reuse Source](images/reuse_source.png) <br /> <br /> Choosing "Duplicate" after right-clicking a scene is another easy alternative. It will, similarly, give you a new scene containing a reused source + filter: <br /> <br /> ![Duplicate Scene](images/duplicate_scene.png)
+![Filter Order Bad](images/filter_order_bad.png) ![Filter Order Good](images/filter_order_good.png)
+
+### Recommendation for Video Source Reuse
+As long as **the same** video source is being reused in all scenes, you need to install *Pixel Match Filter* only once. An easy way to reuse a source in multiple scenes is to choose the "Add Existing" option in *Create/Select Source* dialog.
+
+![Reuse Source](images/reuse_source.png)
+
+Choosing "Duplicate" after right-clicking a scene is another easy alternative. It will, similarly, give you a new scene containing a reused source + filter:
+
+![Duplicate Scene](images/duplicate_scene.png)
+
+### Get ready!
 
 You should now be good to go to start playing with the plugin. If you want to skip ahead and try to learn by example, jump to [Image Capture Walkthrough](#Image-Capture-Walkthrough), which will walk through a typical use case of the plugin.
 
