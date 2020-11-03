@@ -132,6 +132,8 @@ It is possible to specify which *target transition* (*Cut*, *Fade*, or other) wi
 
 [Match List Table](#Entries-List) lets you configure *target scenes* and *transitions*.
 
+> Note: As mentioned before, [Pixel Match Filter](#Pixel-Match-Filter) must be present on at least one source in the current scene for the plugin to be operational. If you want an automated setup with minimum user interaction, make sure all target scenes contain at least one source with the filter attached, so you don't stuck in a scene that the plugin cannot automatically switch out of. The easier way to do so is reuse the same source in all scenes, as described earlier.
+
 ### Match List
 *Match list* is an *ordered collection of [match entries](#match-entry)*. The higher priority entries are in the beginning of the list, and the lower priority entries in the back of the list.
 
@@ -139,14 +141,16 @@ This **switching priority** just means that, at every frame of operation, any en
 
 Match list is shown and managed by the [Match List Table](#Match-List-Table), where the higher priority entries appear on top. The entries can be labeled so they are easier to identify.
 
-![Match List Table](images/match_list_middle.png)
+![Match List Example](images/match_list_example.png)
 
-In summary, the **ordered match list of entries** allows users to have multiple, distinct regions of video frames be identified by multiple [match entries](#match-entry). Each individual entry measures its own region of video with its own [match image](#match-image), its own [match parameters](#match-parameters) for comparing that image with a video region and determining the entry's [match result](#match-result). And each entry has its own [target scene](#target-scene) should a match occur. The higher priority match entries are expected in the beginning of the list. So, users could, for example, make sure that the most sensitive element in their stream gets the highest priority to trigger a scene that will obscure it immediately.
+In summary, the **ordered match list of entries** allows users to have multiple, distinct regions of video frames be identified by multiple [match entries](#match-entry). Each individual entry scans its own region of video with its own [match image](#match-image) and its own [match parameters](#match-parameters) for comparing that image with the video region and determining the entry's [match result](#match-result). And each entry has its own [target scene](#target-scene) should a match occur. The higher priority match entries are expected in the beginning of the list. So, users could, for example, make sure that the most sensitive element in their stream gets the highest priority to trigger a scene that will obscure it immediately.
 
 ### No-match Target
 When configured, a *no-match target scene* is made current, and kept current, for as long as *none of the [match entries](#match-entry) in the [match list](#match-list) have [matched](#match-result)*.
 
 No-match target and transition can be configured by the [No-Match Selector](#No-Match-Selector) of the [Match List Table](#Match-List-Table).
+
+> Note: As mentioned before, [Pixel Match Filter](#Pixel-Match-Filter) must be present on at least one source in the current scene for the plugin to be operations. If you want an automated setup with minimum user interaction, make sure the no-match target contains at least one source with the filter attached, so you don't stuck in a scene that the plugin cannot automatically switch out of. The easier way to do so is reuse the same source in all scenes, as described earlier.
 
 ### Linger Delay
 When a matching entry [goes from matched to unmatched](#match-result), a specified *linger delay* causes an entry's [target scene](#target-scene) to remain current for some time after the entry is no longer matched.
