@@ -200,6 +200,26 @@ Here we have a single scene with a single video source, which receives video fro
 
 ![Capture Walkthrough Begin](images/capture_walkthrough_begin.png)
 
+The goal of the demo tutorial will be to automatically conceal the map in the bottom right of the game UI.
+
+## Add a Concealment Scene
+
+Create a scene that will include the original source plus an image source at the location of the map, on top of the video:
+1. Duplicate the original scene. I named my new scene "Albion: Conceal Map".
+  - Right click the original scene (Albion)
+  - Select "Duplicate" from menu
+  - Provide name
+2. In the new scene, add an image source that will conceal the map.
+  - Select the new scene (Albion: Cover Map)
+  - In the *Sources* list, hit Plus icon to *Add* a new source
+  - Select *Image*.
+  - Select "Create new" and provide a name. I called mine "Concealment Image".
+  - Locate a desired image on disk
+
+My resulting concealment scene looks like this:
+
+![Concealment Scene](images/capture_walkthrough_concealment_scene.png)
+
 # UI Details
 This section describes UI elements in greater detail.
 
@@ -419,3 +439,6 @@ The **Match Image Mode** is only available when a [match entry](#Match-Entry) ha
 | <img alt="8" src="images/eight.png" width="16" /> |  |
 | <img alt="9" src="images/nine.png" width="16" /> |  |
 | <img alt="10" src="images/ten.png" width="16" /> |  |
+
+## attributions
+https://commons.wikimedia.org/wiki/File:Top_secret.png
