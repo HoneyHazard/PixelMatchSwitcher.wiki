@@ -34,7 +34,7 @@ The newly added filter should not be in the list of *Effect Filters*:
 
 ![Pixel Match Filter Added](images/pixel_match_filter_added.png)
 
-This is pretty much it! Exit the *Effect Filters* dialog. Make sure you have selected the scene with the source we just modified, and when you open the *Pixel Match Switcher* dialog now - you should see the same video that enters the filter that we installed.
+This is pretty much it! Exit the *Effect Filters* dialog. Make sure you have selected the scene with the source we just modified, and when you open the [Pixel Match Switcher dialog](#UI-Elements-Overview) now - you should see the same video that enters the filter we have installed.
 
 ### Recommendation for Use with Multiple Effects
 In the event you need to have other, regular effect filters attached to the same video source, it is recommended to have *Pixel Match Filter* **be the first** in the order of effect filters. This way, the pixel content to be matched will be more consistent. Remember, *Pixel Match Filter* does not alter the video, so consecutive effect filters will be oblivious the activity of *Pixel Match Filter*.
