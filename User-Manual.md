@@ -215,10 +215,20 @@ Create a scene that will include the original source plus an image source at the
     - Select *Image*.
     - Select "Create new" and provide a name. I called mine "Concealment Image".
     - Locate a desired image on disk
+    - Place the image source over the UI element to be concealed (map)
 
 My resulting concealment scene looks like this:
 
 ![Concealment Scene](images/capture_walkthrough_concealment_scene.png)
+
+## Add a New Match Entry to an Empty Match List
+1. Open the plugin's [dialog](#UI-Elements-Overview)
+2. Click the *Add* ("Plus") button of the [List Actions](#List-Actions):
+![Capture Walkthrough Add Entry](images/capture_walkthrough_add_entry.png)
+3. Double click the new entry's  cell in the *Label* column to begin editing the label:
+![Capture Walkthrough Relabel](images/capture_walkthrough_relabel.png)
+4. Assign a descriptive name. Mine will be called "Map":
+![Capture Walkthrough Relabel](images/capture_walkthrough_new_entry_added.png)
 
 # UI Details
 This section describes UI elements in greater detail.
