@@ -192,9 +192,13 @@ Lets put it all together. In this tutorial we will:
 - Save our configuration to a [preset](#preset) so it can be used later
 
 ## Prerequisites
-Obviously, you will need a *Pixel Match Switcher* plugin. Presently, a build of the [special OBS fork](https://github.com/HoneyHazard/PixelMatchSwitcher#Atomic-Effects-Fork-of-OBS) is required as well to support it. Get an installer for both [here](#https://github.com/HoneyHazard/PixelMatchSwitcher/releases).
+Obviously, you will need a *Pixel Match Switcher* plugin. Presently, a build of the [special OBS fork](https://github.com/HoneyHazard/PixelMatchSwitcher#Atomic-Effects-Fork-of-OBS) is required as well to support the plugin. Get an installer containing both [here](#https://github.com/HoneyHazard/PixelMatchSwitcher/releases).
 
 After successful installation follow [earlier instructions](#Pixel-Match-Filter) to setup your video source with an attached *Pixel Match Filter*.
+
+Here we have a single scene with a single video source, which receives video from the game of [Albion Online](https://albiononline.com/en/home). The *Pixel Match Filter* has already been added to the effects list:
+
+![Capture Walkthrough Begin](images/capture_walkthrough_begin.png)
 
 # UI Details
 This section describes UI elements in greater detail.
