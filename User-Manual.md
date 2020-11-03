@@ -30,10 +30,11 @@ In the *Filters* dialog that shows, click on the *Plus* icon in the *Effect Filt
 
 ![Add Pixel Match Filter](images/add_pixel_match_filter.png)
 
-This is pretty much it! The *Pixel Match Filter* should now be shown in the *Effect Filters* area. If you are to open the *Pixel Match Switcher* dialog now, you should see the same video that enters the filter you just installed:
+The newly added filter should not be in the list of *Effect Filters*:
 
 ![Pixel Match Filter Added](images/pixel_match_filter_added.png)
 
+This is pretty much it! Make sure you have selected the scene with the source we just modified, and when you open the *Pixel Match Switcher* dialog now, you should see the same video that enters the filter you just installed:
 As long as the same video source is reused, you should only need to install *Pixel Match Filter* once.
 
 In the event you need to have other, regular effect filters attached to the same video source, it is recommended to have *Pixel Match Filter* **be the first** in the order of effect filters. This way, the pixel content to be matched will be more consistent. Remember, *Pixel Match Filter* does not alter the video, so consecutive effect filters will be oblivious the activity of *Pixel Match Filter*.
