@@ -239,7 +239,7 @@ My resulting concealment scene looks like this:
 ![New Entry Added](images/capture_walkthrough_new_entry_added.png)
 
 ## Initiate Image Capture
-With the newly added match entry ("Map") selected, press the *Capture* button.
+With the newly added match entry ("Map") selected, press the *Capture* button (one of the [Image Configuration Buttons](#Image-Configuration-Buttons)).
 
 ![Initiate Capture](images/capture_walkthrough_initiate_capture.png)
 
@@ -248,7 +248,13 @@ With the newly added match entry ("Map") selected, press the *Capture* button.
 ![Capture Controls Shown](images/capture_walkthrough_controls_shown.png)
 
 ## Make Selection
-todo
+After initiating the image capture, the mouse cursor will also change to a cross, and the [Preview Area](#Preview-Area) will go dimmer to indicate it has entered the [Selection Mode](#Preview-Area-Selection-Mode).
+
+In this mode, you select a rectangular region like you would in a typical image editor. Use this to select the region of the video where the [match image](#match-image) will be extracted:
+
+![Select Region](images/capture_walkthrough_select_region.png)
+
+Notice that *Accept Capture* and *Begin Auto-mask* buttons are now available in the [Capture Image Controls](#Capture-Image-Controls) area.
 
 ## Snapshot Capture
 todo
