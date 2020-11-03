@@ -180,11 +180,18 @@ This unburdens you from rewriting your carefully constructed matching and switch
 [Preset Controls](#Preset-Controls) let you save, load, switch between presets, and more. Additional functionality is being [planned](https://github.com/HoneyHazard/PixelMatchSwitcher#planned-expansion-features) to expedite sharing and retrieval of presets.
 
 # Image Capture Walkthrough
-- TODO
-- Basics: add plugin
-- Add Match Entry
-- Capture Image
-- Tweak parameters
+Lets put it all together. In this tutorial we will:
+- Begin with a scene containing video source that has a [Pixel Match Filter](#Pixel-Match-Filter) attached
+- Add a new scene that will cover up a sensitive UI element in game
+- Add a new [match entry](#match-entry) to an empty [match list](#match-list)
+- Use the process of [image capture](#match-image-capture) to obtain a [match image](#match-image) and save it. Both [snapshot](#snapshot-capture) and [automask](#automask-capture) types of capture will be demoed.
+- Tweak the [match parameters](#match-parameters) for optimal matching
+- Configure the [target scene](#target-scene) of the [match entry](#match-entry) to activate a concealment scene that will hide our sensitive info
+- Configure a [no-match scene](#no-match-target) to fall back to when the games does not show the UI element
+- Use [linger delay](#linger-delay) to make sure sensitive region is never leaked during fades
+- Save our configuration to a [preset](#preset) so it can be used later
+
+## Prerequisites
 
 # UI Details
 
