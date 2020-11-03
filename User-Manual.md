@@ -230,6 +230,33 @@ My resulting concealment scene looks like this:
 4. Assign a descriptive name. Mine will be called "Map":
 ![Capture Walkthrough Relabel](images/capture_walkthrough_new_entry_added.png)
 
+## Initiate Image Capture
+todo
+
+## Make Selection
+todo
+
+## Snapshot Capture
+todo
+
+## Automask Capture
+todo
+
+## Tweak Match Parameters
+todo
+
+## Configure Target Scene
+todo
+
+## Configure No-Match Scene
+todo
+
+## Configure Linger Delay
+todo
+
+## Save and Use the Preset
+todo
+
 # UI Details
 This section describes UI elements in greater detail.
 
