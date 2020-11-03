@@ -223,6 +223,7 @@ My resulting concealment scene looks like this:
 
 ## Add a New Match Entry to an Empty Match List
 1. Open the plugin's [dialog](#UI-Elements-Overview)
+    - OBS *Tools* menu > *Pixel Match Switcher*
 2. Click the *Add* ("Plus") button of the [List Actions](#List-Actions):
 ![Capture Walkthrough Add Entry](images/capture_walkthrough_add_entry.png)
 3. Double click the new entry's  cell in the *Label* column to begin editing the label:
