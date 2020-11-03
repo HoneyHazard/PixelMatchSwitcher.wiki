@@ -34,7 +34,9 @@ The newly added filter should not be in the list of *Effect Filters*:
 
 ![Pixel Match Filter Added](images/pixel_match_filter_added.png)
 
-This is pretty much it! Exit the *Effect Filters* dialog. Make sure you have selected the scene with the source we just modified, and when you open the *Pixel Match Switcher* dialog now - you should see the same video that enters the filter that we installed. As long as **the same** video source is being reused in all scenes, you need to install *Pixel Match Filter* only once.
+This is pretty much it! Exit the *Effect Filters* dialog. Make sure you have selected the scene with the source we just modified, and when you open the *Pixel Match Switcher* dialog now - you should see the same video that enters the filter that we installed.
+
+> Note: As long as **the same** video source is being reused in all scenes, you need to install *Pixel Match Filter* only once. An easy way to reuse a source in multiple scenes is to choose the "Add Existing" option in *Create/Select Source* dialog. <br /> <br /> ![Reuse Source](images/reuse_source.png) <br /> <br /> Choosing "Duplicate" after right-clicking a scene will similarly give you a new scene containing a reused source + filter: <br /> <br /> ![Duplicate Scene](images/duplicate_scene.png)
 
 > Note: In the event you need to have other, regular effect filters attached to the same video source, it is recommended to have *Pixel Match Filter* **be the first** in the order of effect filters. This way, the pixel content to be matched will be more consistent. Remember, *Pixel Match Filter* does not alter the video, so consecutive effect filters will be oblivious the activity of *Pixel Match Filter*. <br /><br />
 ![Filter Order Bad](images/filter_order_bad.png)    ![Filter Order Good](images/filter_order_good.png)
