@@ -206,15 +206,15 @@ The goal of the demo tutorial will be to automatically conceal the map in the bo
 
 Create a scene that will include the original source plus an image source at the location of the map, on top of the video:
 1. Duplicate the original scene. I named my new scene "Albion: Conceal Map".
-  - Right click the original scene (Albion)
-  - Select "Duplicate" from menu
-  - Provide name
+    - Right click the original scene (Albion)
+    - Select "Duplicate" from menu
+    - Provide name
 2. In the new scene, add an image source that will conceal the map.
-  - Select the new scene (Albion: Cover Map)
-  - In the *Sources* list, hit Plus icon to *Add* a new source
-  - Select *Image*.
-  - Select "Create new" and provide a name. I called mine "Concealment Image".
-  - Locate a desired image on disk
+    - Select the new scene (Albion: Cover Map)
+    - In the *Sources* list, hit Plus icon to *Add* a new source
+    - Select *Image*.
+    - Select "Create new" and provide a name. I called mine "Concealment Image".
+    - Locate a desired image on disk
 
 My resulting concealment scene looks like this:
 
