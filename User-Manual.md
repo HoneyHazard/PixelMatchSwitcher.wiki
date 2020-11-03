@@ -181,15 +181,15 @@ This unburdens you from rewriting your carefully constructed matching and switch
 
 # Image Capture Walkthrough
 Lets put it all together. In this tutorial we will:
-- Begin with a scene containing video source that has a [Pixel Match Filter](#Pixel-Match-Filter) attached
-- Add a new scene that will cover up a sensitive UI element in game
-- Add a new [match entry](#match-entry) to an empty [match list](#match-list)
-- Use the process of [image capture](#match-image-capture) to obtain a [match image](#match-image) and save it. Both [snapshot](#snapshot-capture) and [automask](#automask-capture) types of capture will be demoed.
-- Tweak the [match parameters](#match-parameters) for optimal matching
-- Configure the [target scene](#target-scene) of the [match entry](#match-entry) to activate a concealment scene that will hide our sensitive info
-- Configure a [no-match scene](#no-match-target) to fall back to when the games does not show the UI element
-- Use [linger delay](#linger-delay) to make sure sensitive region is never leaked during fades
-- Save our configuration to a [preset](#preset) so it can be used later
+1. Begin with a scene containing video source that has a [Pixel Match Filter](#Pixel-Match-Filter) attached
+2. Add a new scene that will cover up a sensitive UI element in game
+3. Add a new [match entry](#match-entry) to an empty [match list](#match-list)
+4. Use the process of [image capture](#match-image-capture) to obtain a [match image](#match-image) and save it. Both [snapshot](#snapshot-capture) and [automask](#automask-capture) types of capture will be demoed.
+5. Tweak the [match parameters](#match-parameters) for optimal matching
+6. Configure the [target scene](#target-scene) of the [match entry](#match-entry) to activate a concealment scene that will hide our sensitive info
+7. Configure a [no-match scene](#no-match-target) to fall back to when the games does not show the UI element
+8. Use [linger delay](#linger-delay) to make sure sensitive region is never leaked during fades
+9. Save our configuration to a [preset](#preset) to make it persistent and manageable
 
 ## Prerequisites
 Obviously, you will need a *Pixel Match Switcher* plugin. Presently, a build of the [special OBS fork](https://github.com/HoneyHazard/PixelMatchSwitcher#Atomic-Effects-Fork-of-OBS) is required as well to support the plugin. Get an installer containing both [here](#https://github.com/HoneyHazard/PixelMatchSwitcher/releases).
@@ -206,16 +206,16 @@ The goal of the demo tutorial will be to automatically conceal the map in the bo
 
 Create a scene that will include the original source plus an image source at the location of the map, on top of the video:
 1. Duplicate the original scene. I named my new scene "Albion: Conceal Map".
-    - Right click the original scene (Albion)
-    - Select "Duplicate" from menu
-    - Provide name
+    1. Right click the original scene (Albion)
+    2. Select "Duplicate" from menu
+    3. Provide name
 2. In the new scene, add an image source that will conceal the map.
-    - Select the new scene (Albion: Cover Map)
-    - In the *Sources* list, hit Plus icon to *Add* a new source
-    - Select *Image*.
-    - Select "Create new" and provide a name. I called mine "Concealment Image".
-    - Locate a desired image on disk
-    - Place the image source over the UI element to be concealed (map)
+    1. Select the new scene (Albion: Cover Map)
+    2. In the *Sources* list, hit Plus icon to *Add* a new source
+    3. Select *Image*.
+    4. Select "Create new" and provide a name. I called mine "Concealment Image".
+    5. Locate a desired image on disk
+    6. Place the image source over the UI element to be concealed (map)
 
 My resulting concealment scene looks like this:
 
@@ -228,18 +228,24 @@ My resulting concealment scene looks like this:
 
 2. Click the *Add* ("Plus") button of the [List Actions](#List-Actions):
 
-![Capture Walkthrough Add Entry](images/capture_walkthrough_add_entry.png)
+![Add Entry](images/capture_walkthrough_add_entry.png)
 
 3. Double click the new entry's  cell in the *Label* column to begin editing the label:
 
-![Capture Walkthrough Relabel](images/capture_walkthrough_relabel.png)
+![Relabel](images/capture_walkthrough_relabel.png)
 
 4. Assign a descriptive name. Mine will be called "Map":
 
-![Capture Walkthrough Relabel](images/capture_walkthrough_new_entry_added.png)
+![New Entry Added](images/capture_walkthrough_new_entry_added.png)
 
 ## Initiate Image Capture
-todo
+With the newly added match entry ("Map") selected, press the *Capture* button.
+
+![Initiate Capture](images/capture_walkthrough_initiate_capture.png)
+
+[Capture Image Controls](#Capture-Image-Controls) will be shown:
+
+![Capture Controls Shown](images/capture_walkthrough_controls_shown.png)
 
 ## Make Selection
 todo
