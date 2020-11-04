@@ -314,7 +314,7 @@ To perform an *automask* capture:
 
 ![Begin Auto-mask Button](images/capture_walkthrough_begin_automask_button.png)
 
-4. *Automask capture* is now active! The automask button now says *Auto-mask: Active*. And the [Preview Area](#Preview-Area) has exited the [Selection Mode](#Preview-Area-Selection-Mode), and is no longer dimmed. Before any background motion occurs, the video region will be shown in all green in the [Preview Area](#Preview-Area-Video-Mode), signifying the fact that *no part of the region has yet moved enough* to be deemed dynamic and become [masked-out](#image-mask).
+4. *Automask capture* is now active! The automask button now says *Auto-mask: Active*. And the [Preview Area](#Preview-Area) has exited the [Selection Mode](#Preview-Area-Selection-Mode), and is no longer dimmed. Before any background motion occurs, the video region will be shown in all green in the [Preview Area](#Preview-Area-Video-Mode), signifying the fact that *no part of the region has yet moved enough* to be deemed *dynamic* and become [masked-out](#image-mask).
 
 ![Automask Started](images/capture_walkthrough_automask_started.png)
 
