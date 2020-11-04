@@ -285,7 +285,13 @@ To perform a *snapshot capture*:
 ![Snapshot Complete](images/capture_walkthrough_snapshot_complete.png)
 
 ### Snapshot Capture Limitations
+Lack of masking makes *snapshot-captured* match images poorly suited for regions where a lot of background activity occurs (that is not part of the graphics element being identified).
 
+To demonstrate, lets use the [Preview Mode Selector](#Preview-Mode-Selector) to activate the [Region Preview Mode](#Preview-Region), and also observe the [Match Entry Result Display](#Match-Entry-Result) at two different frames of the video. As you can see, differences in the region's background makes the [match results](#match-result) vary significantly, and thus, makes our *snapshot-captured* [match images](#match-images) poor predictors of the map element.
+
+![Snapshot Result 1](images/snapshot_result_1.png) ![Snapshot Result 2](images/snapshot_result_2.png)
+
+It is possible to work around some of these situations by carefully [tweaking the match parameters](#Tweak-Match-Parameters). But the appropriate way of detecting graphics elements containing background/transparecy is with the help of the *automask capture*.
 
 ## Automask Capture
 todo
