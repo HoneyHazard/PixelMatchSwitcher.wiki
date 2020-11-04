@@ -257,7 +257,28 @@ In this mode, you select a rectangular region like you would in a typical image 
 Notice that *Accept Capture* and *Begin Auto-mask* buttons are now available in the [Capture Image Controls](#Capture-Image-Controls) area.
 
 ## Snapshot Capture
-todo
+As mentioned before, the [Snapshot Capture](#Snapshot-Image-Capture) is instantaneous, and will have no [image mask](#image-mask). There are situations where a simple snapshot capture, without a match mask, can be sufficient for the task at hand (such as rectangular elements with no transparency). Snapshot capture is, thus, presented here as a quick but less robust alternative to [automask capture](#Automask-Capture).
+
+To perform a *snapshot capture*:
+1. Bring the video (or wait for it) to be in a state where the graphics element to be matched is prominently shown.
+    - In this example, the player will be sure to be in-game and have the default screen shown where the map is visible.
+2. Click the *Accept Capture* button of the [Capture Image Controls](#Capture-Image-Controls):
+
+![Accept Capture Button](images/capture_walkthrough_accept_capture_button.png)
+3. *Match Image Previewer* will be shown:
+![Snapshot Preview](images/capture_walkthrough_snapshot_preview.png)
+    - Press *Accept* if the image is satisfactory and you want to go forward in the process
+    - Press *Cancel* if you want to **go back** and [select a different region](#Select-a-Match-Region-in-View) in video, or if you want the game show a presentation of graphics element to be matched.
+4. *Save File Dialog* will be shown:
+![Save Snapshot Image](images/capture_walkthrough_save_snapshot_image.png)
+    - Find a good home for the image file and press *Save* to finish the *Snapshot Capture* process.
+    - Press *Cancel* to go back to preview.
+5. The *Snapshot Capture* is now complete! The *Image File Path* display of the [Match Entry Configuration UI](#Match-Entry-Configuration) will be updated, and the [Video Mode](#Preview-Area-Video-Mode) of the [Preview Area](#Preview-Area) will be visualizing the newly captured [match image](#match-image):
+
+![Snapshot Complete](images/capture_walkthrough_snapshot_complete.png)
+
+### Snapshot Capture Limitation
+
 
 ## Automask Capture
 todo
