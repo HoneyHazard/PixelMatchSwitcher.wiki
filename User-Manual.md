@@ -291,7 +291,7 @@ To demonstrate, lets use the [Preview Mode Selector](#Preview-Mode-Selector) to 
 
 ![Snapshot Result 1](images/snapshot_result_1.png) ![Snapshot Result 2](images/snapshot_result_2.png)
 
-It is possible to work around some of these situations by carefully [tweaking the match parameters](#Tweak-Match-Parameters). But the appropriate way of detecting graphics elements containing background/transparecy is with the help of the *automask capture*.
+It is possible to work around some of these situations by carefully [tweaking the match parameters](#Tweak-Match-Parameters). But the optimal and easy way of detecting graphics elements containing background/transparency is with the help of the *automask capture*.
 
 ## Automask Capture
 todo
