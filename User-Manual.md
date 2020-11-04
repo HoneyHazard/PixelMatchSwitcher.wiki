@@ -269,8 +269,10 @@ To perform a *snapshot capture*:
 3. *Match Image Previewer* will be shown:
 
 ![Snapshot Preview](images/capture_walkthrough_snapshot_preview.png)
+
     - Press *Accept* if the image is satisfactory and you want to go forward in the process
     - Press *Cancel* if you want to **go back** and [select a different region](#Select-a-Match-Region-in-View) in video, or if you want the game show a presentation of graphics element to be matched.
+    
 4. *Save File Dialog* will be shown:
 
 ![Save Snapshot Image](images/capture_walkthrough_save_snapshot_image.png)
