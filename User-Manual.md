@@ -265,6 +265,7 @@ To perform a *snapshot capture*:
 2. Click the *Accept Capture* button of the [Capture Image Controls](#Capture-Image-Controls):
 
 ![Accept Capture Button](images/capture_walkthrough_accept_capture_button.png)
+
 3. *Match Image Previewer* will be shown:
 
 ![Snapshot Preview](images/capture_walkthrough_snapshot_preview.png)
@@ -276,12 +277,12 @@ To perform a *snapshot capture*:
 
     - Find a good home for the image file and press *Save* to finish the *Snapshot Capture* process.
     - Press *Cancel* to go back to preview.
-    
+
 5. The *Snapshot Capture* is now complete! The *Image File Path* display of the [Match Entry Configuration UI](#Match-Entry-Configuration) will be updated, and the [Video Mode](#Preview-Area-Video-Mode) of the [Preview Area](#Preview-Area) will be visualizing the newly captured [match image](#match-image):
 
 ![Snapshot Complete](images/capture_walkthrough_snapshot_complete.png)
 
-### Snapshot Capture Limitation
+### Snapshot Capture Limitations
 
 
 ## Automask Capture
