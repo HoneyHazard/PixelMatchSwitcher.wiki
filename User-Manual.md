@@ -265,29 +265,29 @@ The [snapshot Capture](#Snapshot-Image-Capture) is instantaneous, and will have 
 To perform a *snapshot capture*:
 1. Make sure you have completed the previous step of [selecting a video region](#Select-a-Match-Region-in-Video), with your video source prominently showing the graphics element your want to capture (map):
 
-![Select Region](images/capture_walkthrough_select_region.png)
+  ![Select Region](images/capture_walkthrough_select_region.png)
 
 2. Click the *Accept Capture* button of the [Capture Image Controls](#Capture-Image-Controls):
 
-![Accept Capture Button](images/capture_walkthrough_accept_capture_button.png)
+  ![Accept Capture Button](images/capture_walkthrough_accept_capture_button.png)
 
 3. *Match Image Previewer* will be shown:
 
-![Snapshot Preview](images/capture_walkthrough_snapshot_preview.png)
+  ![Snapshot Preview](images/capture_walkthrough_snapshot_preview.png)
 
 - Press *Accept* if the image is satisfactory and you want to go forward in the process
 - Press *Cancel* if you want to **go back** and [select a different region](#Select-a-Match-Region-in-View) in video, or if you want the game show a presentation of graphics element to be matched.
 
 4. After accepting preview the *Save File Dialog* will be shown:
 
-![Save Snapshot Image](images/capture_walkthrough_save_snapshot_image.png)
+  ![Save Snapshot Image](images/capture_walkthrough_save_snapshot_image.png)
 
 - Find a good home for the image file and press *Save* to finish the *Snapshot Capture* process.
 - Press *Cancel* to go back to preview.
 
 5. With the newly captured [match image](#match-image) saved, the *Snapshot Capture* is now complete! The *Image File Path* display of the [Match Entry Configuration UI](#Match-Entry-Configuration) will be updated, and the [Video Mode](#Preview-Area-Video-Mode) of the [Preview Area](#Preview-Area) will be visualizing the newly captured [match image](#match-image):
 
-![Snapshot Complete](images/capture_walkthrough_snapshot_complete.png)
+  ![Snapshot Complete](images/capture_walkthrough_snapshot_complete.png)
 
 ### Snapshot Capture Limitations
 [Snapshot-captured](#Snapshot-Capture) match images may work fine for rectangular, opaque graphics elements of a video, like a QR code. However, they are poorly suited for regions where significant background activity occurs (anything dynamic that is not part of the graphics element being identified).
@@ -304,11 +304,11 @@ It may be possible to tackle this wildly unstable matching by carefully [tweakin
 To perform an *automask* capture:
 1. Make sure you have completed the previous step of [selecting a video region](#Select-a-Match-Region-in-Video), with your video source prominently showing the graphics element your want to capture (map).
 
-![Select Region](images/capture_walkthrough_select_region.png)
+  ![Select Region](images/capture_walkthrough_select_region.png)
 
 2. Make sure that *before the automask capture starts* - you anticipate, or you are ready to produce, *a changing background* behind the graphics element being captured. Sometimes, a game will do that by itself, such as when there is a background effect or animation behind a UI element of a game lobby. Other times, creating background activity behind a [HUD](https://en.wikipedia.org/wiki/Heads-up_display_(video_games)) element can be as simple as panning the camera in the game world.
 
-    - In this example, the broadcaster has entered a zone in the game and is now ready to move around a little, so the map region of the video does not stay static.
+  - In this example, the broadcaster has entered a zone in the game and is now ready to move around a little, so the map region of the video does not stay static.
 
 3. Click the *Begin Auto-mask* button of the [Capture Image Controls](#Capture-Image-Controls):
 
@@ -316,10 +316,11 @@ To perform an *automask* capture:
 
 4. *Automask capture* is now active! The automask button now says *Auto-mask: Active*. And the [Preview Area](#Preview-Area) has exited the [Selection Mode](#Preview-Area-Selection-Mode), and is no longer dimmed. Before any background motion occurs, the video region will be shown in all green in the [Preview Area](#Preview-Area-Video-Mode), signifying the fact that *no part of the region has yet moved enough* to be deemed *dynamic* and become [masked-out](#image-mask).
 
-![Automask Started](images/capture_walkthrough_automask_started.png)
+  ![Automask Started](images/capture_walkthrough_automask_started.png)
 
 5. Do whatever it takes to *produce dynamic changes* in the region being captured.
-- In our example, the player begins moving around the game world, which causes the background behind the map to change
+
+  - In our example, the player begins moving around the game world, which causes the background behind the map to change
 
   As dynamic changes continue in the region, more and more regions around the static element (map) will be different from the initial capture frame. These will no longer be shown in green, indicating they will become [masked out](#image-mask) in the [match image](#match-image) being constructed:
 
