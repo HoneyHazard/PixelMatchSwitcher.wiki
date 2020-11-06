@@ -321,13 +321,13 @@ To perform an *automask* capture:
 5. Do whatever it takes to *produce dynamic changes* in the region being captured.
 - In our example, the player begins moving around the game world, which causes the background behind the map to change
 
-As dynamic changes continue in the region, more and more regions around the static element (map) will be different from the initial capture frame. These will no longer be shown in green, indicating they will become [masked out](#image-mask) in the [match image](#match-image) being constructed:
+  As dynamic changes continue in the region, more and more regions around the static element (map) will be different from the initial capture frame. These will no longer be shown in green, indicating they will become [masked out](#image-mask) in the [match image](#match-image) being constructed:
 
-![Automask Video](images/capture_walkthrough_automask_video.gif)
+  ![Automask Video](images/capture_walkthrough_automask_video.gif)
 
-Zoomed in view of the region:
+  Zoomed in view of the region:
 
-![Automask Region](images/capture_walkthrough_automask_region.gif)
+  ![Automask Region](images/capture_walkthrough_automask_region.gif)
 
 ### Match Parameters Play Role in Automask
 todo
