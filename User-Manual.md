@@ -330,6 +330,10 @@ To perform an *automask* capture:
 
     ![Automask Region](images/capture_walkthrough_automask_region.gif)
 
+    You could take this simple approach to isolating the map element even further. If you travel long enough in one direction, the middle of the map will shift and also reveal itself as a dynamic element. This can give a pretty well masked-out match image:
+
+    ![Automask Travel More](images/capture_walkthrough_automask_travel_more.png)
+
 ### Match Parameters Play Role in Automask
 todo
 
