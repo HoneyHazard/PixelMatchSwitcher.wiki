@@ -320,7 +320,7 @@ To perform an *automask* capture:
 
 5. Do whatever it takes to *produce dynamic changes* in the region being captured.
 
-  - In our example, the player begins moving around the game world, which causes the background behind the map to change
+    - In our example, the player begins moving around the game world, which causes the background behind the map to change
 
     As dynamic changes continue in the region, more and more regions around the static element (map) will be different from the initial capture frame. These will no longer be shown in green, indicating they will become [masked out](#image-mask) in the [match image](#match-image) being constructed:
 
