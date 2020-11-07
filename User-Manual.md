@@ -354,7 +354,7 @@ To perform an *automask* capture:
 
 9. With the newly captured [match image](#match-image) saved, the *Automask Capture* is now complete! The *Image File Path* display of the [Match Entry Configuration UI](#Match-Entry-Configuration) will be updated, and the [Video Mode](#Preview-Area-Video-Mode) of the [Preview Area](#Preview-Area) will be visualizing the newly captured [match image](#match-image):
 
-        ![Automask Complete](images/capture_walkthrough_automask_complete.png)
+    ![Automask Complete](images/capture_walkthrough_automask_complete.png)
 
 ### Match Parameters Play Role in Automask
 todo
