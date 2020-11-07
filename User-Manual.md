@@ -304,7 +304,7 @@ It may be possible to tackle this wildly unstable matching by carefully [tweakin
 To perform an *automask* capture:
 1. Make sure you have completed the previous step of [selecting a video region](#Select-a-Match-Region-in-Video), with your video source prominently showing the graphics element your want to capture (map).
 
-  ![Select Region](images/capture_walkthrough_select_region.png)
+    ![Select Region](images/capture_walkthrough_select_region.png)
 
 2. Make sure that *before the automask capture starts* - you anticipate, or you are ready to produce, *a changing background* behind the graphics element being captured. Sometimes, a game will do that by itself, such as when there is a background effect or animation behind a UI element of a game lobby. Other times, creating background activity behind a [HUD](https://en.wikipedia.org/wiki/Heads-up_display_(video_games)) element can be as simple as panning the camera in the game world.
 
@@ -312,23 +312,22 @@ To perform an *automask* capture:
 
 3. Click the *Begin Auto-mask* button of the [Capture Image Controls](#Capture-Image-Controls):
 
-![Begin Auto-mask Button](images/capture_walkthrough_begin_automask_button.png)
+    ![Begin Auto-mask Button](images/capture_walkthrough_begin_automask_button.png)
 
 4. *Automask capture* is now active! The automask button now says *Auto-mask: Active*. And the [Preview Area](#Preview-Area) has exited the [Selection Mode](#Preview-Area-Selection-Mode), and is no longer dimmed. Before any background motion occurs, the video region will be shown in all green in the [Preview Area](#Preview-Area-Video-Mode), signifying the fact that *no part of the region has yet moved enough* to be deemed *dynamic* and become [masked-out](#image-mask).
 
   ![Automask Started](images/capture_walkthrough_automask_started.png)
 
 5. Do whatever it takes to *produce dynamic changes* in the region being captured.
-
   - In our example, the player begins moving around the game world, which causes the background behind the map to change
 
   As dynamic changes continue in the region, more and more regions around the static element (map) will be different from the initial capture frame. These will no longer be shown in green, indicating they will become [masked out](#image-mask) in the [match image](#match-image) being constructed:
 
-  ![Automask Video](images/capture_walkthrough_automask_video.gif)
+    ![Automask Video](images/capture_walkthrough_automask_video.gif)
 
   Zoomed in view of the region:
 
-  ![Automask Region](images/capture_walkthrough_automask_region.gif)
+    ![Automask Region](images/capture_walkthrough_automask_region.gif)
 
 ### Match Parameters Play Role in Automask
 todo
