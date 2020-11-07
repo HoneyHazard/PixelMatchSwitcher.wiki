@@ -316,10 +316,10 @@ To perform an *automask* capture:
 
 4. *Automask capture* is now active! The automask button now says *Auto-mask: Active*. And the [Preview Area](#Preview-Area) has exited the [Selection Mode](#Preview-Area-Selection-Mode), and is no longer dimmed. Before any background motion occurs, the video region will be shown in all green in the [Preview Area](#Preview-Area-Video-Mode), signifying the fact that *no part of the region has yet moved enough* to be deemed *dynamic* and become [masked-out](#image-mask).
 
-  ![Automask Started](images/capture_walkthrough_automask_started.png)
+    ![Automask Started](images/capture_walkthrough_automask_started.png)
 
 5. Do whatever it takes to *produce dynamic changes* in the region being captured.
-  - In our example, the player begins moving around the game world, which causes the background behind the map to change
+    - In our example, the player begins moving around the game world, which causes the background behind the map to change
 
   As dynamic changes continue in the region, more and more regions around the static element (map) will be different from the initial capture frame. These will no longer be shown in green, indicating they will become [masked out](#image-mask) in the [match image](#match-image) being constructed:
 
