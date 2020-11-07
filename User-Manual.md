@@ -282,8 +282,8 @@ To perform a *snapshot capture*:
 
     ![Save Snapshot Image](images/capture_walkthrough_save_snapshot_image.png)
 
-- Find a good home for the image file and press *Save* to finish the *Snapshot Capture* process.
-- Press *Cancel* to go back to preview.
+    - Find a good home for the image file and press *Save* to finish the *Snapshot Capture* process.
+    - Press *Cancel* to go back to preview.
 
 5. With the newly captured [match image](#match-image) saved, the *Snapshot Capture* is now complete! The *Image File Path* display of the [Match Entry Configuration UI](#Match-Entry-Configuration) will be updated, and the [Video Mode](#Preview-Area-Video-Mode) of the [Preview Area](#Preview-Area) will be visualizing the newly captured [match image](#match-image):
 
