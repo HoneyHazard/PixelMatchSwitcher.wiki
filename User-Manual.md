@@ -330,9 +330,31 @@ To perform an *automask* capture:
 
     ![Automask Region](images/capture_walkthrough_automask_region.gif)
 
-    You could take this simple approach to isolating the map element even further. If you travel long enough in one direction, the middle of the map will shift and also reveal itself as a dynamic element. This can give a pretty well masked-out match image:
+    You could take this simple approach to isolating the map element even further. If you travel long enough in one direction, the middle of the map will shift and also reveal itself as a dynamic area. This can potentially produce a pretty well masked-out match image like this one:
 
     ![Automask Travel More](images/capture_walkthrough_automask_travel_more.png)
+
+6. Click the *Accept Capture* button of the [Capture Image Controls](#Capture-Image-Controls):
+
+    ![Accept Capture Button](images/capture_walkthrough_accept_automask_button.png)
+
+7. *Match Image Previewer* will be shown:
+
+    ![Automask Preview](images/capture_walkthrough_automask_preview.png)
+
+    - Press *Accept* if the image and mask are satisfactory and you want to go forward in the process
+    - Press *Cancel* if you want to **go back** and [select a different region](#Select-a-Match-Region-in-View) in video, or to restart the automatic detection of the dynamic areas when the element to be captured is better presented.
+
+8. After accepting preview the *Save File Dialog* will be shown:
+
+    ![Save Automask Image](images/capture_walkthrough_save_automask_image.png)
+
+    - Find a good home for the image file and press *Save* to finish the *Automask Capture* process.
+    - Press *Cancel* to go back to preview.
+
+9. With the newly captured [match image](#match-image) saved, the *Automask Capture* is now complete! The *Image File Path* display of the [Match Entry Configuration UI](#Match-Entry-Configuration) will be updated, and the [Video Mode](#Preview-Area-Video-Mode) of the [Preview Area](#Preview-Area) will be visualizing the newly captured [match image](#match-image):
+
+        ![Automask Complete](images/capture_walkthrough_automask_complete.png)
 
 ### Match Parameters Play Role in Automask
 todo
