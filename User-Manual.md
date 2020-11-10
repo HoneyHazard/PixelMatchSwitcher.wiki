@@ -62,7 +62,7 @@ You should now be good to go to start playing with the plugin. If you want to sk
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> [**Presets Controls**](#Presets-Controls) | Save/load/manage persistent matching [presets](#Preset) |
 | <img alt="2" src="images/two.png" width="16"/> [**Match List**](#Match-List-Table) | Add, remove, label, prioritize, select [match entries](#match-entry) and control switching behavior |
-| <img alt="3" src="images/three.png" width="16"/> [**Match Entry Config**](#Match-Entry-Configuration) | Configure [match image](#match-image) and [match parameters]() for the selected [match entry](#match-entry) |
+| <img alt="3" src="images/three.png" width="16"/> [**Match Entry Config**](#Match-Entry-Configuration) | Configure [match image](#match-image) and [match parameters](#match-parameters) for the selected [match entry](#match-entry) |
 | <img alt="4" src="images/four.png" width="16"/> [**Match Entry Result**](#Match-Entry-Result) | Displays detailed match [result](#match-result) status for the selected [match entry](#match-entry) |
 | <img alt="5" src="images/five.png" width="16"/> [**Plugin Activity Toggles**](#Plugin-Activity-Toggles) | Top-level on/off switches of plugin's main activities |
 | <img alt="6" src="images/six.png" width="16"/> [**Preview Mode Selector**](#Preview-Mode-Selector) | Control what is being shown in the [Preview Area](#Preview-Area) |
@@ -276,7 +276,7 @@ To perform a *snapshot capture*:
     ![Snapshot Preview](images/capture_walkthrough_snapshot_preview.png)
 
     - Press *Accept* if the image is satisfactory and you want to go forward in the process
-    - Press *Cancel* if you want to **go back** and [select a different region](#Select-a-Match-Region-in-View) in video, or if you want the game show a presentation of graphics element to be matched.
+    - Press *Cancel* if you want to **go back** and [select a different region](#Select-a-Match-Region-in-View) in video, or if you want the game to show a presentation of graphics element to be matched.
 
 4. After accepting preview the *Save File Dialog* will be shown:
 
@@ -330,7 +330,7 @@ To perform an *automask* capture:
 
     ![Automask Region](images/capture_walkthrough_automask_region.gif)
 
-    You could take this simple approach to isolating the map element even further. If you travel long enough in one direction, the middle of the map will shift and also reveal itself as a dynamic area. This can potentially produce a pretty well masked-out match image like this one:
+    The simple approach of moving around can be taken further. If you travel long enough in one direction, the middle of the map will shift and also reveal itself as a dynamic area. This can result a neatly masked-out match image like this one:
 
     ![Automask Travel More](images/capture_walkthrough_automask_travel_more.png)
 
@@ -370,10 +370,40 @@ Rather than introducing a new parameter into software, specific to *automask*, w
 As you already know, [mask mode](#mask-mode) describes how the [masked-out](#image-mask) areas of the image are indicated. Select the mode you prefer, and the masked out regions at the end of the [automask](#automask-capture) process will be filled the color or alpha values corresponding to your selection.
 
 ### Consider Pre-recorded Video Footage for Automask
-*Automask* works just fine for extracting masked match images from a live video source. For a more fine control, you could *record and play back* some footage of your video source. Good timing is beneficial to the automask process, and by having a prerecorded video you can, for example, control playback speed. A media source in OBS can even be paused and let you control individual frame advancement manually, if desired. Perfect your automask-generated match images strategically, frame by frame, until they are ready for epic live streaming...
+*Automask* works just fine for extracting masked match images from a live video source. For a more fine control, you could *record and play back* some footage of your video source. Good timing is beneficial to the automask process, and by having a prerecorded video you can, for example, control playback speed. A media source in OBS can even be paused and let you control individual frame advancement manually, if desired. You can generate your automask-generated match images strategically, frame by frame, until they are perfect and ready for live streaming.
 
 ## Tweak Match Parameters
-todo
+After you have performed an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture, you can tweak the [allowed pixel error](#allowed-pixel-error) and [match threshold](#match-threshold) using the [Match Parameters Controls](#Match-Parameters-Controls):
+
+![Tweak Parameters](images/capture_walkthrough_tweak_params.png)
+
+<details>
+<summary>Review **allowed pixel error**</summary>
+This is a percentage rating of how close an individual pixel value of a [match image](#match-image) has to be to a pixel of video - in order to be considered matched.
+- **0%** would mean pixel color value has to match exactly for the pixel to be considered "matched". Any difference in pixel value, no matter how small, will result in "no match".
+- **100%** would mean any difference is tolerated, which will be useful only in limited cases.
+- **5-20%** can provide adequate levels of pixel error tolerance in many scenarios.
+
+| **Allowed Pixel Error** | 1.0% | 3.0% | 5.0% | 10.0% |
+| - | - | - | - | - |
+| [**Region Preview**](#Preview-Area-Region-Mode) | ![Region Preview 1%](images/allowed_pixel_error_1.png) | ![Region Preview 3%](images/allowed_pixel_error_3.png) | ![Region Preview 5%](images/allowed_pixel_error_5.png) | ![Region Preview 10%](images/allowed_pixel_error_10.png) |
+| **% Comparisons Matched** | 7.6% | 49.9% | 80.5% | 98.0% |
+</details>
+
+<details>
+<summary>Review **Match Threshold**</summary>
+This is a percentage rating of how many of the compared [match image](#match-image) pixels (that are not part of the [match image mask](#match-image-mask)), have to match, so that the [match entry](#match-entry) is considered ["matched"](#match-entry-result).
+- **0%** would mean any comparison of pixels, no matter how few, will always make the entry "match", which will not be useful at all.
+- **100%** would mean every pixel comparison **has to match** for the entry to be "matched", which will be useful only in limited cases.
+- **70-95%** can be a good place to start in many cases.
+- The right value for *match threshold* is affected by specifics of the [match image](#match-image), [match image mask](#match-image-mask), and user's choice for [allowed pixel error](#allowed-pixel-error).
+</details>
+
+<details>
+<summary>The rest of the [parameters](#match-parameters) **do not**, usually, need to be changed from default values</summary
+- After an [automask capture](#automask-capture) was used the [mask mode](#mask-mode) should not be changed , so it remains consistent with the mode you have selected when masking out dynamic areas. For [snapshot captures](#snapshot-capture) keep the *mask mode* set to "Alpha" so accidental masking-out of pixels based on color value does not occur.
+- [X and Y locations](#X-and-Y-location) are set automatically after completing an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture. These controls are available to allow greater flexibility to users, so images manually loaded from disk can be properly positioned. Typically, you do need to adjust the values after a [match image capture](#match-image-capture) from video.
+</details>
 
 ## Configure Target Scene
 todo
