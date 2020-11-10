@@ -426,7 +426,7 @@ The goal is precise matching of the element or condition when it's there, and no
 
     ![Match Result](images/match_result.png)
 
-> As mentioned before, [working on a prerecorded video](#consider-pre-recording-video-footage-for-image-captures) can a helpful strategy for good image captures. It can, also, be a great strategy for strategically tweaking and verifying your match parameters, since playback speed can be controlled and various conditions of interest can be jumped to, in the video.
+> As mentioned before, [working on a prerecorded video](#consider-pre-recording-video-footage-for-image-captures) can a helpful strategy for good image captures. It can also be a great strategy for strategically tweaking and verifying your *match parameters*, since playback speed can be controlled or paused, and various points of interest in the video can be jumped to in order to examine, improve, and verify your match rules.
 
 ## Configure Target Scene
 Use the [target scene]
