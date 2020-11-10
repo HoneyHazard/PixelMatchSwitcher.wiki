@@ -370,7 +370,7 @@ Rather than introducing a new parameter into software, specific to *automask*, w
 As you already know, [mask mode](#mask-mode) describes how the [masked-out](#image-mask) areas of the image are indicated. Select the mode you prefer, and the masked out regions at the end of the [automask](#automask-capture) process will be filled the color or alpha values corresponding to your selection.
 
 ### Consider Pre-recorded Game Footage for Automask
-todo
+*Automask* works just fine for extracting masked match images from a live video source. For a more fine control, you could record and play back some footage of your video source. Good timing is beneficial to the automask process, and by having a prerecorded video you can, for example, control playback speed. A media source in OBS can even be paused and let you control individual frame advancement manually, if desired. Perfect your automask-generated match images strategically, frame by frame, until they are ready for epic live streaming...
 
 ## Tweak Match Parameters
 todo
