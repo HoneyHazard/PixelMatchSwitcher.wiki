@@ -378,7 +378,8 @@ After you have performed an [automask](#automask-capture) or [snapshot](#snapsho
 ![Tweak Parameters](images/capture_walkthrough_tweak_params.png)
 
 <details>
-<summary>Review **allowed pixel error**</summary>
+<summary>Review <b>allowed pixel error</b></summary>
+
 This is a percentage rating of how close an individual pixel value of a [match image](#match-image) has to be to a pixel of video - in order to be considered matched.
 - **0%** would mean pixel color value has to match exactly for the pixel to be considered "matched". Any difference in pixel value, no matter how small, will result in "no match".
 - **100%** would mean any difference is tolerated, which will be useful only in limited cases.
@@ -391,7 +392,8 @@ This is a percentage rating of how close an individual pixel value of a [match i
 </details>
 
 <details>
-<summary>Review **Match Threshold**</summary>
+<summary>Review <b>match threshold</b></summary>
+
 This is a percentage rating of how many of the compared [match image](#match-image) pixels (that are not part of the [match image mask](#match-image-mask)), have to match, so that the [match entry](#match-entry) is considered ["matched"](#match-entry-result).
 - **0%** would mean any comparison of pixels, no matter how few, will always make the entry "match", which will not be useful at all.
 - **100%** would mean every pixel comparison **has to match** for the entry to be "matched", which will be useful only in limited cases.
@@ -400,7 +402,8 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 </details>
 
 <details>
-<summary>The rest of the [parameters](#match-parameters) **do not**, usually, need to be changed from default values</summary
+<summary>The rest of the <a href="#match-parameters">parameters</a> <b>do not</b>, usually, need to be changed from their default values</summary>
+
 - After an [automask capture](#automask-capture) was used the [mask mode](#mask-mode) should not be changed , so it remains consistent with the mode you have selected when masking out dynamic areas. For [snapshot captures](#snapshot-capture) keep the *mask mode* set to "Alpha" so accidental masking-out of pixels based on color value does not occur.
 - [X and Y locations](#X-and-Y-location) are set automatically after completing an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture. These controls are available to allow greater flexibility to users, so images manually loaded from disk can be properly positioned. Typically, you do need to adjust the values after a [match image capture](#match-image-capture) from video.
 </details>
