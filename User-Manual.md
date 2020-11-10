@@ -408,6 +408,8 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 - [X and Y locations](#X-and-Y-location) are set automatically after completing an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture. These controls are available to allow greater flexibility to users, so images manually loaded from disk can be properly positioned. Typically, you do need to adjust the values after a [match image capture](#match-image-capture) from video.
 </details>
 
+The goal is precise matching of the element or condition when it's there, and no false positives at other times.
+
 ## Configure Target Scene
 todo
 
