@@ -420,11 +420,11 @@ The goal is precise matching of the element or condition when it's there, and no
 
 - Use the [video](#preview-area-video-mode) or [region](#preview-area-region-mode) modes of the [Preview Area](#Preview Area) to visualize the effect of changing the *allowed pixel error* values.
 
-![Preview Region](images/preview_area_region.png)
+    ![Preview Region](images/preview_area_region.png)
 
 - Use the [Match Result Display](#Match-Entry-Result) to observe and improve the status and details of matching:
 
-![Match Result](images/match_result.png)
+    ![Match Result](images/match_result.png)
 
 > As mentioned before, [working on a prerecorded video](#consider-pre-recorded-video-footage-for-automask) can a helpful strategy for good image captures. It can, also, be a great strategy for strategically tweaking and verifying your match parameters, since playback speed can be controlled and various conditions of interest can be jumped to, in the video.
 
