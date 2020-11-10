@@ -418,13 +418,15 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 
 The goal is precise matching of the element or condition when it's there, and no false positives at other times.
 
-    - Use the [video](#preview-area-video-mode) or [region](#preview-area-region-mode) modes of the [Preview Area](#Preview Area) to visualize the effect of changing
+- Use the [video](#preview-area-video-mode) or [region](#preview-area-region-mode) modes of the [Preview Area](#Preview Area) to visualize the effect of changing the *allowed pixel error* values.
 
-    - Use the [Match Result Display](#Match-Entry-Result) to verify the status and details of matching:
+![Preview Region](images/preview_area_region.png)
 
-    ![Match Result](images/match_result.png)
+- Use the [Match Result Display](#Match-Entry-Result) to verify the status and details of matching:
 
-> As mentioned before, [working on a recorded video](#consider-pre-recorded-video-footage-for-automask) can a helpful strategy for good image captures. It can, also, be a great strategy for tweaking your match parameters.
+![Match Result](images/match_result.png)
+
+> As mentioned before, [working on a recorded video](#consider-pre-recorded-video-footage-for-automask) can a helpful strategy for good image captures. It can, also, be a great strategy for strategically tweaking your match parameters.
 
 ## Configure Target Scene
 Use the [target scene]
