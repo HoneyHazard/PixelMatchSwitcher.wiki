@@ -369,8 +369,16 @@ Rather than introducing a new parameter into software, specific to *automask*, w
 ### Mask Mode Selection When Doing Automask Capture
 As you already know, [mask mode](#mask-mode) describes how the [masked-out](#image-mask) areas of the image are indicated. Select the mode you prefer, and the masked out regions at the end of the [automask](#automask-capture) process will be filled the color or alpha values corresponding to your selection.
 
-### Consider Pre-recorded Video Footage for Automask
-*Automask* works just fine for extracting masked match images from a live video source. For a more fine control, you could *record and play back* some footage of your video source. Good timing is beneficial to the automask process, and by having a prerecorded video you can, for example, control playback speed. A media source in OBS can even be paused and let you control individual frame advancement manually, if desired. You can generate your automask-generated match images strategically, frame by frame, until they are perfect and ready for live streaming.
+## Consider Pre-recording Video Footage for Image Captures
+[Automask](#automask-capture) (and [snapshot](#snapshot-capture)) capture works just fine for extracting masked match images from a live video source. Considerable effort has been put into making *automask* a quick, user-friendly, and self-sufficient process that will handle many use cases.
+
+Advanced users, who desire more precise control, can use a preplanned strategy of first *recording* and then *playing back* some footage of your video source for "offline" image captures:
+
+1. One benefit is that, while recording, you are freed up to naturally interact with your game or video source. You can, uninterruptedly, activate every condition that you want your matching rules to handle and have it all recorded.
+2. After recording, import the video as a media source. Good timing is beneficial to the automask process, and by having a prerecorded video you can, for example, control playback speed. A media source in OBS can even be paused and let you control individual frame advancement manually, if desired. You can produce automask-generated match images strategically, frame by frame, until they look great.
+3. Finally, replace the recorded source with a live video source and you are ready for streaming with very refined match images.
+
+> Be careful to use the same scale and positioning across live and recorded video, and minimize reduction of quality in the recorded video, as much as possible.
 
 ## Tweak Match Parameters
 After you have performed an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture, you can tweak the *allowed pixel error* and *match threshold* using the [Match Parameters Controls](#Match-Parameters-Controls):
@@ -408,11 +416,15 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 - [X and Y locations](#X-and-Y-location) are set automatically after completing an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture. These controls are available to allow greater flexibility to users, so images manually loaded from disk can be properly positioned. Typically, you do need to adjust the values after a [match image capture](#match-image-capture) from video.
 </details>
 
-The goal is precise matching of the element or condition when it's there, and no false positives at other times. Use the [Match Result Display](#Match-Entry-Result) to verify the status and details of matching:
+The goal is precise matching of the element or condition when it's there, and no false positives at other times.
 
-![Match Result](images/match_result.png)
+    - Use the [video](#preview-area-video-mode) or [region](#preview-area-region-mode) modes of the [Preview Area](#Preview Area) to visualize the effect of changing
 
-As mentioned before, [working on a recorded video](#consider-pre-recorded-video-footage-for-automask) can a helpful strategy for good image captures. It can, also, be a great strategy for tweaking your match parameters for optimal matching.
+    - Use the [Match Result Display](#Match-Entry-Result) to verify the status and details of matching:
+
+    ![Match Result](images/match_result.png)
+
+> As mentioned before, [working on a recorded video](#consider-pre-recorded-video-footage-for-automask) can a helpful strategy for good image captures. It can, also, be a great strategy for tweaking your match parameters.
 
 ## Configure Target Scene
 Use the [target scene]
