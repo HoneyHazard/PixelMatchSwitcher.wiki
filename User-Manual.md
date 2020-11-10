@@ -418,7 +418,7 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 
 The goal is precise matching of the element or condition when it's there, and no false positives at other times.
 
-- Use the [video](#preview-area-video-mode) or [region](#preview-area-region-mode) modes of the [Preview Area](#Preview Area) to visualize the effect of changing the *allowed pixel error* values.
+- Use the [video](#preview-area-video-mode) or [region](#preview-area-region-mode) modes of the [Preview Area](#Preview-Area) to visualize the effect of changing the *allowed pixel error* values.
 
     ![Preview Region](images/preview_area_region.png)
 
