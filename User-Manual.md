@@ -373,7 +373,7 @@ As you already know, [mask mode](#mask-mode) describes how the [masked-out](#ima
 *Automask* works just fine for extracting masked match images from a live video source. For a more fine control, you could *record and play back* some footage of your video source. Good timing is beneficial to the automask process, and by having a prerecorded video you can, for example, control playback speed. A media source in OBS can even be paused and let you control individual frame advancement manually, if desired. You can generate your automask-generated match images strategically, frame by frame, until they are perfect and ready for live streaming.
 
 ## Tweak Match Parameters
-After you have performed an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture, you can tweak the [allowed pixel error](#allowed-pixel-error) and [match threshold](#match-threshold) using the [Match Parameters Controls](#Match-Parameters-Controls):
+After you have performed an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture, you can tweak the *allowed pixel error* and *match threshold* using the [Match Parameters Controls](#Match-Parameters-Controls):
 
 ![Tweak Parameters](images/capture_walkthrough_tweak_params.png)
 
