@@ -404,14 +404,18 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 <details>
 <summary>The rest of the <a href="#match-parameters">parameters</a> <b>do not</b>, usually, need to be changed from their default values</summary>
 
-- After an [automask capture](#automask-capture) was used the [mask mode](#mask-mode) should not be changed , so it remains consistent with the mode you have selected when masking out dynamic areas. For [snapshot captures](#snapshot-capture) keep the *mask mode* set to "Alpha" so accidental masking-out of pixels based on color value does not occur.
+- After an [automask capture](#automask-capture) was used the [mask mode](#mask-mode) should **not** be changed, so it remains consistent with the mode you have selected when masking out dynamic areas. For [snapshot captures](#snapshot-capture) keep the *mask mode* set to the default value of "Alpha", so accidental masking-out of pixels based on color value can be prevented.
 - [X and Y locations](#X-and-Y-location) are set automatically after completing an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture. These controls are available to allow greater flexibility to users, so images manually loaded from disk can be properly positioned. Typically, you do need to adjust the values after a [match image capture](#match-image-capture) from video.
 </details>
 
-The goal is precise matching of the element or condition when it's there, and no false positives at other times.
+The goal is precise matching of the element or condition when it's there, and no false positives at other times. Use the [Match Result Display](#Match-Entry-Result) to verify the status and details of matching:
+
+![Match Result](images/match_result.png)
+
+As mentioned before, [working on a recorded video](#consider-pre-recorded-video-footage-for-automask) can a helpful strategy for good image captures. It can, also, be a great strategy for tweaking your match parameters for optimal matching.
 
 ## Configure Target Scene
-todo
+Use the [target scene]
 
 ## Configure No-Match Scene
 todo
