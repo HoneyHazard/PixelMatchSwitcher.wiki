@@ -380,7 +380,7 @@ Advanced users, who desire more precise control, can use a preplanned strategy o
 
 > Be careful to use the same scale and positioning across live and recorded video, and minimize reduction of quality in the recorded video, as much as possible.
 
-## Tweak Match Parameters
+## Tweak and Verify Match Parameters
 After you have performed an [automask](#automask-capture) or [snapshot](#snapshot-capture) capture, you can tweak the *allowed pixel error* and *match threshold* using the [Match Parameters Controls](#Match-Parameters-Controls):
 
 ![Tweak Parameters](images/capture_walkthrough_tweak_params.png)
@@ -422,11 +422,11 @@ The goal is precise matching of the element or condition when it's there, and no
 
 ![Preview Region](images/preview_area_region.png)
 
-- Use the [Match Result Display](#Match-Entry-Result) to verify the status and details of matching:
+- Use the [Match Result Display](#Match-Entry-Result) to observe and improve the status and details of matching:
 
 ![Match Result](images/match_result.png)
 
-> As mentioned before, [working on a recorded video](#consider-pre-recorded-video-footage-for-automask) can a helpful strategy for good image captures. It can, also, be a great strategy for strategically tweaking your match parameters.
+> As mentioned before, [working on a prerecorded video](#consider-pre-recorded-video-footage-for-automask) can a helpful strategy for good image captures. It can, also, be a great strategy for strategically tweaking and verifying your match parameters, since playback speed can be controlled and various conditions of interest can be jumped to, in the video.
 
 ## Configure Target Scene
 Use the [target scene]
