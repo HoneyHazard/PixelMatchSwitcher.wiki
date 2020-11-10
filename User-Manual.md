@@ -356,8 +356,18 @@ To perform an *automask* capture:
 
     ![Automask Complete](images/capture_walkthrough_automask_complete.png)
 
-### Match Parameters Play Role in Automask
-todo
+### Allowed Pixel Error Role During Automask Capture
+Some of the [match paramaters](#match-parameters) play role in in the [automask](#automask-image-capture).
+
+We have previously defined [allowed pixel error](#allowed-pixel-error) in the context of comparing [match image](#match-image) pixels with the pixels of a video region. In *automask capture* we also compare remaining [unmasked](#image-mask) pixels with the region of the video, at every frame. (Every pixel that fails the test is *masked out* from then on).
+
+Rather than introducing a new parameter into software, specific to *automask*, we will reuse [allowed pixel error](#allowed-pixel-error) as the unified parameter to describe the level of scrutiny when comparing pixels. Before [initiating](#Automask-Capture) the *automask capture*, set the value to represent how aggressively the pixels will be masked out.
+- *0%* would mean pixels would have to match exactly, frame to frame, to stick around and not become part of the mask-out area.
+- *100* would mean all pixels will stick around, which will make *automask* process effectively useless
+- Similar to regular comparison of [match-image](#match-image) pixels against the video, values of **5-20%** can be a good place to start
+
+### Mask Mode Selection When Doing Automask Capture
+As you already know, [mask mode](#mask-mode) describes how the [masked-out](#image-mask) areas of the image are indicated. Select the mode you prefer, and the masked out regions at the end of the [automask](#automask-capture) process will be filled the color or alpha values corresponding to your selection.
 
 ### Consider Pre-recorded Game Footage for Automask
 todo
