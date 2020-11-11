@@ -428,7 +428,7 @@ The goal is precise matching of the element or condition when it's there, and no
 
 > As mentioned before, [working on a prerecorded video](#consider-pre-recording-video-footage-for-image-captures) can a helpful strategy for fi image captures. It can also be a good option for strategically tweaking and verifying your *match parameters*, since playback speed can be controlled or paused, and various points of interest in the video can be jumped to in order to examine, improve, and verify your match rules.
 
-## Configure Target Scene
+## Configure the Target Scene
 Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scene) we created earlier to be the [target scene](#target-scene) that is made and kept current whenever out entry is [matched](#match-result).
 
 1. In the [Match List Table](#Entries-List) click the entry's cell under the *Target Scene Column*:
@@ -443,13 +443,30 @@ Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scen
 
     ![Target Scene Selected](images/capture_walkthrough_target_scene_selected.png)
 
+4. If desired, choose an alternative *transition* for the [target scene](#target-scene). This transition occurs when the entry's [match result](#match-result) goes from *no match* to *match*, and the entry's *target scene* becomes the *current scene* in OBS.
+
+    Keep in mind that *Cut* (default transition) is, oftentimes, *the best transition* to a concealment scene because it is instant, and instant works best for hiding sensitive content. If artistic direction is more important, you can select *Fade* or any other transition you may have available in OBS:
+
+    1. In the [Match List Table](#Entries-List) click the entry's cell under the *Transition Column*:
+
+    ![Click Transition](images/capture_walkthrough_click_transition.png)
+
+    2. Select the desired transition from the dropdown:
+
+    ![Select Transition](images/capture_walkthrough_select_transition.png)
+
+    3. The *Match List Table* will be updated to show the selected transition:
+
+    ![Transition Selected](images/capture_walkthrough_transition_selected.png)
+
+## Configure the No-Match Scene
+When a sensitive in-game element isn't shown there is probably no point in showing our [concealment scene](#Add-and-Configure-a-Concealment-Scene). The [no-match scene](#no-match-scene) option exists just for that.
+
+
 ## Configure Linger Delay
-todo
+[Linger delay](#linger-delay) can help prevent fades and other transient effects in games from making
 
 ## Add More Match Entries
-
-## Configure No-Match Scene
-todo
 
 ## Save and Use the Preset
 todo
