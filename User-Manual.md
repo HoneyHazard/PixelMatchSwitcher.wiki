@@ -497,7 +497,11 @@ When a sensitive in-game element isn't shown there is probably no point in showi
     </details>
 
 ## Configure Linger Delay
-[Linger delay](#linger-delay) can help prevent fades and other transient effects in games from making
+[Linger delay](#linger-delay) can help prevent fades and other transient effects in games from revealing a sensitive element covered by the [concealment scene](#add-and-configure-a-concealment-scene). If specified, the delay will cause the entry's [target scene](#target-scene) to stick around for some time after it no longer [matches](#match-result).
+
+You edit the *linger delay* value, in milliseconds, using the entry's cell under the *Linger Delay* column. Either click the cell to manually enter a value using a keyboard, or use the *up/down* buttons on the right to nudge the value incrementally:
+
+![Linger Delay Cell](images/capture_walkthrough_linger_delay.png)
 
 ## Add More Match Entries
 
