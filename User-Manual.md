@@ -224,19 +224,19 @@ My resulting concealment scene looks like this:
 ## Add a New Match Entry to an Empty Match List
 1. Open the plugin's [dialog](#UI-Elements-Overview)
 
-![Enter Plugin](images/enter_plugin.png)
+    ![Enter Plugin](images/enter_plugin.png)
 
 2. Click the *Add* ("Plus") button of the [List Actions](#List-Actions):
 
-![Add Entry](images/capture_walkthrough_add_entry.png)
+    ![Add Entry](images/capture_walkthrough_add_entry.png)
 
 3. Double click the new entry's  cell in the *Label* column to begin editing the label:
 
-![Relabel](images/capture_walkthrough_relabel.png)
+    ![Relabel](images/capture_walkthrough_relabel.png)
 
 4. Assign a descriptive name. Mine will be called "Map":
 
-![New Entry Added](images/capture_walkthrough_new_entry_added.png)
+    ![New Entry Added](images/capture_walkthrough_new_entry_added.png)
 
 ## Initiate Image Capture
 With the newly added match entry ("Map") selected, press the *Capture* button (one of the [Image Configuration Buttons](#Image-Configuration-Buttons)).
@@ -426,15 +426,29 @@ The goal is precise matching of the element or condition when it's there, and no
 
     ![Match Result](images/match_result.png)
 
-> As mentioned before, [working on a prerecorded video](#consider-pre-recording-video-footage-for-image-captures) can a helpful strategy for good image captures. It can also be a good option for strategically tweaking and verifying your *match parameters*, since playback speed can be controlled or paused, and various points of interest in the video can be jumped to in order to examine, improve, and verify your match rules.
+> As mentioned before, [working on a prerecorded video](#consider-pre-recording-video-footage-for-image-captures) can a helpful strategy for fi image captures. It can also be a good option for strategically tweaking and verifying your *match parameters*, since playback speed can be controlled or paused, and various points of interest in the video can be jumped to in order to examine, improve, and verify your match rules.
 
 ## Configure Target Scene
-Use the [target scene]
+Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scene) we created earlier to be the [target scene](#target-scene) that is made and kept current whenever out entry is [matched](#match-result).
 
-## Configure No-Match Scene
-todo
+1. In the [Match List Table](#Entries-List) click the entry's cell under the *Target Scene Column*:
+
+    ![Click Target Scene](images/capture_walkthrough_click_target_scene.png)
+
+2. Select our previously created *concealment scene* from the dropdown:
+
+    ![Select Target Scene](images/capture_walkthrough_select_target_scene.png)
+
+3. The *Match List Table* will be updated to show the selected target scene:
+
+    ![Target Scene Selected](images/capture_walkthrough_target_scene_selected.png)
 
 ## Configure Linger Delay
+todo
+
+## Add More Match Entries
+
+## Configure No-Match Scene
 todo
 
 ## Save and Use the Preset
