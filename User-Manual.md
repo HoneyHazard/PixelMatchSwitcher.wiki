@@ -57,7 +57,7 @@
   * [Preview Mode Selector](#preview-mode-selector)
   * [Preview Area](#preview-area)
     + [Selection Mode](#preview-area--selection-mode)
-    + Video Mode](#preview-area--video-mode)
+    + [Video Mode](#preview-area--video-mode)
     + [Region Mode](#preview-area--region-mode)
     + [Match Image Mode](#preview-area--match-image-mode)
 
