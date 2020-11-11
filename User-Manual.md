@@ -462,6 +462,17 @@ Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scen
 ## Configure the No-Match Scene
 When a sensitive in-game element isn't shown there is probably no point in showing our [concealment scene](#Add-and-Configure-a-Concealment-Scene). The [no-match scene](#no-match-scene) option exists just for that.
 
+1. In the [No-match UI Area](#No-match-Selector) click on the *No-match Scene* dropdown:
+
+    ![Click No-match Scene](images/capture_walkthrough_click_no_match_scene.png)
+
+2. Select the desired scene scene from the dropdown:
+
+    ![Select No-match Scene](images/capture_walkthrough_select_no_match_scene.png)
+
+3. The *No-match UI Area* will be updated to show the selected *no-match scene*:
+
+    ![No-match Scene Selected](images/capture_walkthrough_no_match_scene_selected.png)
 
 ## Configure Linger Delay
 [Linger delay](#linger-delay) can help prevent fades and other transient effects in games from making
