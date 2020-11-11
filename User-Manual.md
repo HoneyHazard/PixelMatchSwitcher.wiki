@@ -470,6 +470,8 @@ When a sensitive in-game element isn't shown there is probably no point in showi
 
     ![Select No-match Scene](images/capture_walkthrough_select_no_match_scene.png)
 
+    In the example I'm selecting the scene consisting only of the unaltered video source from the game. 
+
 3. The *No-match UI Area* will be updated to show the selected *no-match scene*:
 
     ![No-match Scene Selected](images/capture_walkthrough_no_match_scene_selected.png)
