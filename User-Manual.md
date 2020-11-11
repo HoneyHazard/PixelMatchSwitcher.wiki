@@ -221,7 +221,7 @@ My resulting concealment scene looks like this:
 
 ![Concealment Scene](images/capture_walkthrough_concealment_scene.png)
 
-## Add a New Match Entry to an Empty Match List
+## Add a New Match Entry to the Match List
 1. Open the plugin's [dialog](#UI-Elements-Overview)
 
     ![Enter Plugin](images/enter_plugin.png)
@@ -497,13 +497,29 @@ When a sensitive in-game element isn't shown there is probably no point in showi
     </details>
 
 ## Configure Linger Delay
-[Linger delay](#linger-delay) can help prevent fades and other transient effects in games from revealing a sensitive element covered by the [concealment scene](#add-and-configure-a-concealment-scene). If specified, the delay will cause the entry's [target scene](#target-scene) to stick around for some time after it no longer [matches](#match-result).
+[Linger delay](#linger-delay) can help prevent fades and other transient effects in games from revealing a sensitive element covered by the [concealment scene](#add-and-configure-a-concealment-scene). If specified, the delay will cause the match entry's [target scene](#target-scene) to stick around for some time after the entry no longer [matches](#match-result).
 
 You edit the *linger delay* value, in milliseconds, using the entry's cell under the *Linger Delay* column. Either click the cell to manually enter a value using a keyboard, or use the *up/down* buttons on the right to nudge the value incrementally:
 
 ![Linger Delay Cell](images/capture_walkthrough_linger_delay.png)
 
 ## Add More Match Entries
+You are likely to have more than one sensitive element in-game that you want to cover. Repeat these previously described steps for every unique element you want to handle:
+
+1. [Add and configure a concealment scene](#add-and-configure-a-concealment-scene)
+2. [Add a new match entry to the match list](#Add-a-New-Match-Entry-to-the-Match-List)
+3. [Initiate image capture](#initiate-image-capture)
+4. [Select a match region in video](#select-a-match-region-in-video)
+5. Perform the [automask capture](#automask-capture) or [snapshot capture](#automask-capture)
+6. [Tweak and verify match parameters](#tweak-and-verify-match-parameters)
+7. [Configure the target scene](#configure-the-target-scene)
+8. [Configure the linger delay](#configure-linger-delay)
+
+![Multiple Match Entries](images/capture_walkthrough_multiple_entries.png)
+
+As a reminder, the [Match List Table](#Match-List-Table) shows the [match list](#match-list) entries with the higher priority entries shown on top. This means you should put your most important entries (covering most sensitive content) on top, and the least important entries on the bottom. Use the *Up/Down* buttons of the [List Actions Area](#List-Actions) to move the currently selected entry, so the list can be arranged in appropriate order:
+
+![Move Entry Up/Down](images/capture_walkthrough_move_entry.png)
 
 ## Save and Use the Preset
 todo
