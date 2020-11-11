@@ -4,7 +4,7 @@
     + [Recommendation for Use with Multiple Effects](#recommendation-for-use-with-multiple-effects)
     + [Recommendation for Video Source Reuse](#recommendation-for-video-source-reuse)
 - [UI Elements Overview](#ui-elements-overview)
-- [Basic concepts](#basic-concepts)
+- [Basic Concepts](#basic-concepts)
     + [Match Entry](#match-entry)
     + [Match Image](#match-image)
     + [Match Image Mask](#match-image-mask)
@@ -132,7 +132,7 @@ You should now be good to go to start playing with the plugin. If you want to sk
 | <img alt="7" src="images/seven.png" width="16"/> **Help Area** | Show information about the plugin, activate debugging tools and (eventually) show user help |
 | <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | Can show [match image](#match-image) or state of the matching in the video, and allows selection of a region for [capturing a match image](#Match-Image-Capture) |
 
-# Basic concepts
+# Basic Concepts
 
 ### Match Entry
 Describes how individual elements in video are being identified and reacted to. Each match entry consists of a [match image](#match-image) and [match parameters](#match-parameters). Each match entry, when enabled, will produce a [match result](#match-result).
