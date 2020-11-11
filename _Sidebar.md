@@ -1,5 +1,4 @@
 # User Manual
-https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual# Table of Contents
 - [Getting Started](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#getting-started)
 - [Pixel Match Filter](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#pixel-match-filter)
     + [Recommendation for Use with Multiple Effects](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#recommendation-for-use-with-multiple-effects)
