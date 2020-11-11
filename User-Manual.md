@@ -522,7 +522,7 @@ As a reminder, the [Match List Table](#Match-List-Table) shows the [match list](
 ![Move Entry Up/Down](images/capture_walkthrough_move_entry.png)
 
 ## Save the Preset for Reuse
-We've finished crafting our match rules, and we should now save them as a [preset](#preset), so we don't lose our work and we can switch back and forth between presets, freely.
+We've finished crafting our matching and switching rules, and we should now save them as a [preset](#preset), so we don't lose our work and we can switch back and forth between presets, freely.
 
 1. Click the *Save* icon of the [Presets Controls](#Presets-Controls):
 
