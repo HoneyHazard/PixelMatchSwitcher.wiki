@@ -528,11 +528,9 @@ We've finished crafting our matching and switching rules, and we should now save
 
     ![Click Save Preset](images/capture_walkthrough_click_save_preset.png)
 
-2. Enter a descriptive name for the preset:
+2. Enter a descriptive name for the preset and press *OK*:
 
     ![Name Preset](images/capture_walkthrough_name_preset.png)
-
-3. Click *OK*
 
 You are done! You have a persistent match rule preset.
 
@@ -541,7 +539,7 @@ You can pull up a previously saved preset from the dropdown in the *Preset Contr
 
 ![Select Preset](images/capture_walkthrough_select_preset.png)
 
-Check the [Presets Controls](#Presets-Controls) for other operations you can do on preset. (*Save As*, *Remove*, etc.)
+Check the [Presets Controls](#Presets-Controls) section for other operations you can do on preset. (*Save As*, *Remove*, etc.)
 
 # UI Details
 This section describes UI elements in greater detail.
