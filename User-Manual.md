@@ -468,7 +468,7 @@ When a sensitive in-game element isn't shown there is probably no point in showi
 
 2. Select the desired scene from the dropdown:
 
-    - In the example I'm selecting the scene consisting only of the unaltered video source from the game.
+    - In the example I'm selecting the scene that contains only the unaltered video source from the game.
 
     ![Select No-match Scene](images/capture_walkthrough_select_no_match_scene.png)
 
@@ -480,15 +480,15 @@ When a sensitive in-game element isn't shown there is probably no point in showi
 
     1. In the [No-match UI Area](#No-match-Selector) click on the *No-match Transition* dropdown:
 
-    ![Click No-match Transition](images/capture_walkthrough_click_no_match_transition.png)
+        ![Click No-match Transition](images/capture_walkthrough_click_no_match_transition.png)
 
     2. Select the desired transition from the dropdown:
 
-    ![Select No-match Transition](images/capture_walkthrough_select_no_match_transition.png)
+        ![Select No-match Transition](images/capture_walkthrough_select_no_match_transition.png)
 
     3. The *No-match UI Area* will be updated to show the selected *no-match transition*:
 
-    ![No-match Transition Selected](images/capture_walkthrough_no_match_transition_selected.png)
+        ![No-match Transition Selected](images/capture_walkthrough_no_match_transition_selected.png)
 
 ## Configure Linger Delay
 [Linger delay](#linger-delay) can help prevent fades and other transient effects in games from making
