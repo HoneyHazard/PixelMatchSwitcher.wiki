@@ -275,7 +275,7 @@ To perform a *snapshot capture*:
 
     ![Snapshot Preview](images/capture_walkthrough_snapshot_preview.png)
 
-    - Press *Accept* if the image is satisfactory and you want to go forward in the process
+    - Press *Save* if the image is satisfactory and you want to go forward in the process
     - Press *Cancel* if you want to **go back** and [select a different region](#Select-a-Match-Region-in-View) in video, or if you want the game to show a presentation of graphics element to be matched.
 
 4. After accepting preview the *Save File Dialog* will be shown:
@@ -342,7 +342,7 @@ To perform an *automask* capture:
 
     ![Automask Preview](images/capture_walkthrough_automask_preview.png)
 
-    - Press *Accept* if the image and mask are satisfactory and you want to go forward in the process
+    - Press *Save* if the image and mask are satisfactory and you want to go forward in the process
     - Press *Cancel* if you want to **go back** and [select a different region](#Select-a-Match-Region-in-View) in video, or to restart the automatic detection of the dynamic areas when the element to be captured is better presented.
 
 8. After accepting preview the *Save File Dialog* will be shown:
@@ -460,21 +460,35 @@ Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scen
         ![Transition Selected](images/capture_walkthrough_transition_selected.png)
 
 ## Configure the No-Match Scene
-When a sensitive in-game element isn't shown there is probably no point in showing our [concealment scene](#Add-and-Configure-a-Concealment-Scene). The [no-match scene](#no-match-scene) option exists just for that.
+When a sensitive in-game element isn't shown there is probably no point in showing our [concealment scene](#Add-and-Configure-a-Concealment-Scene). The [no-match scene](#no-match-target) option exists just for that.
 
 1. In the [No-match UI Area](#No-match-Selector) click on the *No-match Scene* dropdown:
 
     ![Click No-match Scene](images/capture_walkthrough_click_no_match_scene.png)
 
-2. Select the desired scene scene from the dropdown:
+2. Select the desired scene from the dropdown:
+
+    - In the example I'm selecting the scene consisting only of the unaltered video source from the game.
 
     ![Select No-match Scene](images/capture_walkthrough_select_no_match_scene.png)
-
-    In the example I'm selecting the scene consisting only of the unaltered video source from the game. 
 
 3. The *No-match UI Area* will be updated to show the selected *no-match scene*:
 
     ![No-match Scene Selected](images/capture_walkthrough_no_match_scene_selected.png)
+
+4.  If desired, choose an alternative *transition* for the [no-match scene](#no-match-target). This transition occurs when you go from *any* one of the [match entries](#match-entry) matching to *none* of the entries in the [match list](#match-list) matching, and the *no-match scene* is being made current.
+
+    1. In the [No-match UI Area](#No-match-Selector) click on the *No-match Transition* dropdown:
+
+    ![Click No-match Transition](images/capture_walkthrough_click_no_match_transition.png)
+
+    2. Select the desired transition from the dropdown:
+
+    ![Select No-match Transition](images/capture_walkthrough_select_no_match_transition.png)
+
+    3. The *No-match UI Area* will be updated to show the selected *no-match transition*:
+
+    ![No-match Transition Selected](images/capture_walkthrough_no_match_transition_selected.png)
 
 ## Configure Linger Delay
 [Linger delay](#linger-delay) can help prevent fades and other transient effects in games from making
