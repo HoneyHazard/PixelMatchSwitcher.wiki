@@ -93,7 +93,7 @@ In the *Filters* dialog that shows, click on the *Plus* icon in the *Effect Filt
 
 ![Add Pixel Match Filter](images/add_pixel_match_filter.png)
 
-The newly added filter should not be in the list of *Effect Filters*:
+The newly added filter should now be in the list of *Effect Filters*:
 
 ![Pixel Match Filter Added](images/pixel_match_filter_added.png)
 
