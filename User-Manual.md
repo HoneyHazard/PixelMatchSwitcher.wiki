@@ -449,15 +449,15 @@ Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scen
 
     1. In the [Match List Table](#Entries-List) click the entry's cell under the *Transition Column*:
 
-    ![Click Transition](images/capture_walkthrough_click_transition.png)
+        ![Click Transition](images/capture_walkthrough_click_transition.png)
 
     2. Select the desired transition from the dropdown:
 
-    ![Select Transition](images/capture_walkthrough_select_transition.png)
+        ![Select Transition](images/capture_walkthrough_select_transition.png)
 
     3. The *Match List Table* will be updated to show the selected transition:
 
-    ![Transition Selected](images/capture_walkthrough_transition_selected.png)
+        ![Transition Selected](images/capture_walkthrough_transition_selected.png)
 
 ## Configure the No-Match Scene
 When a sensitive in-game element isn't shown there is probably no point in showing our [concealment scene](#Add-and-Configure-a-Concealment-Scene). The [no-match scene](#no-match-scene) option exists just for that.
