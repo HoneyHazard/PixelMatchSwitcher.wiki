@@ -481,6 +481,8 @@ When a sensitive in-game element isn't shown there is probably no point in showi
 
 4.  If desired, choose an alternative *transition* for the [no-match scene](#no-match-target). This transition occurs when you go from *any* one of the [match entries](#match-entry) matching to *none* of the entries in the [match list](#match-list) matching, and the *no-match scene* is being made current.
 
+    <details><summary>Show Instructions</summary>
+
     1. In the [No-match UI Area](#No-match-Selector) click on the *No-match Transition* dropdown:
 
         ![Click No-match Transition](images/capture_walkthrough_click_no_match_transition.png)
@@ -492,6 +494,7 @@ When a sensitive in-game element isn't shown there is probably no point in showi
     3. The *No-match UI Area* will be updated to show the selected *no-match transition*:
 
         ![No-match Transition Selected](images/capture_walkthrough_no_match_transition_selected.png)
+    </details>
 
 ## Configure Linger Delay
 [Linger delay](#linger-delay) can help prevent fades and other transient effects in games from making
