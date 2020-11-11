@@ -447,6 +447,8 @@ Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scen
 
     Keep in mind that *Cut* (default transition) is, oftentimes, *the best transition* to a concealment scene because it is instant, and instant works best for hiding sensitive content. If artistic direction is more important, you can select *Fade* or any other transition you may have available in OBS:
 
+    <details><summary>Show Instructions</summary>
+
     1. In the [Match List Table](#Entries-List) click the entry's cell under the *Transition Column*:
 
         ![Click Transition](images/capture_walkthrough_click_transition.png)
@@ -458,6 +460,7 @@ Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scen
     3. The *Match List Table* will be updated to show the selected transition:
 
         ![Transition Selected](images/capture_walkthrough_transition_selected.png)
+    </details>
 
 ## Configure the No-Match Scene
 When a sensitive in-game element isn't shown there is probably no point in showing our [concealment scene](#Add-and-Configure-a-Concealment-Scene). The [no-match scene](#no-match-target) option exists just for that.
