@@ -524,24 +524,24 @@ As a reminder, the [Match List Table](#Match-List-Table) shows the [match list](
 ## Save the Preset for Reuse
 We've finished crafting our match rules, and we should now save them as a [preset](#preset), so we don't lose our work and we can switch back and forth between presets, freely.
 
-1. Click the *Save* icon of the [Preset Controls](#Preset-Controls):
+1. Click the *Save* icon of the [Presets Controls](#Presets-Controls):
 
     ![Click Save Preset](images/capture_walkthrough_click_save_preset.png)
 
 2. Enter a descriptive name for the preset:
 
-    ![Name Preset](capture_walkthrough_name_preset.png)
+    ![Name Preset](images/capture_walkthrough_name_preset.png)
 
 3. Click *OK*
 
 You are done! You have a persistent match rule preset.
 
-## Open a Preset
+## Open a Saved Preset
 You can pull up a previously saved preset from the dropdown in the *Preset Controls*:
 
 ![Select Preset](images/capture_walkthrough_select_preset.png)
 
-Check the [Preset Controls](#Preset-Controls) for other operations you can do on preset. (*Save As*, *Remove*, etc.)
+Check the [Presets Controls](#Presets-Controls) for other operations you can do on preset. (*Save As*, *Remove*, etc.)
 
 # UI Details
 This section describes UI elements in greater detail.
