@@ -367,7 +367,7 @@ Rather than introducing a new parameter into software, specific to *automask*, w
 - Similar to regular comparison of [match-image](#match-image) pixels against the video, values of **5-20%** can be a good place to start
 
 ### Mask Mode Selection When Doing Automask Capture
-As you already know, [mask mode](#mask-mode) describes how the [masked-out](#image-mask) areas of the image are indicated. Select the mode you prefer, and the masked out regions at the end of the [automask](#automask-capture) process will be filled the color or alpha values corresponding to your selection.
+[Mask mode](#mask-mode) describes how the [masked-out](#image-mask) areas of the image are indicated. Select the mode you prefer, and the masked out regions at the end of the [automask](#automask-capture) process will be filled the color or alpha values corresponding to your selection.
 
 ## Consider Pre-recording Video Footage for Image Captures
 [Automask](#automask-capture) (and [snapshot](#snapshot-capture)) capture works just fine for extracting masked match images from a live video source. Considerable effort has been put into making *automask* a quick, user-friendly, and self-sufficient process that will handle many use cases.
@@ -608,11 +608,15 @@ Lets you configure an optional [fallback target](#No-match-Target).
 
 ## Match Entry Configuration
 
-This widget provides controls for configuring all of the [match parameters](#Match-Parameters) for the selected [match entry](#Match-Entry).
+This widget provides controls for configuring the [match image](#match-image) and all of the [match parameters](#Match-Parameters) for the selected [match entry](#Match-Entry).
 
 ![Match Configuration Widget](images/match_config.png)
 
 ### Image Operation Buttons
+
+This area provides controls for and displays status of the [match image](#match-image).
+
+![Image Operation Buttons](images/match_config_image_ops.png)
 
 | Item | Description |
 | - | - |
@@ -625,16 +629,20 @@ This widget provides controls for configuring all of the [match parameters](#Mat
 
 ### Match Parameters Controls
 
+This area provides controls for configuring the [match parameters](#match-parameters).
+
+![Match Parameters Controls](images/match_config_params.png)
+
 | Item | Description |
 | - | - |
-| <img alt="7" src="images/seven.png" width="16" /> **Mask Mode** | Select a [mask mode](#Mask-Mode) from a dropdown |
-| <img alt="8" src="images/eight.png" width="16" /> **Location X and Y**| Location in the video, in pixels, where the top left of the [match image](#Match-Image) will be placed for matching. Normally, does not need to be manually assigned when using the [Capture Controls](#Capture-Image-Controls).  |
-| <img alt="9" src="images/nine.png" width="16" /> **Allowed Pixel Error** | Set percentage for [allowed pixel error](#Allowed-Pixel-Error) |
-| <img alt="10" src="images/ten.png" width="16" /> **Match Threshold** | Set percentage for [match threshold](#Match-Threshold) |
+| <img alt="1" src="images/one.png" width="16" /> **Mask Mode** | Select a [mask mode](#Mask-Mode) from a dropdown |
+| <img alt="2" src="images/two.png" width="16" /> **Location X and Y**| Location in the video, in pixels, where the top left of the [match image](#Match-Image) will be placed for matching. Normally, does not need to be manually assigned when using the [Capture Controls](#Capture-Image-Controls).  |
+| <img alt="3" src="images/three.png" width="16" /> **Allowed Pixel Error** | Set percentage for [allowed pixel error](#Allowed-Pixel-Error) |
+| <img alt="4" src="images/four.png" width="16" /> **Match Threshold** | Set percentage for [match threshold](#Match-Threshold) |
 
 ## Capture Image Controls
 
-Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, the [Preview Area](#Preview-Area) goes into selection mode, and the **Capture Image Controls** are shown to perform the [Match Image Capture](#Match-Image-Capture).
+Once the **Capture** button of [Match Entry Configuration](#Match-Entry-Configurati) is pressed, the [Preview Area](#Preview-Area) goes into [Selection Mode](#Preview-Area-Selection), and the **Capture Image Controls** are shown to perform the [Match Image Capture](#Match-Image-Capture).
 
 ![Capture Image Controls](images/match_config_capture.png)
 
