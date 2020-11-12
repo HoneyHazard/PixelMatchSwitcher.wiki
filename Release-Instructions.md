@@ -38,4 +38,33 @@
     ```
     cd obs-studio-pixel-match-switcher
     git tag 0.xx.0-alpha
+    git push --tags
     ```
+
+6. Monitor build actions of the obs-studio-pixel-match-switcher:
+
+    https://github.com/PixelMatchSwitcher/obs-studio-pixel-match-switcher/actions?query=workflow%3A%22CI+Multiplatform+Build%22
+
+7. Download Win64 build and make an installer:
+ 
+   TODO
+
+8. Download, unpack, rename Ubuntu 18 build:
+
+   `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
+
+9. Download, unpack, rename OSX build:
+
+    `obs-studio-with-pixel-match-switcher-0.xx.0-macOS.dmg`
+
+10. Build on Debian 10:
+
+    TODO
+
+11. Release info on Github:
+
+    - tag: 0.xx.0-alpha
+    - name: 0.xx.0-alpha
+    - description: include 7-digit hash of the latest OBS commit used in compilation
+
+
