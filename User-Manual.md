@@ -1,3 +1,11 @@
+# Table of Contents
+- [Getting Started](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#getting-started)
+- [Pixel Match Filter](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#pixel-match-filter)
+- [UI Elements Overview](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#ui-elements-overview)
+- [Basic Concepts](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#basic-concepts)
+- [Image Capture Walkthrough](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#image-capture-walkthrough)
+- [UI Details](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#ui-details)
+
 # Getting Started
 [Pixel Match Switcher Dialog](#UI-Elements-Overview) is how you interact with the plugin. You can bring it up by going to the "Tools" menu of OBS and selecting *Pixel Match Switcher*:
 
@@ -70,6 +78,23 @@ You should now be good to go to start playing with the plugin. If you want to sk
 | <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | Can show [match image](#match-image) or state of the matching in the video, and allows selection of a region for [capturing a match image](#Match-Image-Capture) |
 
 # Basic Concepts
++ [Match Entry](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-entry)
++ [Match Image](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-image)
++ [Match Image Mask](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-image-mask)
++ [Match Parameters](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-parameters)
+  - [Mask Mode](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#mask-mode)
+  - [X and Y location](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#x-and-y-location)
+  - [Allowed Pixel Error](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#allowed-pixel-error)
+  - [Match Threshold](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-threshold)
++ [Match Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-image-capture)
+  - [Snapshot Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#snapshot-image-capture)
+  - [Automask Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#automask-image-capture)
++ [Match Result](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-result)
++ [Target Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#target-scene)
++ [Match List](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-list)
++ [No-match Target](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#no-match-target)
++ [Linger Delay](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#linger-delay)
++ [Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#preset)
 
 ### Match Entry
 Describes how individual elements in video are being identified and reacted to. Each match entry consists of a [match image](#match-image) and [match parameters](#match-parameters). Each match entry, when enabled, will produce a [match result](#match-result).
@@ -180,6 +205,26 @@ This unburdens you from rewriting your carefully constructed matching and switch
 [Preset Controls](#Preset-Controls) let you save, load, switch between presets, and more. Additional functionality is being [planned](https://github.com/HoneyHazard/PixelMatchSwitcher#planned-expansion-features) to expedite sharing and retrieval of presets.
 
 # Image Capture Walkthrough
+  * [Prerequisites](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#prerequisites)
+  * [Add and Configure a Concealment Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-and-configure-a-concealment-scene)
+  * [Add a New Match Entry to the Match List](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-a-new-match-entry-to-the-match-list)
+  * [Initiate Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#initiate-image-capture)
+  * [Select a Match Region in Video](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#select-a-match-region-in-video)
+  * [Snapshot Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#snapshot-capture)
+    + [Snapshot Capture Limitations](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#snapshot-capture-limitations)
+  * [Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#automask-capture)
+    + [Allowed Pixel Error Role During Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#allowed-pixel-error-role-during-automask-capture)
+    + [Mask Mode Selection When Doing Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#mask-mode-selection-when-doing-automask-capture)
+  * [Consider Pre-recording Video Footage for Image Captures](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#consider-pre-recording-video-footage-for-image-captures)
+  * [Tweak and Verify Match Parameters](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#tweak-and-verify-match-parameters)
+  * [Configure the Target Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#configure-the-target-scene)
+  * [Configure the No-Match Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#configure-the-no-match-scene)
+  * [Configure Linger Delay](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#configure-linger-delay)
+  * [Add More Match Entries](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-more-match-entries)
+  * [Save the Preset for Reuse](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#save-the-preset-for-reuse)
+  * [Open a Saved Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#open-a-saved-preset)
+
+# Summary
 Lets put it all together. In this tutorial we will:
 1. Begin with a scene containing video source that has a [Pixel Match Filter](#Pixel-Match-Filter) attached
 2. Add a new scene that will cover up a sensitive UI element in game
@@ -543,6 +588,25 @@ Check the [Presets Controls](#Presets-Controls) section for other operations you
 
 # UI Details
 This section describes UI elements in greater detail.
+
+  * [Presets Controls](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#presets-controls)
+  * [Match List Table](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-list-table)
+    + [List Actions](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#list-actions)
+    + [Entries List](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#entries-list)
+    + [No-Match Selector](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#no-match-selector)
+  * [Match Entry Configuration](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-entry-configuration)
+    + [Image Operation Buttons](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#image-operation-buttons)
+    + [Match Parameters Controls](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-parameters-controls)
+  * [Capture Image Controls](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#capture-image-controls)
+  * [Match Image Preview](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-image-preview)
+  * [Match Entry Result](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-entry-result)
+  * [Plugin Activity Toggles](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#plugin-activity-toggles)
+  * [Preview Mode Selector](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#preview-mode-selector)
+  * [Preview Area](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#preview-area)
+    + [Selection Mode](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#preview-area--selection-mode)
+    + [Video Mode](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#preview-area--video-mode)
+    + [Region Mode](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#preview-area--region-mode)
+    + [Match Image Mode](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#preview-area--match-image-mode)
 
 ## Presets Controls
 Use **Preset Controls** widget to save/load/manage persistent match rule [presets](#Presets).
