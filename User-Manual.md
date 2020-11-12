@@ -625,7 +625,7 @@ This area provides controls for and displays status of the [match image](#match-
 | <img alt="3" src="images/three.png" width="16" /> **Edit** | Not implemented; reserved for possibly activating a basic image editor in the future |
 | <img alt="4" src="images/four.png" width="16" /> **Open Folder** | For an existing match image show the file's folder so it can be opened in an external editor |
 | <img alt="5" src="images/five.png" width="16" /> **Refresh** | For an existing match image, allows reloading that image into plugin after it has changed on disk |
-| <img alt="6" src="images/six.png" width="16" /> **Image File Path** | Displays the file path for an existing match image. Will indicate error if the file is missing or have failed be open. |
+| <img alt="6" src="images/six.png" width="16" /> **Image File Path** | Displays the file path for an existing match image. Will indicate error if the file is missing or has failed be open. |
 
 ### Match Parameters Controls
 
