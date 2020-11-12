@@ -226,7 +226,7 @@ This unburdens you from rewriting your carefully constructed matching and switch
   * [Open a Saved Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#open-a-saved-preset)
 
 ## Summary
-Lets put it all together. In this tutorial we will:
+Lets put it all together. In this tutorial example we will:
 1. Begin with a scene containing video source that has a [Pixel Match Filter](#Pixel-Match-Filter) attached
 2. Add a new scene that will cover up a sensitive UI element in game
 3. Add a new [match entry](#match-entry) to an empty [match list](#match-list)
