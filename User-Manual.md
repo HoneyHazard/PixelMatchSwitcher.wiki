@@ -812,15 +812,13 @@ The **Match Image Mode** simply shows the [match image](#Match-Image). If the [m
 
 The **Match Image Mode** is only available when a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) and has an assigned and valid [match image](#Match-Image).
 
-# Advanced Masking
+# Advanced Topics for Later
+- Manual image import, edit and refresh
 
-## Manual Capture, Edit and Refresh
+# Attributions
+https://commons.wikimedia.org/wiki/File:Top_secret.png
 
-## Load from Existing Images
--------------------------
-
-# WIP
-
+# Table Template
 | Item | Description |
 | - | - |
 | <img alt="1" src="images/one.png" width="16" /> |  |
@@ -833,6 +831,3 @@ The **Match Image Mode** is only available when a [match entry](#Match-Entry) ha
 | <img alt="8" src="images/eight.png" width="16" /> |  |
 | <img alt="9" src="images/nine.png" width="16" /> |  |
 | <img alt="10" src="images/ten.png" width="16" /> |  |
-
-## attributions
-https://commons.wikimedia.org/wiki/File:Top_secret.png
