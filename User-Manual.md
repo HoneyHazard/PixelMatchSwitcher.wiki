@@ -205,6 +205,7 @@ This unburdens you from rewriting your carefully constructed matching and switch
 [Preset Controls](#Preset-Controls) let you save, load, switch between presets, and more. Additional functionality is being [planned](https://github.com/HoneyHazard/PixelMatchSwitcher#planned-expansion-features) to expedite sharing and retrieval of presets.
 
 # Image Capture Walkthrough
+  * [Summary](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#Summary)
   * [Prerequisites](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#prerequisites)
   * [Add and Configure a Concealment Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-and-configure-a-concealment-scene)
   * [Add a New Match Entry to the Match List](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-a-new-match-entry-to-the-match-list)
@@ -224,7 +225,7 @@ This unburdens you from rewriting your carefully constructed matching and switch
   * [Save the Preset for Reuse](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#save-the-preset-for-reuse)
   * [Open a Saved Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#open-a-saved-preset)
 
-# Summary
+## Summary
 Lets put it all together. In this tutorial we will:
 1. Begin with a scene containing video source that has a [Pixel Match Filter](#Pixel-Match-Filter) attached
 2. Add a new scene that will cover up a sensitive UI element in game
