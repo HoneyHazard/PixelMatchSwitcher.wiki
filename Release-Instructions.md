@@ -47,34 +47,51 @@
 
     https://github.com/PixelMatchSwitcher/obs-studio-pixel-match-switcher/actions?query=workflow%3A%22CI+Multiplatform+Build%22
 
+    Click on the latest build. Wait for successful builds and download artifacts.
+
 7. Download Win64 build and make an installer:
- 
+
    Unpack zip contents to `obs-studio-pixel-match-switcher\UI\installer\new\core`
 
    Run MakeNSISW on `obs-studio-pixel-match-switcher\UI\installer\mp-installer.nsi`
 
-   Upload `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
+   `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
 
-8. Download, unpack, rename, upload Ubuntu 18 build:
+8. Download, unpack, rename OSX build:
+
+  `obs-studio-with-pixel-match-switcher-0.xx.0-macOS.dmg`
+
+9. Download, unpack, rename Ubuntu 18 build:
 
    `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
 
-9. Download, unpack, rename, upload OSX build:
-
-    `obs-studio-with-pixel-match-switcher-0.xx.0-macOS.dmg`
-
 10. Build on Debian 10:
 
-    TODO
+    ```
+    cd obs-studio-pixel-match-switcher
+    git pull
+    git submodule update --recursive
+    cd ..
+    mkdir build-obs-studio-pixel-match-switcher
+    cd build-obs-studio-pixel-match-switcher
+    cmake -DUNIX_STRUCTURE=1 -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release ../obs-studio-pixel-match-switcher
+    sudo checkinstall --install=no --backup=no --fstrans=no --deldoc=yes --pkgname=obs-studio --pkgversion="0.xx.0-pixelmatchswitcher" --pkggroup="Applications/Multimedia"
+    sudo chown 1000:1000 obs-studio_0.xx.0-pixelmatchswitcher-1_amd64.deb
+    ```
 
-11. Craft a new release:
+    Rename to `obs-studio-with-pixel-match-switcher-debian10-0.xx.0-amd64.deb`
+
+11. Draft a release with attached binaries:
 
     Go to https://github.com/HoneyHazard/PixelMatchSwitcher/releases
 
-    Press "Draft a new release"
+    Press "Draft a new release" (or "Edit" to attach new files)
 
     - tag: 0.xx.0-alpha
     - name: 0.xx.0-alpha
     - description: include 7-digit hash of the latest OBS commit used in compilation
-
-
+    - attach binaries:
+      - `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
+      - `obs-studio-with-pixel-match-switcher-0.xx.0-macOS.dmg`
+      - `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
+      - `obs-studio-with-pixel-match-switcher-debian10-0.xx.0-amd64.deb`
