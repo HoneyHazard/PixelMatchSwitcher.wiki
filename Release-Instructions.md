@@ -67,7 +67,11 @@
 
     TODO
 
-11. Release info on Github:
+11. Craft a new release:
+
+    Go to https://github.com/HoneyHazard/PixelMatchSwitcher/releases
+
+    Press "Draft a new release"
 
     - tag: 0.xx.0-alpha
     - name: 0.xx.0-alpha
