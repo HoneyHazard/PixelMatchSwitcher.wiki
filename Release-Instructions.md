@@ -93,6 +93,6 @@
     - description: include 7-digit hash of the latest OBS commit used in compilation
     - attach binaries:
       - `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
-      - `obs-studio-with-pixel-match-switcher-0.xx.0-macOS.dmg`
+      - `obs-studio-with-pixel-match-switcher-0.xx.0-OSX.dmg`
       - `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
       - `obs-studio-with-pixel-match-switcher-debian10-0.xx.0-amd64.deb`
