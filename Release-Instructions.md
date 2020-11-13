@@ -16,15 +16,7 @@
     git pull atomic atomic-effects
     git submodule update --recursive
     ```
-
-3. Make sure the latest of PixelMatchSwitcher is included in the tree:
-
-    ```
-    cd obs-studio-pixel-match-switcher
-    git commit UI/frontend-plugins/PixelMatchSwitcher
-    ```
-
-4. Update the windows installer version to 0.xx
+3. Update the windows installer version to 0.xx
 
     ```
     cd obs-studio-pixel-match-switcher
@@ -33,10 +25,20 @@
 
     Change `APPVERSION` and `SHORTVERSION` to 0.xx
 
-5. Tag obs-studio-pixel-match-switcher fork and push:
+    `git add UI/installer/mp-installer.nsi`
+
+4. Make sure the latest of PixelMatchSwitcher is included in the tree:
 
     ```
     cd obs-studio-pixel-match-switcher
+    git add UI/frontend-plugins/PixelMatchSwitcher
+    ```
+
+5. Commit and tag obs-studio-pixel-match-switcher fork and push:
+
+    ```
+    cd obs-studio-pixel-match-switcher
+    git commit -m "release 0.xx.0-alpha"
     git tag 0.xx.0-alpha
     git push --tags
     ```
@@ -47,7 +49,8 @@
 
 7. Download Win64 build and make an installer:
  
-   TODO
+   Unpack zip contents to `obs-studio-pixel-match-switcher\UI\installer\new\core`
+   Run MakeNSISW
 
 8. Download, unpack, rename Ubuntu 18 build:
 
