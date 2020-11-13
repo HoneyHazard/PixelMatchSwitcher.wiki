@@ -51,7 +51,7 @@
  
    Unpack zip contents to `obs-studio-pixel-match-switcher\UI\installer\new\core`
 
-   Run MakeNSISW
+   Run MakeNSISW on `obs-studio-pixel-match-switcher\UI\installer\mp-installer.nsi`
 
    Rename, upload `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
 
