@@ -105,9 +105,7 @@ You should now be good to go to start playing with the plugin. If you want to sk
 + [Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#preset)
 
 ### Match Entry
-Describes how individual elements in video are being identified and reacted to.
-
-Each match entry:
+Describes how individual elements in video are being identified and reacted to. Each match entry:
 - compares pixels based on its [match image](#match-image) and [match parameters](#match-parameters)
 - will produce a [match result](#match-result) when comparing video on every frame
 - when matched, will try to make (and keep) its [target scene](#target-scene) current
