@@ -53,7 +53,7 @@
 
    Run MakeNSISW on `obs-studio-pixel-match-switcher\UI\installer\mp-installer.nsi`
 
-   Rename, upload `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
+   Upload `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
 
 8. Download, unpack, rename, upload Ubuntu 18 build:
 
