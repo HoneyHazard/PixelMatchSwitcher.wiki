@@ -824,6 +824,8 @@ The **Match Image Mode** simply shows the [match image](#Match-Image). If the [m
 
 The **Match Image Mode** is only available when a [match entry](#Match-Entry) has been selected in the [Match List](#Match-List) and has an assigned and valid [match image](#Match-Image).
 
+---
+
 # Advanced Topics for Later
 - Manual image import, edit and refresh
 
