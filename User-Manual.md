@@ -6,6 +6,8 @@
 - [Image Capture Walkthrough](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#image-capture-walkthrough)
 - [UI Details](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#ui-details)
 
+---
+
 # Getting Started
 [Pixel Match Switcher Dialog](#UI-Elements-Overview) is how you interact with the plugin. You can bring it up by going to the "Tools" menu of OBS and selecting *Pixel Match Switcher*:
 
@@ -24,6 +26,8 @@ And you will probably see a notification like this:
 ![No Filter Notification](images/no_filter_notification.png)
 
 This is because Pixel Match Switcher requires *Pixel Match Filter* to be installed on at least one of your video sources.
+
+---
 
 # Pixel Match Filter
 Unlike typical video filters available in OBS, the *Pixel Match Filter* does not (directly) alter the video that goes through it. Instead, the *Pixel Match Filter* serves as a point for interception of video content, so the video pixels become accessible to the plugin for image matching.
@@ -62,6 +66,8 @@ Choosing "Duplicate" after right-clicking a scene is another easy alternative. I
 
 You should now be good to go to start playing with the plugin. If you want to skip ahead and try to learn by example, jump to [Image Capture Walkthrough](#Image-Capture-Walkthrough), which will walk through a typical use case of the plugin.
 
+---
+
 # UI Elements Overview
 
 ![UI Elements](images/ui_sections.png)
@@ -76,6 +82,8 @@ You should now be good to go to start playing with the plugin. If you want to sk
 | <img alt="6" src="images/six.png" width="16"/> [**Preview Mode Selector**](#Preview-Mode-Selector) | Control what is being shown in the [Preview Area](#Preview-Area) |
 | <img alt="7" src="images/seven.png" width="16"/> **Help Area** | Show information about the plugin, activate debugging tools and (eventually) show user help |
 | <img alt="8" src="images/eight.png" width="16"/> [**Preview Area**](#Preview-Area) | Can show [match image](#match-image) or state of the matching in the video, and allows selection of a region for [capturing a match image](#Match-Image-Capture) |
+
+---
 
 # Basic Concepts
 + [Match Entry](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-entry)
@@ -203,6 +211,8 @@ A *preset* is basically a [Match List](#Match-List), together with [no-match con
 This unburdens you from rewriting your carefully constructed matching and switching recipes every time OBS is restarted, and you can quickly switch between several presets that target different games or different presentations of content.
 
 [Preset Controls](#Preset-Controls) let you save, load, switch between presets, and more. Additional functionality is being [planned](https://github.com/HoneyHazard/PixelMatchSwitcher#planned-expansion-features) to expedite sharing and retrieval of presets.
+
+---
 
 # Image Capture Walkthrough
   * [Summary](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#Summary)
@@ -586,6 +596,8 @@ You can pull up a previously saved preset from the dropdown in the *Preset Contr
 ![Select Preset](images/capture_walkthrough_select_preset.png)
 
 Check the [Presets Controls](#Presets-Controls) section for other operations you can do on preset. (*Save As*, *Remove*, etc.)
+
+---
 
 # UI Details
 This section describes UI elements in greater detail.
