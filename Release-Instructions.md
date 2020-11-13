@@ -59,7 +59,7 @@
 
 8. Download, rename OSX build:
 
-  `obs-studio-with-pixel-match-switcher-0.xx.0-OSX.dmg`
+   `obs-studio-with-pixel-match-switcher-0.xx.0-OSX.dmg`
 
 9. Download, unpack, rename Ubuntu 18 build:
 
