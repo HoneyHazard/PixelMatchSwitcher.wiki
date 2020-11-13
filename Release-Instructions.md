@@ -50,13 +50,16 @@
 7. Download Win64 build and make an installer:
  
    Unpack zip contents to `obs-studio-pixel-match-switcher\UI\installer\new\core`
+
    Run MakeNSISW
 
-8. Download, unpack, rename Ubuntu 18 build:
+   Rename, upload `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
+
+8. Download, unpack, rename, upload Ubuntu 18 build:
 
    `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
 
-9. Download, unpack, rename OSX build:
+9. Download, unpack, rename, upload OSX build:
 
     `obs-studio-with-pixel-match-switcher-0.xx.0-macOS.dmg`
 
