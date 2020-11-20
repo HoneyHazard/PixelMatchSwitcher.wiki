@@ -1,8 +1,12 @@
-0. Tag the PixelMatchSwitcher for release
+0. Merge into master, tag the PixelMatchSwitcher for release, delete branch
     ```
     cd PixelMatchSwitcher
+    git checkout master
+    git merge feature_branch
     git tag 0.xx.0-alpha
     git push --tags
+    git branch -D feature_branch
+    git push origin :feature_branch
     ```
 
 1. Pull the latest from OBS into obs-studio-atomic-effects fork:
