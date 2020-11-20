@@ -1,3 +1,10 @@
+0. Tag the PixelMatchSwitcher for release
+    ```
+    cd PixelMatchSwitcher
+    git tag 0.xx.0-alpha
+    git push --tags
+    ```
+
 1. Pull the latest from OBS into obs-studio-atomic-effects fork:
 
     ```
