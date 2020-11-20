@@ -3,8 +3,10 @@
     cd PixelMatchSwitcher
     git checkout master
     git merge feature_branch
+
     git tag 0.xx.0-alpha
     git push --tags
+    
     git branch -D feature_branch
     git push origin :feature_branch
     ```
