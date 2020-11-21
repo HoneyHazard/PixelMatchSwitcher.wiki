@@ -1,4 +1,4 @@
-0. Merge into master, tag the PixelMatchSwitcher for release, delete branch
+0. Merge a feature branch into master, tag the PixelMatchSwitcher for release, delete the feature branch
     ```
     cd PixelMatchSwitcher
     git checkout master
