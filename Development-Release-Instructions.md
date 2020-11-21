@@ -30,6 +30,7 @@
     ```
     cd obs-studio-pixel-match-switcher
     git pull atomic atomic-effects
+    git pull
     ```
 
 3. Update the windows installer version to 0.xx
