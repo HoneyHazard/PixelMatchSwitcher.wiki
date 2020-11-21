@@ -251,7 +251,7 @@ Lets put it all together. In this tutorial example we will:
 7. Configure a [no-match scene](#no-match-target) to fall back to when the games does not show the UI element
 8. Use [linger delay](#linger-delay) to make sure sensitive region is never leaked during fades
 9. Save our configuration to a [preset](#preset) to make it persistent and manageable
-10. Backup our preset into an XML [preset](#preset)
+10. Backup our [preset](#preset) into an XML for safekeeping
 
 ## Prerequisites
 Obviously, you will need a *Pixel Match Switcher* plugin. Presently, a build of the [special OBS fork](https://github.com/HoneyHazard/PixelMatchSwitcher#Atomic-Effects-Fork-of-OBS) is required as well to support the plugin. Get an installer containing both [here](#https://github.com/HoneyHazard/PixelMatchSwitcher/releases).
@@ -638,7 +638,7 @@ It is possible you will have presets in your configuration that have same name a
 
 ![Import Collisions](images/capture_walkthrough_import_collisions.png)
 
-Finally, a dialog will be shown upon import completion. It will include details of how collisions were resolved, if they were encountered:
+Finally, a dialog will be shown upon import completion. It will include details of how collisions were resolved, if any were encountered:
 
 ![Import Finished](images/capture_walkthrough_import_finished.png)
 
