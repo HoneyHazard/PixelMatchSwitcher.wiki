@@ -1,4 +1,5 @@
 0. Merge a feature branch into master, tag the PixelMatchSwitcher for release, delete the feature branch
+
     ```
     cd PixelMatchSwitcher
     git checkout master
@@ -7,7 +8,7 @@
     git tag 0.xx.0-alpha
     git push
     git push --tags
-    
+
     git branch -D feature_branch
     git push origin :feature_branch
     ```
