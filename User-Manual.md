@@ -237,6 +237,8 @@ This unburdens you from rewriting your carefully constructed matching and switch
   * [Add More Match Entries](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-more-match-entries)
   * [Save the Preset for Reuse](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#save-the-preset-for-reuse)
   * [Open a Saved Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#open-a-saved-preset)
+  * [Export Presets to XML](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#export-presets-to-xml)
+  * [Import Presets from XML](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#import-presets-from-xml)
 
 ## Summary
 Lets put it all together. In this tutorial example we will:
@@ -249,6 +251,7 @@ Lets put it all together. In this tutorial example we will:
 7. Configure a [no-match scene](#no-match-target) to fall back to when the games does not show the UI element
 8. Use [linger delay](#linger-delay) to make sure sensitive region is never leaked during fades
 9. Save our configuration to a [preset](#preset) to make it persistent and manageable
+10. Backup our preset into an XML [preset](#preset)
 
 ## Prerequisites
 Obviously, you will need a *Pixel Match Switcher* plugin. Presently, a build of the [special OBS fork](https://github.com/HoneyHazard/PixelMatchSwitcher#Atomic-Effects-Fork-of-OBS) is required as well to support the plugin. Get an installer containing both [here](#https://github.com/HoneyHazard/PixelMatchSwitcher/releases).
@@ -599,6 +602,45 @@ You can pull up a previously saved preset from the dropdown in the *Preset Contr
 ![Select Preset](images/capture_walkthrough_select_preset.png)
 
 Check the [Presets Controls](#Presets-Controls) section for other operations you can do on preset. (*Save As*, *Remove*, etc.)
+
+## Export Presets to XML
+XML imports and exports are still being improved at the time of writing, but they are already useful to backup your preset configurations.
+
+After [saving a preset](#Save-the-Preset-for-Reuse), click on the *Export Preset(s)* button of the [Preset Controls](#Preset-Controls):
+
+![Export Button](images/capture_walkthrough_export_button.png)
+
+You will have a choice to export one, several, or all of your presets to an XML:
+
+![Export Selection](images/capture_walkthrough_export_selector.png)
+
+Choose a good place to save an XML:
+
+![Export File Save](images/capture_walkthrough_export_file.png)
+
+Click *Save*.
+
+## Import Presets from XML
+
+Click on the *Import Preset(s)* button of the [Preset Controls](#Preset-Controls):
+
+![Import Button](images/capture_walkthrough_import_button.png)
+
+Locate the preset XML file and press *Open*:
+
+![Import File Open](images/capture_walkthrough_import_file.png)
+
+You will have a choice to import one, several, or all of the presets saved in the XML. Press *OK* after making as selection:
+
+![Import Selection](images/capture_walkthrough_import_selector.png)
+
+It is possible you will have presets in your configuration that have same name as some of the ones being imported. For these situations a dialog will be shown to resolve these collisions:
+
+![Import Collisions](images/capture_walkthrough_import_collisions.png)
+
+Finally, a dialog will be shown upon import completion. It will include details of how collisions were resolved, if they were encountered:
+
+![Import Finished](images/capture_walkthrough_import_finished.png)
 
 ---
 

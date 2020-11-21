@@ -41,6 +41,8 @@
   * [Add More Match Entries](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-more-match-entries)
   * [Save the Preset for Reuse](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#save-the-preset-for-reuse)
   * [Open a Saved Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#open-a-saved-preset)
+  * [Export Presets to XML](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#export-presets-to-xml)
+  * [Import Presets from XML](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#import-presets-from-xml)
 - [UI Details](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#ui-details)
   * [Presets Controls](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#presets-controls)
   * [Match List Table](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-list-table)
