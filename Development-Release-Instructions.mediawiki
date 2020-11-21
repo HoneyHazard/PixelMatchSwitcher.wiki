@@ -29,8 +29,8 @@
     ```
     cd obs-studio-pixel-match-switcher
     git pull atomic atomic-effects
-    git submodule update --recursive
     ```
+
 3. Update the windows installer version to 0.xx
 
     ```
@@ -42,14 +42,21 @@
 
     `git add UI/installer/mp-installer.nsi`
 
-4. Make sure the latest of PixelMatchSwitcher is included in the tree:
+4. Make the latest of PixelMatchSwitcher included in the tree:
 
     ```
     cd obs-studio-pixel-match-switcher
     git add UI/frontend-plugins/PixelMatchSwitcher
     ```
 
-5. Commit and tag obs-studio-pixel-match-switcher fork and push:
+5. Update submodules (can't hurt)
+
+    ```
+    cd obs-studio-pixel-match-switcher
+    git submodule update --recursive
+    ```
+
+6. Commit and tag obs-studio-pixel-match-switcher fork and push:
 
     ```
     cd obs-studio-pixel-match-switcher
@@ -59,13 +66,13 @@
     git push
     ```
 
-6. Monitor build actions of the obs-studio-pixel-match-switcher:
+7. Monitor build actions of the obs-studio-pixel-match-switcher:
 
     https://github.com/PixelMatchSwitcher/obs-studio-pixel-match-switcher/actions?query=workflow%3A%22CI+Multiplatform+Build%22
 
     Click on the latest build. Wait for successful builds and download artifacts.
 
-7. Download Win64 build and make an installer:
+8. Download Win64 build and make an installer:
 
    Unpack zip contents to `obs-studio-pixel-match-switcher\UI\installer\new\core`
 
@@ -73,15 +80,15 @@
 
    `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
 
-8. Download, unpack, rename OSX build:
+9. Download, unpack, rename OSX build:
 
    `obs-studio-with-pixel-match-switcher-0.xx.0-OSX.dmg`
 
-9. Download, unpack, rename Ubuntu 18 build:
+10. Download, unpack, rename Ubuntu 18 build:
 
    `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
 
-10. Build on Debian 10:
+11. Build on Debian 10:
 
     ```
     cd obs-studio-pixel-match-switcher
