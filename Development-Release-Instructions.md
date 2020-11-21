@@ -5,6 +5,7 @@
     git merge feature_branch
 
     git tag 0.xx.0-alpha
+    git push
     git push --tags
     
     git branch -D feature_branch
@@ -55,6 +56,7 @@
     git commit -m "release 0.xx.0-alpha"
     git tag 0.xx.0-alpha
     git push --tags
+    git push
     ```
 
 6. Monitor build actions of the obs-studio-pixel-match-switcher:
