@@ -1,12 +1,50 @@
 > :construction: This feature is very fresh and is likely to undergo changes
 
+- [Intro](#Intro)
+- [Walkthrough](#Walkthrough)
+- [Implementation Details](#Implementation-Details)
+
 # Intro
 
-- Preset Downloads allow convenient retrieval of presets from online servers. This will allow preset developers to conveniently share their work with users
+- *Downloading presets* allow convenient retrieval of presets from online servers. This makes it convenient for users to obtain presets that are shared and hosted on the web.
 - Use instructions should be straightforward and presented below.
 - The process of creating hosted presets is somewhat manual at the moment, and will be subject to further discussion and development.
 
 # Walkthrough
+
+1. Click the *Download Preset(s)* button:
+
+    ![Download Presets Button](images/downloads_walkthrough_download_button.png)
+
+2. Enter the URL of the preset XML (default URL is shown):
+
+    ![Enter XML URL](images/downloads_walkthrough_enter_url.png)
+
+3. In the event of failures you will have a choice to retry:
+
+    ![XML download failed](images/downloads_walkthrough_progress_xml_failed.png)
+
+4. Upon success you will have a choice of which presets to import:
+
+    ![Select Presets](images/downloads_walkthrough_select_presets.png)
+
+5. After selecting one or more preset and clicking OK image retrieval begins:
+
+    ![Images Progress](images/downloads_walkthrough_progress_images_downloading.png)
+
+6. You may encounter errors during image downloads and will have an option to retry:
+
+    ![Images Failed](images/downloads_walkthrough_progress_images_failed.png)
+
+7. Images are downloaded, successfully.
+
+8. It is possible you have a preset with the same name as the one being imported. You will have a choice to replace/rename/skip or abort the import alltogether:
+
+    ![Preset Exists](images/downloads_walkthrough_preset_exists.png)
+
+9. Upon successful import the details are shown:
+
+    ![Finished](downloads_walkthrough_finished.png)
 
 # Implementation Details
 > :construction: Implementation details are subject to review and change
