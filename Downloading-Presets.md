@@ -46,6 +46,12 @@
 
     ![Finished](images/downloads_walkthrough_finished.png)
 
+10. The preset is now available for use
+
+11. If you ever delete the downloaded preset (and you haven't cloned it or shared its images with other presets), you will be prompted to delete the preset images:
+
+    ![Remove Images](images/downloads_walkthrough_remove_images.png)
+
 # Implementation Details
 > :construction: Implementation details are subject to review and change
 
