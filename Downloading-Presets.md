@@ -44,7 +44,7 @@
 
 9. Upon successful import the details are shown:
 
-    ![Finished](downloads_walkthrough_finished.png)
+    ![Finished](images/downloads_walkthrough_finished.png)
 
 # Implementation Details
 > :construction: Implementation details are subject to review and change
