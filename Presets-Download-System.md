@@ -6,7 +6,7 @@
 
 # Intro
 
-- *Downloading presets* allow convenient retrieval of presets from online servers. This makes it convenient for users to obtain presets that are shared and hosted on the web.
+- *Downloading presets* allows convenient retrieval of presets from online servers. This makes it convenient for users to obtain presets that are shared and hosted on the web.
 - Use instructions should be straightforward and presented below.
 - The process of creating hosted presets is somewhat manual at the moment, and will be subject to further discussion and development.
 
