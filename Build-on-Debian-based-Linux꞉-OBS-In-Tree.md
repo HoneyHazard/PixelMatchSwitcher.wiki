@@ -91,7 +91,7 @@ git submodule update --init --recursive
 ```
 mkdir -p ~/builds/obs-studio-pixel-match-switcher
 cd ~/builds/obs-studio-pixel-match-switcher
-cmake -DUNIX_STRUCTURE=1 -DCMAKE_INSTALL_PREFIX=/usr ~/obs-studio-pixel-match-swticher
+cmake -DUNIX_STRUCTURE=1 -DCMAKE_INSTALL_PREFIX=/usr ~/obs-studio-pixel-match-switcher
 make -j4
 ```
 ## Using Qt creator
