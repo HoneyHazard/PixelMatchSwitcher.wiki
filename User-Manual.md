@@ -154,6 +154,9 @@ This is a percentage rating of how many of the compared [match image](#match-ima
 - **70-95%** can be a good place to start in many cases.
 - The right value for *match threshold* is affected by specifics of the [match image](#match-image), [match image mask](#match-image-mask), and user's choice for [allowed pixel error](#allowed-pixel-error).
 
+#### Invert Result
+This will invert the normal matching logic. The *match result* will be considered [matched](#match-result) when the match percentage is **below** the [match threshold](#match-threshold), not above it.
+
 ### Match Image Capture
 This refers to the process of extracting [match image](#match-image) data from a user-defined region in the video frame. Upon completion of capture the extracted image is saved to a file. The filename, and the [XY location](#X-and-Y-location) of where the image aligns become assigned to the currently selected [match entry](#Match-Entry).
 
@@ -174,14 +177,24 @@ To elaborate, when the plugin is [active](#Plugin-Activity-Toggles), every enabl
 
 Together with [Match Result Display](#Match-Entry-Result), the [Video](#Preview-Area-Video-Mode) and [Region](#Preview-Area-Region-Mode) modes of the [Preview Area](#Preview-Area) reveal *details* of how the result is computed for the *selected* match entry. Additionally, the [Match List Table](#Match-List-Table) shows the match result in brief for *all* match entries.
 
-### Target Scene
-The scene that a [match entry](#match-entry) wants to make current (and keep current) while it is [matched](#match-result).
+### Target
 
-It is possible to specify which *target transition* (*Cut*, *Fade*, or other) will be used in the event the [target scene](#target-scene) of the [match entry](#match-entry) is being activated.
+*Targets* for switching behavior specify what happens when a [match entry](#match-netry) is [matched](#match-result).
 
-[Match List Table](#Entries-List) lets you configure *target scenes* and *transitions*.
+[Match List Table](#Entries-List) lets you configure a *target* and *target action* for each entry.
+
+#### Target Scene
+*Target Scene* will be made (and keep current) while a [match entry](#match-entry) is [matched](#match-result).
+
+It is possible to specify which of the *scene transitions* (*Cut*, *Fade*, or other) will be used at the moment of activating the [target scene](#target-scene).
 
 > Note: As mentioned before, [Pixel Match Filter](#Pixel-Match-Filter) must be present on at least one source in the current scene for the plugin to be operational. If you want an automated setup with minimum user interaction, make sure all target scenes contain at least one source with the filter attached, so you don't stuck in a scene that the plugin cannot automatically switch out of. The easier way to do so is reuse the same source in all scenes, as described earlier.
+
+#### Target Scene Item
+*Target Scene Item* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result).
+
+#### Target Filter
+*Target Filter* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result).
 
 ### Match List
 *Match list* is an *ordered collection of [match entries](#match-entry)*. The higher priority entries are in the beginning of the list, and the lower priority entries in the back of the list.
