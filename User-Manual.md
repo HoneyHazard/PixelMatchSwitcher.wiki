@@ -194,7 +194,10 @@ It is possible to specify which of the *scene transitions* (*Cut*, *Fade*, or ot
 *Target Scene Item* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result).
 
 #### Target Filter
+
 *Target Filter* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result).
+
+See [OBS Filter Guide](#https://github.com/obsproject/obs-studio/wiki/Filters-Guide).
 
 ### Match List
 *Match list* is an *ordered collection of [match entries](#match-entry)*. The higher priority entries are in the beginning of the list, and the lower priority entries in the back of the list.
