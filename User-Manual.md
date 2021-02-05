@@ -190,10 +190,14 @@ Together with [Match Result Display](#Match-Entry-Result), the [Video](#Preview-
 
 It is possible to specify which of the *scene transitions* (*Cut*, *Fade*, or other) will be used at the moment of activating the [target scene](#target-scene).
 
+See [OBS Scenes and Sources Overview](#https://obsproject.com/wiki/Sources-Guide#scenes-and-sources-overview).
+
 > Note: As mentioned before, [Pixel Match Filter](#Pixel-Match-Filter) must be present on at least one source in the current scene for the plugin to be operational. If you want an automated setup with minimum user interaction, make sure all target scenes contain at least one source with the filter attached, so you don't stuck in a scene that the plugin cannot automatically switch out of. The easier way to do so is reuse the same source in all scenes, as described earlier.
 
 #### Target Scene Item
 *Target Scene Item* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result). When *unmatched* the opposite action will be taken.
+
+See [OBS Scenes and Sources Overview](#https://obsproject.com/wiki/Sources-Guide#scenes-and-sources-overview).
 
 #### Target Filter
 
