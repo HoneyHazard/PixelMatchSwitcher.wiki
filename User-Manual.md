@@ -697,7 +697,7 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 | <img alt="6" src="images/six.png" width="16" /> **New Configuration** | Switch to a new, blank configuration |
 | <img alt="7" src="images/seven.png" width="16" /> **Remove Preset** | Deletes a configuration preset |
 | <img alt="8" src="images/eight.png" width="16" /> **Import Preset(s)** | Import one or more presets from an XML file|
-| <img alt="9" src="images/nine.png" width="16" /> **Download Preset(s)** | Downloads one or more presets from the web |
+| <img alt="9" src="images/nine.png" width="16" /> **Download Preset(s)** | Downloads one or more presets from a URL |
 | <img alt="10" src="images/ten.png" width="16" /> **Export Preset(s)** | Export one or more presets to an XML file |
 
 ## Match List Table
