@@ -225,7 +225,7 @@ This is useful because fades and other transient in-game effects can disrupt mat
 [Match List Table](#Entries-List) can be used to configure milliseconds of linger delay.
 
 ### Preset
-A *preset* is basically a [Match List](#Match-List), together with [no-match configuration](#No-match-Target)), that is persistent and saved under a preset name.
+A *preset* is basically a [Match List](#Match-List), together with [no-match configuration](#No-match-Target), that is persistent and saved under a preset name.
 
 This unburdens you from rewriting your carefully constructed matching and switching recipes every time OBS is restarted, and you can quickly switch between several presets that target different games or different presentations of content.
 
@@ -696,6 +696,9 @@ Use **Preset Controls** widget to save/load/manage persistent match rule [preset
 | <img alt="5" src="images/five.png" width="16" /> **Revert Changes** | Discards unsaved changes made to a preset |
 | <img alt="6" src="images/six.png" width="16" /> **New Configuration** | Switch to a new, blank configuration |
 | <img alt="7" src="images/seven.png" width="16" /> **Remove Preset** | Deletes a configuration preset |
+| <img alt="8" src="images/eight.png" width="16" /> **Import Preset(s)** | Import one or more presets from an XML file|
+| <img alt="9" src="images/nine.png" width="16" /> **Download Preset(s)** | Downloads one or more presets from the web |
+| <img alt="10" src="images/ten.png" width="16" /> **Export Preset(s)** | Export one or more presets to an XML file |
 
 ## Match List Table
 Use the **Match List Table** to add remove, label, select [match entries](#match-entries), reorder the entries in the [match list](#match-list), and control the switching behavior for each entry.
