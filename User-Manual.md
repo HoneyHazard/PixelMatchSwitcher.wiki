@@ -46,7 +46,9 @@ The newly added filter should now be in the list of *Effect Filters*:
 
 ![Pixel Match Filter Added](images/pixel_match_filter_added.png)
 
-This is pretty much it! Exit the *Effect Filters* dialog. Make sure you have selected the scene with the source we just modified, and when you open the [Pixel Match Switcher dialog](#UI-Elements-Overview) now - you should see the same video that enters the filter we have installed.
+This is pretty much it! You can open the [Pixel Match Switcher dialog](#UI-Elements-Overview) by selecting the newly added filter and clicking the *Open Settings* button. You should see the same video that enters the filter we have installed.
+
+In the future you can access the [Pixel Match Switcher dialog](#UI-Elements-Overview) by going into OBS *Tools* menu and selecting *Pixel Match Switcher*. (Make sure the scene with the source we just modified is selected)
 
 ### Recommendation for Use with Multiple Effects
 In the event you need to have other, regular effect filters attached to the same video source, it is recommended to have *Pixel Match Filter* **be the first** in the order of effect filters. This way, the pixel content to be matched will be more consistent. Remember, *Pixel Match Filter* does not alter the video, so consecutive effect filters will be oblivious the activity of *Pixel Match Filter*.
