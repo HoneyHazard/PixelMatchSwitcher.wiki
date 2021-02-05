@@ -780,6 +780,7 @@ This area provides controls for configuring the [match parameters](#match-parame
 | <img alt="2" src="images/two.png" width="16" /> **Location X and Y**| Location in the video, in pixels, where the top left of the [match image](#Match-Image) will be placed for matching. Normally, does not need to be manually assigned when using the [Capture Controls](#Capture-Image-Controls).  |
 | <img alt="3" src="images/three.png" width="16" /> **Allowed Pixel Error** | Set percentage for [allowed pixel error](#Allowed-Pixel-Error) |
 | <img alt="4" src="images/four.png" width="16" /> **Match Threshold** | Set percentage for [match threshold](#Match-Threshold) |
+| <img alt="5" src="images/five.png" width="16" /> **Invert Result** | When checked, the entry is considered matched when the match percentage is *below* the [match threshold](#match-threshold), not above it |
 
 ## Capture Image Controls
 
