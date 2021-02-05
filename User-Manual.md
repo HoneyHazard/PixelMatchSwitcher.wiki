@@ -202,11 +202,15 @@ It is possible to specify which of the *scene transitions* (*Cut*, *Fade*, or ot
 See [OBS Filter Guide](#https://github.com/obsproject/obs-studio/wiki/Filters-Guide).
 
 ### Match List
-*Match list* is an *ordered collection of [match entries](#match-entry)*. The higher priority entries are in the beginning of the list, and the lower priority entries in the back of the list.
+*Match list* is an *collection of [match entries](#match-entry)*.
 
-This **switching priority** just means that, at every frame of operation, any entry that matched *earlier* in the list is *higher priority*, and will take precedence over any entry that matched *later* in the list, which would have *lower priority*. Thus, *the first entry in the list that [matches](#match-result)* will decide which scene will be made (or kept) current.
+When using [target scenes](#target-scene) the higher priority entries should be in the beginning of the list, and the lower priority entries in the back of the list. This **switching priority for scenes** just means that, at every frame of operation, any *target scene* entry that matched *earlier* in the list is *higher priority*, and will take precedence over any *target scene entry* that matched *later* in the list, which would have *lower priority*. Thus, *the first target scene entry in the list that [matches](#match-result)* will decide which scene will be made (or kept) current.
 
-Match list is shown and managed by the [Match List Table](#Match-List-Table), where the higher priority entries appear on top. The entries can be labeled so they are easier to identify.
+For [target scene items](#target-scene-item) or [target filters](#target-filter) the order does not matter, as each entry functions independently.
+
+Match list is shown and managed by the [Match List Table](#Match-List-Table). The entries can be labeled so they are easier to identify.
+
+> Note: To reduce confusion in some mixed-use cases, the plugin enforces the entries with [target scenes](#target-scene) to appear after entries with [target scene items](#target-scene-item) or [target filters](#target-filter).
 
 ![Match List Example](images/match_list_example.png)
 
