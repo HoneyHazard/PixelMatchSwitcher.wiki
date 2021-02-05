@@ -193,11 +193,11 @@ It is possible to specify which of the *scene transitions* (*Cut*, *Fade*, or ot
 > Note: As mentioned before, [Pixel Match Filter](#Pixel-Match-Filter) must be present on at least one source in the current scene for the plugin to be operational. If you want an automated setup with minimum user interaction, make sure all target scenes contain at least one source with the filter attached, so you don't stuck in a scene that the plugin cannot automatically switch out of. The easier way to do so is reuse the same source in all scenes, as described earlier.
 
 #### Target Scene Item
-*Target Scene Item* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result).
+*Target Scene Item* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result). When *unmatched* the opposite action will be taken.
 
 #### Target Filter
 
-*Target Filter* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result).
+*Target Filter* can be *shown* or *hidden* while a [match entry](#match-entry) is [matched](#match-result). When *unmatched* the opposite action will be taken.
 
 See [OBS Filter Guide](#https://github.com/obsproject/obs-studio/wiki/Filters-Guide).
 
@@ -210,11 +210,11 @@ For [target scene items](#target-scene-item) or [target filters](#target-filter)
 
 Match list is shown and managed by the [Match List Table](#Match-List-Table). The entries can be labeled so they are easier to identify.
 
-> Note: To reduce confusion in some mixed-use cases, the plugin enforces the entries with [target scenes](#target-scene) to appear after entries with [target scene items](#target-scene-item) or [target filters](#target-filter).
-
 ![Match List Example](images/match_list_example.png)
 
-In summary, the **ordered match list of entries** allows users to have multiple, distinct regions of video frames be identified by multiple [match entries](#match-entry). Each individual entry scans its own region of video with its own [match image](#match-image) and its own [match parameters](#match-parameters) for comparing that image with the video region and determining the entry's [match result](#match-result). And each entry has its own [target scene](#target-scene) should a match occur. The higher priority match entries are expected in the beginning of the list. So, users could, for example, make sure that the most sensitive element in their stream gets the highest priority to trigger a scene that will obscure it immediately.
+In summary, the **ordered match list of entries** allows users to have multiple, distinct regions of video frames be identified by multiple [match entries](#match-entry). Each individual entry scans its own region of video with its own [match image](#match-image) and its own [match parameters](#match-parameters) for comparing that image with the video region and determining the entry's [match result](#match-result). When matched, each entry can toggle its [target scene items](#target-scene-item) or [target filters](#target-filter) on or off, or switch to its [target scene](#target-scene) (must be first *target scene* entry that matches). The higher priority match entries are expected in the beginning of the list. So, users could, for example, make sure that the most sensitive element in their stream gets the highest priority to trigger a scene that will obscure it immediately.
+
+> Note: To reduce confusion in some mixed-use cases, the plugin enforces the entries with [target scenes](#target-scene) to appear after entries with [target scene items](#target-scene-item) or [target filters](#target-filter).
 
 ### No-match Target
 When configured, a *no-match target scene* is made current, and kept current, for as long as *none of the [match entries](#match-entry) in the [match list](#match-list) have [matched](#match-result)*.
