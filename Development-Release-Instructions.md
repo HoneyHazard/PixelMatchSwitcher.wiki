@@ -90,7 +90,11 @@
 
    `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
 
-11. Build on Debian 10:
+11. Download, unpack, rename flatpak:
+
+   `obs-studio-with-pixel-match-switcher-0.xx.0.flatpak`
+
+12. Build on Debian 10 (optional):
 
     ```
     cd obs-studio-pixel-match-switcher
@@ -106,7 +110,7 @@
 
     Rename to `obs-studio-with-pixel-match-switcher-debian10-0.xx.0-amd64.deb`
 
-11. Draft a release with attached binaries:
+13. Draft a release with attached binaries:
 
     Go to https://github.com/HoneyHazard/PixelMatchSwitcher/releases
 
@@ -120,3 +124,4 @@
       - `obs-studio-with-pixel-match-switcher-0.xx.0-OSX.dmg`
       - `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
       - `obs-studio-with-pixel-match-switcher-debian10-0.xx.0-amd64.deb`
+      - `obs-studio-with-pixel-match-switcher-0.xx.0.flatpak`
