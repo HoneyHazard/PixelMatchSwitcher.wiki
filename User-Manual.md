@@ -320,9 +320,15 @@ This describes creating a [target scene item](#target-scene-item) to conceal the
 
 ### Option #2: Target Filter
 
+<details><summary>Work in Progress</summary>
+
+<br />
+
 ![Enter Filters Menu](images/enter_filters_menu.png)
 
 In the *Filters* dialog that shows, click on the *Plus* icon in the *Effect Filters* area (bottom left). In the menu that shows, select *____*.
+
+</details>
 
 ### Option #3: Target Scene
 
@@ -351,8 +357,6 @@ My resulting concealment scene looks like this:
 ![Concealment Scene](images/capture_walkthrough_concealment_scene.png)
 
 </details>
-
-### Concealment Alternative: Target Filter
 
 ## Add a New Match Entry to the Match List
 1. Open the plugin's [dialog](#UI-Elements-Overview)
@@ -562,72 +566,19 @@ The goal is precise matching of the element or condition when it's there, and no
 > As mentioned before, [working on a prerecorded video](#consider-pre-recording-video-footage-for-image-captures) can a helpful strategy for fi image captures. It can also be a good option for strategically tweaking and verifying your *match parameters*, since playback speed can be controlled or paused, and various points of interest in the video can be jumped to in order to examine, improve, and verify your match rules.
 
 ## Configure the Target Scene
-Now lets configure the [concealment scene](#Add-and-Configure-a-Concealment-Scene) we created earlier to be the [target scene](#target-scene) that is made and kept current whenever out entry is [matched](#match-result).
+Now lets configure the [concealment target](#Add-and-Configure-a-Concealment-Target) we created earlier to be the [match target](#target) that is activated whenever out entry is [matched](#match-result).
 
 1. In the [Match List Table](#Entries-List) click the entry's cell under the *Target Scene Column*:
 
-    ![Click Target Scene](images/capture_walkthrough_click_target_scene.png)
+    ![Click Target](images/capture_walkthrough_click_target.png)
 
-2. Select our previously created *concealment scene* from the dropdown:
+2. Select our previously created [concealment target](#add-and-configure-a-concealment-target) from the dropdown:
 
-    ![Select Target Scene](images/capture_walkthrough_select_target_scene.png)
+    ![Select Target Scene Item](images/capture_walkthrough_select_target_scene_item.png)
 
-3. The *Match List Table* will be updated to show the selected target scene:
+3. The *Match List Table* will be updated to show the selected *target*:
 
-    ![Target Scene Selected](images/capture_walkthrough_target_scene_selected.png)
-
-4. If desired, choose an alternative *transition* for the [target scene](#target-scene). This transition occurs when the entry's [match result](#match-result) goes from *no match* to *match*, and the entry's *target scene* becomes the *current scene* in OBS.
-
-    Keep in mind that *Cut* (default transition) is, oftentimes, *the best transition* to a concealment scene because it is instant, and instant works best for hiding sensitive content. If artistic direction is more important, you can select *Fade* or any other transition you may have available in OBS:
-
-    <details><summary>Show Instructions</summary>
-
-    1. In the [Match List Table](#Entries-List) click the entry's cell under the *Transition Column*:
-
-        ![Click Transition](images/capture_walkthrough_click_transition.png)
-
-    2. Select the desired transition from the dropdown:
-
-        ![Select Transition](images/capture_walkthrough_select_transition.png)
-
-    3. The *Match List Table* will be updated to show the selected transition:
-
-        ![Transition Selected](images/capture_walkthrough_transition_selected.png)
-    </details>
-
-## Configure the No-Match Scene
-When a sensitive in-game element isn't shown there is probably no point in showing our [concealment scene](#Add-and-Configure-a-Concealment-Scene). The [no-match scene](#no-match-target) option exists just for that.
-
-1. In the [No-match UI Area](#No-match-Selector) click on the *No-match Scene* dropdown:
-
-    ![Click No-match Scene](images/capture_walkthrough_click_no_match_scene.png)
-
-2. Select the desired scene from the dropdown:
-
-    - In the example I'm selecting the scene that contains only the unaltered video source from the game.
-
-    ![Select No-match Scene](images/capture_walkthrough_select_no_match_scene.png)
-
-3. The *No-match UI Area* will be updated to show the selected *no-match scene*:
-
-    ![No-match Scene Selected](images/capture_walkthrough_no_match_scene_selected.png)
-
-4.  If desired, choose an alternative *transition* for the [no-match scene](#no-match-target). This transition occurs when you go from *any* one of the [match entries](#match-entry) matching to *none* of the entries in the [match list](#match-list) matching, and the *no-match scene* is being made current.
-
-    <details><summary>Show Instructions</summary>
-
-    1. In the [No-match UI Area](#No-match-Selector) click on the *No-match Transition* dropdown:
-
-        ![Click No-match Transition](images/capture_walkthrough_click_no_match_transition.png)
-
-    2. Select the desired transition from the dropdown:
-
-        ![Select No-match Transition](images/capture_walkthrough_select_no_match_transition.png)
-
-    3. The *No-match UI Area* will be updated to show the selected *no-match transition*:
-
-        ![No-match Transition Selected](images/capture_walkthrough_no_match_transition_selected.png)
-    </details>
+    ![Target Scene Item Selected](images/capture_walkthrough_target_scene_item_selected.png)
 
 ## Configure Linger Delay
 [Linger delay](#linger-delay) can help prevent fades and other transient effects in games from revealing a sensitive element covered by the [concealment scene](#add-and-configure-a-concealment-scene). If specified, the delay will cause the match entry's [target scene](#target-scene) to stick around for some time after the entry no longer [matches](#match-result).
