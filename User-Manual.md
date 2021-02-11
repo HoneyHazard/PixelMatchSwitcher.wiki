@@ -314,7 +314,7 @@ This describes creating a [target scene item](#target-scene-item) to conceal the
 
     ![Select Image File](images/capture_walkthrough_select_image_file.png)
 
-6. Place the image source over the UI element to be concealed (map). Make sure that the newly created images appears first in the order of *Sources* for our scene - before the game source:
+6. Place the image source over the UI element to be concealed (map). Make sure that the newly created image appears first in the order of *Sources* for our scene - before the game source:
 
     ![Position Image Source](images/capture_walkthrough_position_image_source.png)
 
