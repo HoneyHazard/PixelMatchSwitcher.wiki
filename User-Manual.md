@@ -34,7 +34,7 @@ Unlike typical video filters available in OBS, the *Pixel Match Filter* does not
 
 You install *Pixel Match Filter* like you would install any other video filter in OBS:
 
-Begin by locating your video source in the *Sources* list. *Right click* your source name and select *Filters* to enters the Filters view.
+Begin by locating your video source in the *Sources* list. *Right click* your source name and select *Filters* to enter the Filters view.
 
 ![Enter Filters Menu](images/enter_filters_menu.png)
 
@@ -296,7 +296,33 @@ The goal of the demo tutorial will be to automatically conceal the map in the bo
 
 This describes creating a [target scene item](#target-scene-item) to conceal the map by obscuring it with an image. This will be the *easiest and recommended* way to accomplish the task of hiding the map.
 
-### Option #2: Target Scene Item
+1. Select the scene containing the game source (Albion)
+
+2. In the *Sources* list, hit Plus icon to *Add* a new source:
+
+    ![Add Source](images/capture_walkthrough_add_source.png)
+
+3. Select *Image*:
+
+    ![Add Image](images/capture_walkthrough_add_image.png)
+
+4. Select "Create new" and provide a name. I called mine "Concealment Image":
+
+    ![New Image](images/capture_walkthrough_new_image.png)
+
+5. Locate a desired image on disk:
+
+    ![Select Image File](images/capture_walkthrough_select_image_file.png)
+
+6. Place the image source over the UI element to be concealed (map). Make sure that the newly created images appears first in the order of *Sources* for our scene - before the game source:
+
+    ![Position Image Source](images/capture_walkthrough_position_image_source.png)
+
+### Option #2: Target Filter
+
+![Enter Filters Menu](images/enter_filters_menu.png)
+
+In the *Filters* dialog that shows, click on the *Plus* icon in the *Effect Filters* area (bottom left). In the menu that shows, select *____*.
 
 ### Option #3: Target Scene
 
@@ -305,7 +331,9 @@ An alternative to creating a *target scene item* or *target filter* for conceali
 <details><summary>Show Details for Creating a Target Scene</summary>
 
 <br />
+
 Create a scene that will include the original source plus an image source at the location of the map, on top of the video:
+
 1. Duplicate the original scene. I named my new scene "Albion: Conceal Map".
     1. Right click the original scene (Albion)
     2. Select "Duplicate" from menu
