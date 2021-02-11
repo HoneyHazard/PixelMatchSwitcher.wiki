@@ -292,16 +292,19 @@ The goal of the demo tutorial will be to automatically conceal the map in the bo
 
 ## Add and Configure a Concealment Target
 
-### Concealment Option #1: Target Scene Item
+### Option #1: Target Scene Item
 
-This describes creating a [target scene item](#target-scene-item) to conceal the map by obscuring it with an image. This will be the *easiest and recommended* way to accomplish the task.
+This describes creating a [target scene item](#target-scene-item) to conceal the map by obscuring it with an image. This will be the *easiest and recommended* way to accomplish the task of hiding the map.
 
-### Concealment Option #2: Target Scene
+### Option #2: Target Scene Item
 
-An alternative to creating a *target scene item* for concealing the map is creating a [target scene](#target-scene) in which the map is concealed. This can be less robust because only one scene can be current in OBS, and when there are multiple UI elements to conceal things can get complicated. Nonetheless, we provide the example for those wishing to use *target scenes* in similar and not-so-similar use cases.
+### Option #3: Target Scene
+
+An alternative to creating a *target scene item* or *target filter* for concealing the map is creating a [target scene](#target-scene) in which the map is concealed. This can be less robust because only one scene can be current in OBS, and when there are multiple UI elements to conceal things can get complicated. Nonetheless, we provide the example for those wishing to use *target scenes* in similar and not-so-similar use cases.
 
 <details><summary>Show Details for Creating a Target Scene</summary>
 
+<br />
 Create a scene that will include the original source plus an image source at the location of the map, on top of the video:
 1. Duplicate the original scene. I named my new scene "Albion: Conceal Map".
     1. Right click the original scene (Albion)
