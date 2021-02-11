@@ -565,7 +565,7 @@ The goal is precise matching of the element or condition when it's there, and no
 
 > As mentioned before, [working on a prerecorded video](#consider-pre-recording-video-footage-for-image-captures) can a helpful strategy for fi image captures. It can also be a good option for strategically tweaking and verifying your *match parameters*, since playback speed can be controlled or paused, and various points of interest in the video can be jumped to in order to examine, improve, and verify your match rules.
 
-## Configure the Target Scene
+## Configure the Match Target
 Now lets configure the [concealment target](#Add-and-Configure-a-Concealment-Target) we created earlier to be the [match target](#target) that is activated whenever out entry is [matched](#match-result).
 
 1. In the [Match List Table](#Entries-List) click the entry's cell under the *Target Scene Column*:
