@@ -96,11 +96,15 @@ You should now be good to go to start playing with the plugin. If you want to sk
   - [X and Y location](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#x-and-y-location)
   - [Allowed Pixel Error](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#allowed-pixel-error)
   - [Match Threshold](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-threshold)
+  - [Invert Result](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#invert-result)
 + [Match Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-image-capture)
   - [Snapshot Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#snapshot-image-capture)
   - [Automask Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#automask-image-capture)
 + [Match Result](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-result)
-+ [Target Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#target-scene)
++ [Target](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#target)
+  - [Target Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#target-scene)
+  - [Target Scene Item](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#target-scene-item)
+  - [Target Filter](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#target-filter)
 + [Match List](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#match-list)
 + [No-match Target](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#no-match-target)
 + [Linger Delay](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#linger-delay)
@@ -244,27 +248,29 @@ This unburdens you from rewriting your carefully constructed matching and switch
 ---
 
 # Image Capture Walkthrough
-  * [Summary](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#Summary)
-  * [Prerequisites](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#prerequisites)
-  * [Add and Configure a Concealment Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-and-configure-a-concealment-scene)
-  * [Add a New Match Entry to the Match List](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-a-new-match-entry-to-the-match-list)
-  * [Initiate Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#initiate-image-capture)
-  * [Select a Match Region in Video](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#select-a-match-region-in-video)
-  * [Snapshot Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#snapshot-capture)
-    + [Snapshot Capture Limitations](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#snapshot-capture-limitations)
-  * [Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#automask-capture)
-    + [Allowed Pixel Error Role During Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#allowed-pixel-error-role-during-automask-capture)
-    + [Mask Mode Selection When Doing Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#mask-mode-selection-when-doing-automask-capture)
-  * [Consider Pre-recording Video Footage for Image Captures](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#consider-pre-recording-video-footage-for-image-captures)
-  * [Tweak and Verify Match Parameters](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#tweak-and-verify-match-parameters)
-  * [Configure the Target Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#configure-the-target-scene)
-  * [Configure the No-Match Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#configure-the-no-match-scene)
-  * [Configure Linger Delay](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#configure-linger-delay)
-  * [Add More Match Entries](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-more-match-entries)
-  * [Save the Preset for Reuse](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#save-the-preset-for-reuse)
-  * [Open a Saved Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#open-a-saved-preset)
-  * [Export Presets to XML](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#export-presets-to-xml)
-  * [Import Presets from XML](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#import-presets-from-xml)
+* [Summary](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#summary)
+* [Prerequisites](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#prerequisites)
+* [Add and Configure a Concealment Target](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-and-configure-a-concealment-target)
+  + [Option #1: Target Scene Item](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#option--1--target-scene-item)
+  + [Option #2: Target Filter](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#option--2--target-filter)
+  + [Option #3: Target Scene](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#option--3--target-scene)
+* [Add a New Match Entry to the Match List](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-a-new-match-entry-to-the-match-list)
+* [Initiate Image Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#initiate-image-capture)
+* [Select a Match Region in Video](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#select-a-match-region-in-video)
+* [Snapshot Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#snapshot-capture)
+  + [Snapshot Capture Limitations](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#snapshot-capture-limitations)
+* [Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#automask-capture)
+  + [Allowed Pixel Error Role During Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#allowed-pixel-error-role-during-automask-capture)
+  + [Mask Mode Selection When Doing Automask Capture](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#mask-mode-selection-when-doing-automask-capture)
+* [Consider Pre-recording Video Footage for Image Captures](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#consider-pre-recording-video-footage-for-image-captures)
+* [Tweak and Verify Match Parameters](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#tweak-and-verify-match-parameters)
+* [Configure the Match Target](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#configure-the-match-target)
+* [Configure Linger Delay](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#configure-linger-delay)
+* [Add More Match Entries](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#add-more-match-entries)
+* [Save the Preset for Reuse](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#save-the-preset-for-reuse)
+* [Open a Saved Preset](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#open-a-saved-preset)
+* [Export Presets to XML](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#export-presets-to-xml)
+* [Import Presets from XML](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#import-presets-from-xml)
 
 ## Summary
 Lets put it all together. In this tutorial example we will:
@@ -273,11 +279,10 @@ Lets put it all together. In this tutorial example we will:
 3. Add a new [match entry](#match-entry) to an empty [match list](#match-list)
 4. Use the process of [image capture](#match-image-capture) to obtain a [match image](#match-image) and save it. Both [snapshot](#snapshot-capture) and [automask](#automask-capture) types of capture will be demoed.
 5. Tweak the [match parameters](#match-parameters) for optimal matching
-6. Configure the [target scene](#target-scene) of the [match entry](#match-entry) to activate a concealment scene that will hide our sensitive info
-7. Configure a [no-match scene](#no-match-target) to fall back to when the games does not show the UI element
-8. Use [linger delay](#linger-delay) to make sure sensitive region is never leaked during fades
-9. Save our configuration to a [preset](#preset) to make it persistent and manageable
-10. Backup our [preset](#preset) into an XML for safekeeping
+6. Configure the [match target](#target) of the [match entry](#match-entry) to activate a concealment target that will hide our sensitive info
+7. Use [linger delay](#linger-delay) to make sure sensitive region is never leaked during fades
+8. Save our configuration to a [preset](#preset) to make it persistent and manageable
+9. Backup our [preset](#preset) into an XML for safekeeping
 
 ## Prerequisites
 Obviously, you will need a *Pixel Match Switcher* plugin. Presently, a build of the [special OBS fork](https://github.com/HoneyHazard/PixelMatchSwitcher#Atomic-Effects-Fork-of-OBS) is required as well to support the plugin. Get an installer containing both [here](#https://github.com/HoneyHazard/PixelMatchSwitcher/releases).
@@ -596,12 +601,12 @@ You are likely to have more than one sensitive element in-game that you want to 
 4. [Select a match region in video](#select-a-match-region-in-video)
 5. Perform the [automask capture](#automask-capture) or [snapshot capture](#automask-capture)
 6. [Tweak and verify match parameters](#tweak-and-verify-match-parameters)
-7. [Configure the target scene](#configure-the-target-scene)
+7. [Configure the match target](#configure-the-match-target)
 8. [Configure the linger delay](#configure-linger-delay)
 
 ![Multiple Match Entries](images/capture_walkthrough_multiple_entries.png)
 
-As a reminder, the [Match List Table](#Match-List-Table) shows the [match list](#match-list) entries with the higher priority entries shown on top. This means you should put your most important entries (covering most sensitive content) on top, and the least important entries on the bottom. Use the *Up/Down* buttons of the [List Actions Area](#List-Actions) to move the currently selected entry, so the list can be arranged in appropriate order:
+As a reminder, when you use [target scenes](#target-scene) the [Match List Table](#Match-List-Table) shows the [match list](#match-list) entries with the higher priority entries shown on top. This means you should put your most important *target scene* entries (covering most sensitive content) on top, and the least important entries on the bottom. Use the *Up/Down* buttons of the [List Actions Area](#List-Actions) to move the currently selected entry, so the list can be arranged in appropriate order:
 
 ![Move Entry Up/Down](images/capture_walkthrough_move_entry.png)
 
