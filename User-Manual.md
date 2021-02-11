@@ -290,7 +290,17 @@ Here we have a single scene with a single video source, which receives video fro
 
 The goal of the demo tutorial will be to automatically conceal the map in the bottom right of the game UI.
 
-## Add and Configure a Concealment Scene
+## Add and Configure a Concealment Target
+
+### Concealment Option #1: Target Scene Item
+
+This describes creating a [target scene item](#target-scene-item) to conceal the map by obscuring it with an image. This will be the *easiest and recommended* way to accomplish the task.
+
+### Concealment Option #2: Target Scene
+
+An alternative to creating a *target scene item* for concealing the map is creating a [target scene](#target-scene) in which the map is concealed. This can be less robust because only one scene can be current in OBS, and when there are multiple UI elements to conceal things can get complicated. Nonetheless, we provide the example for those wishing to use *target scenes* in similar and not-so-similar use cases.
+
+<details><summary>Show Details for Creating a Target Scene</summary>
 
 Create a scene that will include the original source plus an image source at the location of the map, on top of the video:
 1. Duplicate the original scene. I named my new scene "Albion: Conceal Map".
@@ -308,6 +318,10 @@ Create a scene that will include the original source plus an image source at the
 My resulting concealment scene looks like this:
 
 ![Concealment Scene](images/capture_walkthrough_concealment_scene.png)
+
+</details>
+
+### Concealment Alternative: Target Filter
 
 ## Add a New Match Entry to the Match List
 1. Open the plugin's [dialog](#UI-Elements-Overview)
