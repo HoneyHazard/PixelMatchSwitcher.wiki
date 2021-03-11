@@ -902,6 +902,20 @@ The **Match Image Mode** is only available when a [match entry](#Match-Entry) ha
 
 ---
 
+# Helpful Plugins and Strategies
+
+## Move Transition Plugin
+
+[Move Transition Plugin](https://obsproject.com/forum/resources/move-transition.913/)
+
+Special Thank You goes out to [Exceldro](https://obsproject.com/forum/members/exeldro.128836/) for allowing to include his plugin with our installer builds.
+
+## Source Groups
+
+[Source Groups](https://www.youtube.com/watch?v=HXqGdysI_d8)
+
+---
+
 # Advanced Topics for Later
 - Manual image import, edit and refresh
 
