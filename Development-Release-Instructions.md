@@ -29,6 +29,7 @@
 
     ```
     cd obs-studio-pixel-match-switcher
+    git checkout master
     git pull
     git pull atomic atomic-effects
     ```
