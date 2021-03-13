@@ -5,6 +5,7 @@
 - [Basic Concepts](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#basic-concepts)
 - [Image Capture Walkthrough](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#image-capture-walkthrough)
 - [UI Details](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#ui-details)
+- [Helpful Plugins and Strategies](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#helpful-plugins-and-strategies)
 
 ---
 
@@ -904,15 +905,20 @@ The **Match Image Mode** is only available when a [match entry](#Match-Entry) ha
 
 # Helpful Plugins and Strategies
 
+Here we list strategies that can be helpful to users and community's other plugins that could complement our plugin and help get things running.
+
+- [Move Transition Plugin](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#move-transition-plugin)
+- [Source Groups](https://github.com/HoneyHazard/PixelMatchSwitcher/wiki/User-Manual#source-groups)
+
 ## Move Transition Plugin
 
-[Move Transition Plugin](https://obsproject.com/forum/resources/move-transition.913/)
+[Move Transition Plugin](https://obsproject.com/forum/resources/move-transition.913/) by [Exceldro](https://obsproject.com/forum/members/exeldro.128836/) is action-packed with functionality. Among other things, the plugin's *Move Value* filter enables advanced, timed control of any parameter on other filters. When such a *Move Value* filter is chosen as a [target filter](#target-filter) for a [match entry](#match-entry), it provides an ability to do extremely customizable transitions on filters. For those looking for advanced control of *target filters* the *Move Transition* plugin can be an excellent companion to *Pixel Match Switcher*.
 
 Special Thank You goes out to [Exceldro](https://obsproject.com/forum/members/exeldro.128836/) for allowing to include his plugin with our installer builds.
 
 ## Source Groups
 
-[Source Groups](https://www.youtube.com/watch?v=HXqGdysI_d8)
+Several *scene items* can bundled into a [source group](https://www.youtube.com/watch?v=HXqGdysI_d8). The *source group* can then be a selected as a [target scene item](#target-scene-item), which would expedite turning all of the parented scene items on or off, simultaneously.
 
 ---
 
