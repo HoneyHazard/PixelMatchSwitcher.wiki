@@ -62,7 +62,7 @@
 # Documentation
 
 ## User manual
-- more on move transition plugin and scene item groups, include in outlines
+- elaborate use of move value filter
 - walkthrough: filter alternative option to concealment scene
 - break down into smaller, embeddable documents?
 
