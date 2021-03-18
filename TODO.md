@@ -1,5 +1,9 @@
 # Community Outreach
-- Engage the Community!
+- New installer
+  - StreamFX, Move, Websockets, Spectralizer and Shaderfilter
+  - separate one for all plugins + Live
+  - regular OBS path
+  - regular OBS versioning
 - Merging atomic-effects
     - upgrading ps, vs and glsl versions can be a problem
     - should there be a fallback option for supporting older gfx hardware without UAV?
