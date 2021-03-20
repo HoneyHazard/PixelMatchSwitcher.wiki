@@ -18,7 +18,7 @@
     ```
     cd obs-studio-atomic-effects
     git checkout master
-    git pull obs master
+    ~~git pull obs master~~
     git push
     git checkout atomic-effects
     git merge master
