@@ -1,9 +1,5 @@
-# Community Outreach
-- New installer
-  - StreamFX, Move, Websockets, Spectralizer and Shaderfilter
-  - separate one for all plugins + Live
-  - regular OBS path
-  - regular OBS versioning
+# Now!
+- Fix Linux builds!
 
 -------------------------------------
 
