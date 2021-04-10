@@ -125,7 +125,7 @@
 
     - tag: 0.xx.0-alpha
     - name: 0.xx.0-alpha
-    - description: include 7-digit hash of the latest OBS commit used in compilation
+    - description: include OBS version tag or a 7-digit hash of the latest OBS commit used in compilation
     - attach binaries:
       - `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-x64.exe`
       - `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-live-x64.exe`
