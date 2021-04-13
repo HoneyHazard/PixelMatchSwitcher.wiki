@@ -13,12 +13,12 @@
     git push origin :feature_branch
     ```
 
-1. Pull the latest from OBS into obs-studio-atomic-effects fork:
+1. Pull a **stable version** of OBS into obs-studio-atomic-effects fork:
 
     ```
     cd obs-studio-atomic-effects
     git checkout master
-    git pull obs master
+    ~~git pull obs master~~
     git push
     git checkout atomic-effects
     git merge master
@@ -77,15 +77,21 @@
 
 8. Download Win64 build and make an installer:
 
-   Unpack zip contents to `obs-studio-pixel-match-switcher\UI\installer\new\core`
+   i. Unpack zip contents to `obs-studio-pixel-match-switcher\UI\installer\new\core`
 
-   Run MakeNSISW on `obs-studio-pixel-match-switcher\UI\installer\mp-installer.nsi`
+   ii. Integrate StreamFX, Move, Websockets, Spectralizer and Shaderfilter
 
-   `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
+   iii. Run MakeNSISW on `obs-studio-pixel-match-switcher\UI\installer\mp-installer.nsi`
+
+   iv. `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-x64.exe`
+
+   v. Integrate Live, run MakeNSISW
+
+   vi. `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-live-x64.exe`
 
 9. Download, unpack, rename OSX build:
 
-   `obs-studio-with-pixel-match-switcher-0.xx.0-OSX.dmg`
+   `obs-studio-with-pixel-match-switcher-0.xx.0-untested-OSX.dmg`
 
 10. Download, unpack, rename Ubuntu 18 build:
 
@@ -93,7 +99,7 @@
 
 11. Download, unpack, rename flatpak:
 
-   `obs-studio-with-pixel-match-switcher-0.xx.0.flatpak`
+   `obs-studio-with-pixel-match-switcher-0.xx.0-untested.flatpak`
 
 12. Build on Debian 10 (optional):
 
@@ -119,10 +125,11 @@
 
     - tag: 0.xx.0-alpha
     - name: 0.xx.0-alpha
-    - description: include 7-digit hash of the latest OBS commit used in compilation
+    - description: include OBS version tag or a 7-digit hash of the latest OBS commit used in compilation
     - attach binaries:
-      - `obs-studio-with-pixel-match-switcher-0.xx.0-x64.exe`
-      - `obs-studio-with-pixel-match-switcher-0.xx.0-OSX.dmg`
+      - `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-x64.exe`
+      - `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-live-x64.exe`
+      - `obs-studio-with-pixel-match-switcher-0.xx.0-untested-OSX.dmg`
       - `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
       - `obs-studio-with-pixel-match-switcher-debian10-0.xx.0-amd64.deb`
-      - `obs-studio-with-pixel-match-switcher-0.xx.0.flatpak`
+      - `obs-studio-with-pixel-match-switcher-0.xx.0-untested.flatpak`
