@@ -1,9 +1,10 @@
-# Community Outreach
-- New installer
-  - StreamFX, Move, Websockets, Spectralizer and Shaderfilter
-  - separate one for all plugins + Live
-  - regular OBS path
-  - regular OBS versioning
+# NOW
+- fix built in camera functionality
+- advanced match actions
+    - including script/log for speedruns
+    - scripts?
+    - hotkeys?
+- give credit to all the plugin developers
 
 -------------------------------------
 
@@ -74,6 +75,7 @@
   - SDK version upped
 
 ## Developer Documentation
+- update atomic effects wiki with conditional shader version switching
 - signal/slot diagrams in Pixel Match Switcher
 
 ---------------------------------------------
