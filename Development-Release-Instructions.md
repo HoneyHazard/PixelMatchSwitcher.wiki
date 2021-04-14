@@ -18,11 +18,17 @@
     ```
     cd obs-studio-atomic-effects
     git checkout master
-    ~~git pull obs master~~
+    git pull obs master --tags
     git push
-    git checkout atomic-effects
+
+    git checkout results_latest
     git merge master
-    git push
+    git push --tags
+
+    git checkout results_stable
+    git merge 2x.x.x
+    git push --tags
+
     ```
 
 2. Merge the latest into obs-studio-pixel-match-switcher fork for building:
@@ -31,17 +37,17 @@
     cd obs-studio-pixel-match-switcher
     git checkout master
     git pull
-    git pull atomic atomic-effects
+    git pull atomic results_stable
     ```
 
-3. Update the windows installer version to 0.xx
+3. Update the windows installer version to 2x.x
 
     ```
     cd obs-studio-pixel-match-switcher
     nano UI/installer/mp-installer.nsi
     ```
 
-    Change `APPVERSION` and `SHORTVERSION` to 0.xx
+    Change `APPVERSION` and `SHORTVERSION` to 2x.x
 
     `git add UI/installer/mp-installer.nsi`
 
@@ -63,8 +69,8 @@
 
     ```
     cd obs-studio-pixel-match-switcher
-    git commit -m "release 0.xx.0-alpha"
-    git tag 0.xx.0-alpha
+    git commit -m "release 0.xx.x-alpha"
+    git tag 0.xx.x-alpha
     git push --tags
     git push
     ```
