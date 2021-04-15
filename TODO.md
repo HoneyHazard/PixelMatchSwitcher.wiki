@@ -1,10 +1,27 @@
 # NOW
-- fix built in camera functionality
-- advanced match actions
-    - including script/log for speedruns
-    - scripts?
-    - hotkeys?
-- give credit to all the plugin developers
+- matching cooldown would expand plugin use
+- elaborate match actions
+    - multiple match actions
+    - match and no-match targets for each entry
+    - start/stop recording (research)
+    - execute OBS script (research)
+    - write to file? (research)
+    - simulate hotkey (research)
+- script interface?
+    - progression mode on/off
+    - set progression index
+    - enable entry on/off
+    - enable matching and switching on/off
+    - text source (!research!)
+- how would speedrunning setup work?
+    - match entry needs to be enabled/disabled
+        - a scripted interface to turn on/off?
+        - a conditional match based on a variable? (research)
+    - how will progression work?
+        - how will this be tied in into enable/disable system?
+        - will there be a current index for progression?
+- mention all the bundled plugins and developers in an About box and README
+    - modify OBS's About?
 
 -------------------------------------
 
@@ -16,12 +33,6 @@
 - "dragging" entries gets whacky
 
 ## Extra features
-- elaborate match actions
-    - multiple match actions
-    - match and no-match targets for each entry
-- additional match actions
-    - start/stop recording
-    - execute OBS script
 - advanced matching conditions
     - and, or
     - if?
