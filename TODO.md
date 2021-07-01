@@ -1,18 +1,22 @@
+# Elaborate match & unmatch actions
+- Bugs
+  - scene item/filters not selected?
+  - graphics thread loop crashes?
+  - scan scenes crash?
+  - mem leak?
+- verify/debug
+  - check transitions logic: default vs customized
+  - check item visibility transitions
+  - reproduce the scene scan bug?
+- cleanup!
+  - tabs, dead code, function group, warnings, etc
+  - upload new xmls; verify
+  - TABS!
+- check OBS releases, build
+
 # NOW
-- matching cooldown would expand plugin use
-- elaborate match actions
-    - multiple match actions
-    - match and no-match targets for each entry
-    - start/stop recording (research)
-    - execute OBS script (research)
-    - write to file? (research)
-    - simulate hotkey (research)
-- script interface?
-    - progression mode on/off
-    - set progression index
-    - enable entry on/off
-    - enable matching and switching on/off
-    - text source (!research!)
+- progression mode
+    - regular vs progression tab?
 - how would speedrunning setup work?
     - match entry needs to be enabled/disabled
         - a scripted interface to turn on/off?
@@ -23,9 +27,36 @@
 - mention all the bundled plugins and developers in an About box and README
     - modify OBS's About?
 
+# Improve reactions
+- optimize updating target choices
+- sort actions list?
+- UI: match list
+    - smarter elide
+    - single click expands respective reaction
+    - prefix for frontend and hotkeys for consistency
+- UI: reactions
+  - refactor actions UI
+  - optimize detecting scene changes
+  - item delegate for widgets and labels??
+  - hotkey details display is funky
+  - menu: make adding easy through submenu?
+  - menu: make it easy to add match/unmatch pairs
+  - cleanup time format help?
+  - action radio button
+  - consider key info hash table or something in action UI
+- cleanup
+  - execIndependentActions too monolithic
+  - class structure for actions?
+
+- advanced
+  - script
+
 -------------------------------------
 
 # Bugs and concerns
+- scene scan crashing
+- matching?
+- check that installer removes shortcut
 - srgb stuff not fully understood
 - change scene collection -> dialog may shut down without save (cannot reproduce)
 - tabs are still pain in the butt
@@ -33,6 +64,7 @@
 - "dragging" entries gets whacky
 
 ## Extra features
+- delayed action
 - advanced matching conditions
     - and, or
     - if?
@@ -43,6 +75,14 @@
     - eraser tool
     - zoom in, out
 - debug OSD
+- "API" interface
+    - "setting/property + callback" vs swig vs hotkey
+    - progression mode on/off
+    - set progression index
+    - enable entry on/off
+    - select active preset
+    - enable matching and switching on/off
+    - text source (!research!)
 
 ## Match anywhere in the frame?
 - how?
@@ -62,7 +102,11 @@
 ---------------------------------------------
 
 # UI vanity tasks:
+- rounded frame corners for spoiler widgets
+- grey out expand icon in spoiler widget
+- dont show image delete dialog when files are absent
 - show activated targets in bold?
+- make sure cooldown and linger styles dont screw each other over
 - save dialog position and size?
 - is there an elegant fix for widget focus issues?
 - transition choices can be updated without restarting UI
