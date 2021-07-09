@@ -1,20 +1,11 @@
 # Elaborate match & unmatch actions
-- Bugs
-  - scene item/filters not selected?
-  - graphics thread loop crashes?
-  - scan scenes crash?
-  - mem leak?
 - verify/debug
   - check transitions logic: default vs customized
   - check item visibility transitions
-  - reproduce the scene scan bug?
-- cleanup!
-  - tabs, dead code, function group, warnings, etc
-  - upload new xmls; verify
-  - TABS!
-- check OBS releases, build
+- upload new xmls; verify
 
 # NOW
+- reach out to people who will benefit from new features: cooldowns, hotkeys, etc.
 - progression mode
     - regular vs progression tab?
 - how would speedrunning setup work?
@@ -68,6 +59,7 @@
 - advanced matching conditions
     - and, or
     - if?
+- scene import integration??
 - toggle scanning for specific types of elements: scenes vs filters vs scene items
 - more capture interaction
   - external editor button
