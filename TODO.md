@@ -1,4 +1,5 @@
 # Elaborate match & unmatch actions
+- update description on OBS forums
 - verify/debug
   - check transitions logic: default vs customized
   - check item visibility transitions
