@@ -105,7 +105,7 @@
 
 11. Download, unpack, rename flatpak:
 
-   `obs-studio-with-pixel-match-switcher-0.xx.0-untested.flatpak`
+   `obs-studio-with-pixel-match-switcher-0.xx.0.flatpak`
 
 12. Build on Debian 10 (optional):
 
