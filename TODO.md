@@ -1,3 +1,6 @@
+# Elaborate match & unmatch actions
+- update description on OBS forums
+
 # NOW
 - progression mode
     - regular vs progression tab?
