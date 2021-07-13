@@ -5,7 +5,7 @@
     git checkout master
     git merge feature_branch
 
-    git tag 0.xx.0-alpha
+    git tag 0.xx.x-alpha
     git push
     git push --tags
 
@@ -81,31 +81,33 @@
 
     Click on the latest build. Wait for successful builds and download artifacts.
 
-8. Download Win64 build and make an installer:
+7. Download, rename Win64 zip:
 
-   i. Unpack zip contents to `obs-studio-pixel-match-switcher\UI\installer\new\core`
+   `obs-studio-with-pixel-match-switcher-0.xx.x-win64.zip`
 
-   ii. Integrate StreamFX, Move, Websockets, Spectralizer and Shaderfilter
+8. Windows build of *obs-studio-pixel-match-switcher*:
 
-   iii. Run MakeNSISW on `obs-studio-pixel-match-switcher\UI\installer\mp-installer.nsi`
+   i. Set `TWITCH_CLIENT`, `TWITCH_HASH`, `RESTREAM_CLIENTID`, `RESTREAM_HASH`, `VIRTUALCAM_GUID`, `CEF_ROOT_DIR`, `CEFWRAPPER_LIBRARY_DEBUG`
 
-   iv. `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-x64.exe`
+   ii. Build **Release**!
 
-   v. Integrate Live, run MakeNSISW
+   iii. Ensure Integrate StreamFX, Move, Websockets, Spectralizer and Shaderfilter are in `C:\Users\admin\Documents\Releases\extra`
 
-   vi. `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-live-x64.exe`
+   iv. Run `prepare_installers.bat` under `UI/installer`
+
+   iv. Obtain and rename `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-x64.exe` and `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-live-x64.exe` in `C:\Users\admin\Documents\Releases`
 
 9. Download, unpack, rename OSX build:
 
-   `obs-studio-with-pixel-match-switcher-0.xx.0-untested-OSX.dmg`
+   `obs-studio-with-pixel-match-switcher-0.xx.x-untested-OSX.dmg`
 
 10. Download, unpack, rename Ubuntu 18 build:
 
-   `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
+   `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.x-amd64.deb`
 
 11. Download, unpack, rename flatpak:
 
-   `obs-studio-with-pixel-match-switcher-0.xx.0-untested.flatpak`
+   `obs-studio-with-pixel-match-switcher-0.xx.x-untested.flatpak`
 
 12. Build on Debian 10 (optional):
 
@@ -117,11 +119,11 @@
     mkdir build-obs-studio-pixel-match-switcher
     cd build-obs-studio-pixel-match-switcher
     cmake -DUNIX_STRUCTURE=1 -DCMAKE_INSTALL_PREFIX=/usr -DCMAKE_BUILD_TYPE=Release ../obs-studio-pixel-match-switcher
-    sudo checkinstall --install=no --backup=no --fstrans=no --deldoc=yes --pkgname=obs-studio --pkgversion="0.xx.0-pixelmatchswitcher" --pkggroup="Applications/Multimedia"
-    sudo chown 1000:1000 obs-studio_0.xx.0-pixelmatchswitcher-1_amd64.deb
+    sudo checkinstall --install=no --backup=no --fstrans=no --deldoc=yes --pkgname=obs-studio --pkgversion="0.xx.x-pixelmatchswitcher" --pkggroup="Applications/Multimedia"
+    sudo chown 1000:1000 obs-studio_0.xx.x-pixelmatchswitcher-1_amd64.deb
     ```
 
-    Rename to `obs-studio-with-pixel-match-switcher-debian10-0.xx.0-amd64.deb`
+    Rename to `obs-studio-with-pixel-match-switcher-debian10-0.xx.x-amd64.deb`
 
 13. Draft a release with attached binaries:
 
@@ -129,13 +131,14 @@
 
     Press "Draft a new release" (or "Edit" to attach new files)
 
-    - tag: 0.xx.0-alpha
-    - name: 0.xx.0-alpha
+    - tag: 0.xx.x-alpha
+    - name: 0.xx.x-alpha
     - description: include OBS version tag or a 7-digit hash of the latest OBS commit used in compilation
     - attach binaries:
-      - `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-x64.exe`
-      - `obs-studio-with-pixel-match-switcher-0.xx.0-bundle-live-x64.exe`
-      - `obs-studio-with-pixel-match-switcher-0.xx.0-untested-OSX.dmg`
-      - `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.0-amd64.deb`
-      - `obs-studio-with-pixel-match-switcher-debian10-0.xx.0-amd64.deb`
-      - `obs-studio-with-pixel-match-switcher-0.xx.0-untested.flatpak`
+      - `obs-studio-with-pixel-match-switcher-0.xx.x-win64.zip`
+      - `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-x64.exe`
+      - `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-live-x64.exe`
+      - `obs-studio-with-pixel-match-switcher-0.xx.x-untested-OSX.dmg`
+      - `obs-studio-with-pixel-match-switcher-ubuntu18-0.xx.x-amd64.deb`
+      - `obs-studio-with-pixel-match-switcher-debian10-0.xx.x-amd64.deb`
+      - `obs-studio-with-pixel-match-switcher-0.xx.x.flatpak`

@@ -1,11 +1,4 @@
-# Elaborate match & unmatch actions
-- verify/debug
-  - check transitions logic: default vs customized
-  - check item visibility transitions
-- upload new xmls; verify
-
 # NOW
-- reach out to people who will benefit from new features: cooldowns, hotkeys, etc.
 - progression mode
     - regular vs progression tab?
 - how would speedrunning setup work?
@@ -18,7 +11,16 @@
 - mention all the bundled plugins and developers in an About box and README
     - modify OBS's About?
 
+# High priority bugs
+- mac version broken?
+- download/import can result in a crash?
+- images may get deleted despite prompt?
+
 # Improve reactions
+- verify/debug match/unmatch details
+  - check transitions logic: default vs customized
+  - check item visibility transitions
+- update user guide
 - optimize updating target choices
 - sort actions list?
 - UI: match list
@@ -44,10 +46,7 @@
 
 -------------------------------------
 
-# Bugs and concerns
-- scene scan crashing
-- matching?
-- check that installer removes shortcut
+# Rare bugs and concerns
 - srgb stuff not fully understood
 - change scene collection -> dialog may shut down without save (cannot reproduce)
 - tabs are still pain in the butt
@@ -55,6 +54,7 @@
 - "dragging" entries gets whacky
 
 ## Extra features
+- easy installer mod to select install name?
 - delayed action
 - advanced matching conditions
     - and, or
@@ -94,6 +94,7 @@
 ---------------------------------------------
 
 # UI vanity tasks:
+- indicator in the list when disabled, image missing, target action broken
 - rounded frame corners for spoiler widgets
 - grey out expand icon in spoiler widget
 - dont show image delete dialog when files are absent
@@ -111,6 +112,7 @@
 # Documentation
 
 ## User manual
+- update with all the match and unmatch actions
 - elaborate use of move value filter
 - walkthrough: filter alternative option to concealment scene
 - break down into smaller, embeddable documents?
@@ -139,6 +141,7 @@
 - debian 10: build with more features
 
 ## Optimization:
+- use strings instead of integers for enums
 - use one atomic counter buffer instead of multiple for OpenGL implementation?
 - don't reload match images everytime display state changes
 - move up/down is slow (related to above)
