@@ -49,6 +49,8 @@
 
     Change `APPVERSION` and `SHORTVERSION` to 2x.x
 
+    Change `PMVERSION` to new Pixel Match Switcher release version.
+
     `git add UI/installer/mp-installer.nsi`
 
 4. Make the latest of PixelMatchSwitcher included in the tree:
