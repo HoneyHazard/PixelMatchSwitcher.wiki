@@ -93,7 +93,7 @@
 
    ii. Build **Release**!
 
-   iii. Ensure Integrate StreamFX, Move, Websockets, Spectralizer and Shaderfilter are in `C:\Users\admin\Documents\Releases\extra`
+   iii. Ensure Integrate StreamFX, Move, Websockets, Spectralizer, Shaderfilter and 32-bit build of obs-virtualcam-module are in `C:\Users\admin\Documents\Releases\extra`
 
    iv. Ensure Live is unpacked to `C:\Users\admin\Documents\Releases\live` (http://p.strms.net/obsplugins/)
 
