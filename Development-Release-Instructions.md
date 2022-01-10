@@ -95,9 +95,11 @@
 
    iii. Ensure Integrate StreamFX, Move, Websockets, Spectralizer and Shaderfilter are in `C:\Users\admin\Documents\Releases\extra`
 
-   iv. Run `prepare_installers.bat` under `UI/installer`
+   iv. Ensure Live is unpacked to `C:\Users\admin\Documents\Releases\live` (http://p.strms.net/obsplugins/)
 
-   iv. Obtain and rename `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-x64.exe` and `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-live-x64.exe` in `C:\Users\admin\Documents\Releases`
+   v. Run `prepare_installers.bat` under `UI/installer`
+
+   vi. Obtain and rename `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-x64.exe` and `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-live-x64.exe` in `C:\Users\admin\Documents\Releases`
 
 9. Download, unpack, rename OSX build:
 
