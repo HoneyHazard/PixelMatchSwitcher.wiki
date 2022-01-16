@@ -91,15 +91,19 @@
 
    i. Set `TWITCH_CLIENT`, `TWITCH_HASH`, `RESTREAM_CLIENTID`, `RESTREAM_HASH`, `VIRTUALCAM_GUID`, `CEF_ROOT_DIR`, `CEFWRAPPER_LIBRARY_DEBUG`
 
-   ii. Build **Release**!
+   i. Build **Release**!
 
-   iii. Ensure Integrate StreamFX, Move, Websockets, Spectralizer, Shaderfilter and 32-bit build of obs-virtualcam-module are in `C:\Users\admin\Documents\Releases\extra`
+   i. Ensure the latest CEF Minimal Binary Distribution for Windows is C:\cef_binary
 
-   iv. Ensure Live is unpacked to `C:\Users\admin\Documents\Releases\live` (http://p.strms.net/obsplugins/)
+   i. Update obs-move-transitions and SceneSwitcher are updated in the build tree
 
-   v. Run `prepare_installers.bat` under `UI/installer`
+   i. Ensure Integrate StreamFX, Move, Websockets, Spectralizer, Shaderfilter and 32-bit build of obs-virtualcam-module are in `C:\Users\admin\Documents\Releases\extra`
 
-   vi. Obtain and rename `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-x64.exe` and `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-live-x64.exe` in `C:\Users\admin\Documents\Releases`
+   i. Ensure Live is unpacked to `C:\Users\admin\Documents\Releases\live` (http://p.strms.net/obsplugins/)
+
+   i. Run `prepare_installers.bat` under `UI/installer`
+
+   i. Obtain and rename `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-x64.exe` and `obs-studio-with-pixel-match-switcher-0.xx.x-bundle-live-x64.exe` in `C:\Users\admin\Documents\Releases`
 
 9. Download, unpack, rename OSX build:
 
