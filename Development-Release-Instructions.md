@@ -51,6 +51,7 @@
    - Windows dependencies are at https://github.com/obsproject/obs-deps/release
    - Unpack to `c:\pbs-deps`
 
+<<<<<<< HEAD
 ## Update CEF when needed
 
    - Find a minimal build with the right version at https://cef-builds.spotifycdn.com/index.html
@@ -59,6 +60,11 @@
    - Build release and debug
 
 # PixelMatchSwitcher and other in-tree modules
+=======
+    Change `PMVERSION` to new Pixel Match Switcher release version.
+
+    `git add UI/installer/mp-installer.nsi`
+>>>>>>> 9c1b355518f1c18ecf18a89747063a2c0024a9e2
 
 ## Make the latest of PixelMatchSwitcher included in the tree:
 
@@ -146,7 +152,11 @@
 
    2. Build **Release**!
 
-   3. Ensure Move, Websockets, Spectralizer and Shaderfilter are in `C:\Users\admin\Documents\Releases\extra`; *NOTE* versions in the release!
+   3. Ensure Websockets, Spectralizer, Shaderfilter are in `C:\Users\admin\Documents\Releases\extra`; *NOTE* versions in the release!
+
+     - [obs-move-transition](https://github.com/exeldro/obs-move-transition/releases)
+     - [obs-backgroundremoval](https://github.com/royshil/obs-backgroundremoval/releases)
+     - [obs-shadefilter](https://github.com/Oncorporation/obs-shaderfilter/releases)
 
    4. Run `prepare_installers.bat` under `UI/installer`
 
