@@ -23,15 +23,18 @@
     cd obs-studio-atomic-effects
     git checkout master
     git pull obs master --tags
+    git push --tags
     git push
 
     git checkout results_latest
     git merge master
     git push --tags
+    git push
 
     git checkout results_stable
     git merge 2x.x.x
     git push --tags
+    git push
 
     ```
 
@@ -51,7 +54,6 @@
    - Windows dependencies are at https://github.com/obsproject/obs-deps/release
    - Unpack to `c:\pbs-deps`
 
-<<<<<<< HEAD
 ## Update CEF when needed
 
    - Find a minimal build with the right version at https://cef-builds.spotifycdn.com/index.html
@@ -60,11 +62,6 @@
    - Build release and debug
 
 # PixelMatchSwitcher and other in-tree modules
-=======
-    Change `PMVERSION` to new Pixel Match Switcher release version.
-
-    `git add UI/installer/mp-installer.nsi`
->>>>>>> 9c1b355518f1c18ecf18a89747063a2c0024a9e2
 
 ## Make the latest of PixelMatchSwitcher included in the tree:
 
@@ -121,6 +118,8 @@
     ```
 
     Change `APPVERSION` and `SHORTVERSION` to 2x.x
+
+    Change `PMVERSION` to new Pixel Match Switcher release version.
 
     `git add UI/installer/mp-installer.nsi`
 
