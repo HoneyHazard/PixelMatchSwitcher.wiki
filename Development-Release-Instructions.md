@@ -96,6 +96,7 @@
    cd UI/frontend-plugins/obs-streamFX
    git fetch
    git checkout 0.xx.0
+   git submodule update --init --recursive
    ```
 
 ## Update obs-move-transitions (in-tree uncomitted)
