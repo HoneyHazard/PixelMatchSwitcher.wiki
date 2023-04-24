@@ -52,7 +52,7 @@
 ## Update local build dependencies when needed
 
    - Windows dependencies are at https://github.com/obsproject/obs-deps/releases
-   - Unpack to `c:\pbs-deps`
+   - Unpack to `c:\obs-deps`
 
 ## Update CEF when needed
 
