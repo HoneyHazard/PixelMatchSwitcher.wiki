@@ -1,15 +1,76 @@
+# 0.35
+- SceneSwitcher 0.17.5
+- StreamFX 0.11.1
+- obs-move-transition 2.5.8
+- obs-websocket 4.9.1
+- Spectralizer 1.3.4
+- obs-shadefilter 1.21
+
+# 0.35 release followup
+- test flatpak
+- sceneswitcher with opencv?
+win64 portable move
+- background removal -> build instructions
+- update wiki
+- entries with missing images should show in red
+- mingw, libvlc, pkgconfig
+- sceneswitcher: opencv stuff
+
+
 # NOW
-- progression mode
-    - regular vs progression tab?
-- how would speedrunning setup work?
-    - match entry needs to be enabled/disabled
-        - a scripted interface to turn on/off?
-        - a conditional match based on a variable? (research)
-    - how will progression work?
-        - how will this be tied in into enable/disable system?
-        - will there be a current index for progression?
+- RELEASES
+   - OpenCV sources?
+- PROGRESSIONS!
+   - fix advance
+   - sequence basic UI
 - mention all the bundled plugins and developers in an About box and README
     - modify OBS's About?
+- new icon
+
+# ISSUES
+- source activation lag
+- OSX does not support GLSL 4.60
+
+# PROGRESSIONS AND SPEEDRUNNING
+## list integration choice
+  - integrated with the regular match list?
+      - match config still collapsible when unavailable
+      - fix stylesheet state
+      - ensure only available sequences are shown
+      - solve sort or dont sort, up/down -> swap
+      - match index relation to time record may be messy when entries are moved
+  - separate match list?
+      - more work to load/save, probably more UI structure
+      - "multi-multi-multi-match config..."
+      - cleaner time records
+      - maybe cleaner ui experience
+- sequence structs
+    - maybe sort sequences?
+    - connect sequence with lss?
+    - DONE progression flag? requires previous and activates next
+    - add action: enable next segment; specific id
+    - sequence done reaction? probably not
+- entries UI
+    - show time :)
+    - probably add column control
+    - filter?
+    - visual indicator of progression and probably smarter style or delegates
+- sequences UI and structs
+    - load/save structs
+    - pause/resume/reset, register hotkeys
+    - import split lss
+    - "filter" regular vs prog vs all or more elaborate filter?
+    - cleanup display style so progression display does not have to be a mess
+- research popular speedrunning games
+- imagined demo: live split one
+    - live split one https://github.com/CryZe/obs-livesplit-one
+        - what can be fetched from live split one?
+    - import .lss into live split one and PM
+        - in PM will set up entries and match->next actions
+        - try to fetch hotkey from live split one or manual
+- imagined advanced import: hotkey -> live split (platform-dependent)
+- cleanup
+    - !notInSequence
 
 # High priority bugs
 - mac version broken?
@@ -22,7 +83,6 @@
   - check item visibility transitions
 - update user guide
 - optimize updating target choices
-- sort actions list?
 - UI: match list
     - smarter elide
     - single click expands respective reaction
@@ -113,6 +173,7 @@
 
 ## User manual
 - update with all the match and unmatch actions
+- update with cooldown
 - elaborate use of move value filter
 - walkthrough: filter alternative option to concealment scene
 - break down into smaller, embeddable documents?
