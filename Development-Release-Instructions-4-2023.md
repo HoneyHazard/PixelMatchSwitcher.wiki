@@ -43,9 +43,9 @@ https://obsproject.com/wiki/Build-Instructions-For-Windows
    | variable | name |
    | - | - |
    | `CMAKE_PREFIX_PATH` | `c:/obs-build-dependencies/windows-deps` |
-   | `CEF_INCLUDE_DIR` | `c:/obs-build-dependencies/cef-binary/include` |
-   | `CEF_LIBRARY` | `c:/obs-build-dependencies/cef-binary/Release/libcef.lib` |
    | `CEF_ROOT_DIR` | `c:/obs-build-dependencies/cef-binary` |
+   | `CEF_INCLUDE_DIR` | `c:/obs-build-dependencies/cef-binary` |
+   | `CEF_LIBRARY` | `c:/obs-build-dependencies/cef-binary/Release/libcef.lib` |
    | `CEFWRAPPER_LIBRARY` | `c:/obs-build-dependencies/cef-binary/build/libcef_dll_wrapper/Release/libcef_dll_wrapper.lib` |
    | `CEFWRAPPER_LIBRARY_DEBUG` | `c:/obs-build-dependencies/cef-binary/build/libcef_dll_wrapper/Debug/libcef_dll_wrapper.lib` |
    | `VIRTUALCAM_GUID` | `A3FCE0F5-3493-419F-958A-ABA1250EC20B` |
