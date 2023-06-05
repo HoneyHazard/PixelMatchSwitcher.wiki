@@ -51,7 +51,7 @@
 
 ## Update local build dependencies when needed
 
-   - Windows dependencies are at https://github.com/obsproject/obs-deps/release
+   - Windows dependencies are at https://github.com/obsproject/obs-deps/releases
    - Unpack to `c:\obs-deps`
 
 ## Update CEF when needed
@@ -96,6 +96,7 @@
    cd UI/frontend-plugins/obs-streamFX
    git fetch
    git checkout 0.xx.0
+   git submodule update --init --recursive
    ```
 
 ## Update obs-move-transitions (in-tree uncomitted)
